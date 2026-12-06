@@ -104,12 +104,12 @@
     <message>
         <location filename="../../../src/qml/pages/AircraftLibrary.qml" line="58"/>
         <source>Select aircraft</source>
-        <translation type="unfinished"></translation>
+        <translation>Wybierz samolot</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/AircraftLibrary.qml" line="63"/>
         <source>Remove Selected Aircraft…</source>
-        <translation type="unfinished"></translation>
+        <translation>Usuń wybrany samolot...</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/AircraftLibrary.qml" line="177"/>
@@ -155,12 +155,12 @@
     <message>
         <location filename="../../../src/qml/pages/AircraftLibrary.qml" line="316"/>
         <source>Remove Selected Aircraft?</source>
-        <translation type="unfinished"></translation>
+        <translation>Czy chcesz usunąć wybrany samolot?</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/AircraftLibrary.qml" line="317"/>
         <source>Once removed, the selected aircraft cannot be restored.</source>
-        <translation type="unfinished"></translation>
+        <translation>Po usunięciu wybrany samolot nie może zostać przywrócony.</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/AircraftLibrary.qml" line="333"/>
@@ -2117,12 +2117,12 @@ nie mamy lepszych wiadomości. &lt;/p&gt;
     <message>
         <location filename="../../../src/qml/pages/DataManagerPage.qml" line="213"/>
         <source>Select approach charts</source>
-        <translation type="unfinished"></translation>
+        <translation>Wybierz karty podejścia</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/DataManagerPage.qml" line="213"/>
         <source>Select maps</source>
-        <translation type="unfinished"></translation>
+        <translation>Wybierz mapy</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/DataManagerPage.qml" line="730"/>
@@ -2201,17 +2201,17 @@ nie mamy lepszych wiadomości. &lt;/p&gt;
     <message>
         <location filename="../../../src/qml/pages/DataManagerPage.qml" line="330"/>
         <source>Download or Update Selected Maps</source>
-        <translation type="unfinished"></translation>
+        <translation>Pobierz lub zaktualizuj wybrane mapy</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/DataManagerPage.qml" line="352"/>
         <source>Uninstall Selected Maps…</source>
-        <translation type="unfinished"></translation>
+        <translation>Odinstaluj wybrane mapy…</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/DataManagerPage.qml" line="364"/>
         <source>Uninstall Selected Approach Charts…</source>
-        <translation type="unfinished"></translation>
+        <translation>Odinstaluj wybrane mapy podejścia…</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/DataManagerPage.qml" line="387"/>
@@ -2271,32 +2271,32 @@ nie mamy lepszych wiadomości. &lt;/p&gt;
     <message>
         <location filename="../../../src/qml/pages/DataManagerPage.qml" line="740"/>
         <source>Uninstall Selected Maps?</source>
-        <translation type="unfinished"></translation>
+        <translation>Odinstalować wybrane mapy?</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/DataManagerPage.qml" line="741"/>
         <source>The selected maps will be removed from this device. You can download them again later.</source>
-        <translation type="unfinished"></translation>
+        <translation>Wybrane mapy zostaną usunięte z tego urządzenia. W późniejszym czasie będzie można pobrać je ponownie.</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/DataManagerPage.qml" line="749"/>
         <source>Maps uninstalled</source>
-        <translation type="unfinished"></translation>
+        <translation>Mapy odinstalowane</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/DataManagerPage.qml" line="757"/>
         <source>Uninstall Selected Approach Charts?</source>
-        <translation type="unfinished"></translation>
+        <translation>Odinstalować wybrane mapy podejścia?</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/DataManagerPage.qml" line="758"/>
         <source>Once uninstalled, the selected approach charts cannot be restored.</source>
-        <translation type="unfinished"></translation>
+        <translation>Po odinstalowaniu wybranych map podejścia nie będzie można ich przywrócić.</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/DataManagerPage.qml" line="766"/>
         <source>Approach charts uninstalled</source>
-        <translation type="unfinished"></translation>
+        <translation>Mapy podejścia odinstalowane</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/DataManagerPage.qml" line="774"/>
@@ -3083,7 +3083,7 @@ z danymi konta bankowego.
         <location filename="../../../src/qml/pages/FlightLogPage.qml" line="795"/>
         <location filename="../../../src/qml/pages/FlightLogPage.qml" line="834"/>
         <source>… to IGC file</source>
-        <translation type="unfinished"></translation>
+        <translation>… do pliku IGC</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/FlightLogPage.qml" line="939"/>
@@ -3098,31 +3098,31 @@ z danymi konta bankowego.
     <message>
         <location filename="../../../src/qml/pages/FlightLogPage.qml" line="116"/>
         <source>Error Sharing Data</source>
-        <translation type="unfinished"></translation>
+        <translation>Błąd udostępniania danych</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/FlightLogPage.qml" line="116"/>
         <source>Error Exporting Data</source>
-        <translation type="unfinished"></translation>
+        <translation>Błąd podczas eksportu danych</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/FlightLogPage.qml" line="140"/>
         <source>Error Saving Data</source>
-        <translation type="unfinished"></translation>
+        <translation>Błąd podczas zapisywania danych</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/FlightLogPage.qml" line="247"/>
         <location filename="../../../src/qml/pages/FlightLogPage.qml" line="377"/>
         <location filename="../../../src/qml/pages/FlightLogPage.qml" line="768"/>
         <source>Share…</source>
-        <translation type="unfinished"></translation>
+        <translation>Udostępnij...</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/FlightLogPage.qml" line="247"/>
         <location filename="../../../src/qml/pages/FlightLogPage.qml" line="377"/>
         <location filename="../../../src/qml/pages/FlightLogPage.qml" line="768"/>
         <source>Export…</source>
-        <translation type="unfinished"></translation>
+        <translation>Eksportuj...</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/FlightLogPage.qml" line="251"/>
@@ -3132,7 +3132,7 @@ z danymi konta bankowego.
         <location filename="../../../src/qml/pages/FlightLogPage.qml" line="771"/>
         <location filename="../../../src/qml/pages/FlightLogPage.qml" line="814"/>
         <source>… to ForeFlight CSV file</source>
-        <translation type="unfinished"></translation>
+        <translation>… do pliku CSV dla ForeFlight</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/FlightLogPage.qml" line="261"/>
@@ -3142,39 +3142,39 @@ z danymi konta bankowego.
         <location filename="../../../src/qml/pages/FlightLogPage.qml" line="783"/>
         <location filename="../../../src/qml/pages/FlightLogPage.qml" line="824"/>
         <source>… to Flight Log JSON file</source>
-        <translation type="unfinished"></translation>
+        <translation>… do pliku JSON z zapisem lotu</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/FlightLogPage.qml" line="274"/>
         <location filename="../../../src/qml/pages/FlightLogPage.qml" line="411"/>
         <location filename="../../../src/qml/pages/FlightLogPage.qml" line="811"/>
         <source>Save…</source>
-        <translation type="unfinished">Zapisz...</translation>
+        <translation>Zapisz...</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/FlightLogPage.qml" line="299"/>
         <source>Import Flight Log JSON…</source>
-        <translation type="unfinished"></translation>
+        <translation>Importuj plik JSON z zapisem lotu…</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/FlightLogPage.qml" line="328"/>
         <source>Flight Log JSON File (*.json)</source>
-        <translation type="unfinished"></translation>
+        <translation>Plik JSON z zapisem lotu (*.json)</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/FlightLogPage.qml" line="335"/>
         <source>Error Importing Data</source>
-        <translation type="unfinished"></translation>
+        <translation>Błąd podczas importowania danych</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/FlightLogPage.qml" line="358"/>
         <source>Clear Flight Log…</source>
-        <translation type="unfinished"></translation>
+        <translation>Wyczyść zapis lotów…</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/FlightLogPage.qml" line="444"/>
         <source>Remove Selected Flight…</source>
-        <translation type="unfinished"></translation>
+        <translation>Usuń wybrany lot…</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/FlightLogPage.qml" line="550"/>
@@ -3184,7 +3184,7 @@ z danymi konta bankowego.
     <message>
         <location filename="../../../src/qml/pages/FlightLogPage.qml" line="553"/>
         <source>&lt;h3&gt;No flights recorded&lt;/h3&gt;&lt;p&gt;Add flights using the button below.&lt;/p&gt;&lt;p&gt;The app can also record flights by itself, when it detects takeoff and landing near airfields. To use this, turn on “Automatic flight detection” in the menu at the top right.&lt;/p&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;h3&gt;Brak zarejestrowanych lotów&lt;/h3&gt;&lt;p&gt;Dodaj loty za pomocą poniższego przycisku.&lt;/p&gt;&lt;p&gt;Aplikacja może również samodzielnie rejestrować loty, wykrywając starty i lądowania w pobliżu lotnisk. Aby z tego skorzystać, włącz opcję „Automatyczne wykrywanie lotów” w menu w prawym górnym rogu.&lt;/p&gt;</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/FlightLogPage.qml" line="627"/>
@@ -3328,7 +3328,7 @@ z danymi konta bankowego.
     <message>
         <location filename="../../../src/qml/pages/FlightLogPage.qml" line="1015"/>
         <source>Remove Selected Flight?</source>
-        <translation type="unfinished"></translation>
+        <translation>Usunąć wybrany lot?</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/FlightLogPage.qml" line="1016"/>
@@ -3338,7 +3338,7 @@ z danymi konta bankowego.
     <message>
         <location filename="../../../src/qml/pages/FlightLogPage.qml" line="1017"/>
         <source>Once removed, the selected flight record cannot be restored.</source>
-        <translation type="unfinished"></translation>
+        <translation>Po usunięciu wybranego wpisu o locie nie będzie można go przywrócić.</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/FlightLogPage.qml" line="1018"/>
@@ -3873,27 +3873,27 @@ z danymi konta bankowego.
     <message>
         <location filename="../../../src/qml/pages/FlightRouteLibrary.qml" line="507"/>
         <source>Remove Selected Flight Route?</source>
-        <translation type="unfinished"></translation>
+        <translation>Usunąć wybraną trasę lotu?</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/FlightRouteLibrary.qml" line="508"/>
         <source>Remove Selected Flight Routes?</source>
-        <translation type="unfinished"></translation>
+        <translation>Usunąć wybrane trasy lotów?</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/FlightRouteLibrary.qml" line="509"/>
         <source>Once removed, the selected flight route cannot be restored.</source>
-        <translation type="unfinished"></translation>
+        <translation>Po usunięciu wybranej trasy lotu nie można jej przywrócić.</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/FlightRouteLibrary.qml" line="510"/>
         <source>Once removed, the selected flight routes cannot be restored.</source>
-        <translation type="unfinished"></translation>
+        <translation>Po usunięciu wybranych tras lotów nie będzie można ich przywrócić.</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/FlightRouteLibrary.qml" line="518"/>
         <source>Flight routes removed from device</source>
-        <translation type="unfinished"></translation>
+        <translation>Trasy lotu usunięte z urządzenia</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/FlightRouteLibrary.qml" line="583"/>
@@ -3968,7 +3968,7 @@ z danymi konta bankowego.
     <message>
         <location filename="../../../src/qml/pages/FlightRouteLibrary.qml" line="58"/>
         <source>Select flight routes</source>
-        <translation type="unfinished"></translation>
+        <translation>Wybierz trasy lotów</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/FlightRouteLibrary.qml" line="88"/>
@@ -4013,12 +4013,12 @@ z danymi konta bankowego.
     <message>
         <location filename="../../../src/qml/pages/FlightRouteLibrary.qml" line="146"/>
         <source>Remove Selected Flight Route…</source>
-        <translation type="unfinished"></translation>
+        <translation>Usuń wybraną trasę lotu…</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/FlightRouteLibrary.qml" line="147"/>
         <source>Remove Selected Flight Routes…</source>
-        <translation type="unfinished"></translation>
+        <translation>Usuń wybrane trasy lotów…</translation>
     </message>
     <message>
         <source>Filter</source>
@@ -4129,7 +4129,7 @@ z danymi konta bankowego.
     <message>
         <location filename="../../../src/flightlog/Flight.cpp" line="114"/>
         <source>Flight</source>
-        <translation type="unfinished"></translation>
+        <translation>Lot</translation>
     </message>
 </context>
 <context>
@@ -4171,13 +4171,13 @@ z danymi konta bankowego.
     <message>
         <location filename="../../../src/flightlog/FlightLog.cpp" line="777"/>
         <source>No new flights to import — already in the log</source>
-        <translation type="unfinished">Brak nowych lotów do zaimportowania — już w dzienniku</translation>
+        <translation>Brak nowych lotów do zaimportowania — już w dzienniku</translation>
     </message>
     <message>
         <location filename="../../../src/flightlog/FlightLog.cpp" line="781"/>
         <source>Flights imported: %1</source>
         <extracomment>Toast after a flight log import. %1 is the number of imported flights. Label form, so that the words do not depend on the number.</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Zaimportowane loty: %1</translation>
     </message>
     <message>
         <location filename="../../../src/flightlog/FlightLog.cpp" line="982"/>
@@ -4202,7 +4202,7 @@ z danymi konta bankowego.
     <message>
         <location filename="../../../src/flightlog/FlightLog.cpp" line="1033"/>
         <source>The GPS track of the flight from %1 could not be saved. The flight is in the log without a track.</source>
-        <translation type="unfinished"></translation>
+        <translation>Nie udało się zapisać śladu GPS lotu z %1. Lot znajduje się w dzienniku bez zapisanego śladu.</translation>
     </message>
     <message>
         <source>Failed to save GPS track for flight from %1.</source>
@@ -4232,7 +4232,7 @@ z danymi konta bankowego.
         <location filename="../../../src/flightlog/FlightLogStorage.cpp" line="146"/>
         <location filename="../../../src/flightlog/FlightLogStorage.cpp" line="155"/>
         <source>The flight log could not be opened. Changes to the flight log cannot be saved. Reason: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Nie można było otworzyć dziennika lotu. Zmian w dzienniku lotu nie da się zapisać. Przyczyna: %1</translation>
     </message>
     <message>
         <location filename="../../../src/flightlog/FlightLogStorage.cpp" line="167"/>
@@ -4242,7 +4242,7 @@ z danymi konta bankowego.
     <message>
         <location filename="../../../src/flightlog/FlightLogStorage.cpp" line="187"/>
         <source>The change could not be saved, so the flight log was not changed. Reason: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Nie udało się zapisać zmiany, więc dziennik lotu nie został zmieniony. Przyczyna: %1</translation>
     </message>
     <message>
         <location filename="../../../src/flightlog/FlightLogStorage.cpp" line="228"/>
@@ -4258,7 +4258,7 @@ z danymi konta bankowego.
         <location filename="../../../src/flightlog/FlightLogStorage.cpp" line="228"/>
         <location filename="../../../src/flightlog/FlightLogStorage.cpp" line="234"/>
         <source>The flight log could not be read. Reason: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Nie udało się odczytać dziennika lotu. Przyczyna: %1</translation>
     </message>
 </context>
 <context>
@@ -4330,12 +4330,12 @@ z danymi konta bankowego.
     <message>
         <location filename="../../../src/geomaps/VACLibrary.cpp" line="210"/>
         <source>Error reading TripKit: No charts imported.</source>
-        <translation type="unfinished"></translation>
+        <translation>Błąd podczas odczytu TripKit: Nie zaimportowano żadnych diagramów.</translation>
     </message>
     <message>
         <location filename="../../../src/geomaps/VACLibrary.cpp" line="214"/>
         <source>Error reading TripKit: Some charts could not be imported. Charts imported: %1 of %2.</source>
-        <translation type="unfinished"></translation>
+        <translation>Błąd podczas odczytu TripKit: Niektórych wykresów nie udało się zaimportować. Zaimportowano diagramy: %1 z %2.</translation>
     </message>
     <message>
         <location filename="../../../src/geomaps/VACLibrary.cpp" line="229"/>
@@ -8674,18 +8674,18 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
     <message>
         <location filename="../../../src/qml/items/SelectionHeader.qml" line="64"/>
         <source>End Selection</source>
-        <translation type="unfinished"></translation>
+        <translation>Koniec selekcji</translation>
     </message>
     <message>
         <location filename="../../../src/qml/items/SelectionHeader.qml" line="64"/>
         <source>Back</source>
-        <translation type="unfinished"></translation>
+        <translation>Wstecz</translation>
     </message>
     <message>
         <location filename="../../../src/qml/items/SelectionHeader.qml" line="96"/>
         <source>Selected: %1</source>
         <extracomment>Page header in selection mode. %1 is the number of selected rows. Label form, so that the words do not depend on the number.</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Zaznaczono: %1</translation>
     </message>
 </context>
 <context>
@@ -11463,22 +11463,22 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
         <location filename="../../../src/qml/pages/WaypointLibraryPage.qml" line="81"/>
         <location filename="../../../src/qml/pages/WaypointLibraryPage.qml" line="83"/>
         <source>Waypoints</source>
-        <translation type="unfinished">Punkty orientacyjne</translation>
+        <translation>Punkty orientacyjne</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/WaypointLibraryPage.qml" line="73"/>
         <source>Waypoints shared</source>
-        <translation type="unfinished"></translation>
+        <translation>Udostępnione punkty orientacyjne</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/WaypointLibraryPage.qml" line="73"/>
         <source>Waypoints exported</source>
-        <translation type="unfinished"></translation>
+        <translation>Punkty orientacyjne wyeksportowane</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/WaypointLibraryPage.qml" line="89"/>
         <source>Select waypoints</source>
-        <translation type="unfinished"></translation>
+        <translation>Wybierz punkty orientacyjne</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/WaypointLibraryPage.qml" line="112"/>
@@ -11543,12 +11543,12 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
     <message>
         <location filename="../../../src/qml/pages/WaypointLibraryPage.qml" line="359"/>
         <source>Remove Selected Waypoint…</source>
-        <translation type="unfinished"></translation>
+        <translation>Usuń wybrany punkt orientacyjny...</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/WaypointLibraryPage.qml" line="360"/>
         <source>Remove Selected Waypoints…</source>
-        <translation type="unfinished"></translation>
+        <translation>Usuń wybrane punkty orientacyjne...</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/WaypointLibraryPage.qml" line="65"/>
@@ -11683,27 +11683,27 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
     <message>
         <location filename="../../../src/qml/pages/WaypointLibraryPage.qml" line="583"/>
         <source>Remove Selected Waypoint?</source>
-        <translation type="unfinished"></translation>
+        <translation>Czy chcesz usunąć wybrany punkt orientacyjny?</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/WaypointLibraryPage.qml" line="584"/>
         <source>Remove Selected Waypoints?</source>
-        <translation type="unfinished"></translation>
+        <translation>Czy chcesz usunąć wybrane punkty orientacyjne?</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/WaypointLibraryPage.qml" line="585"/>
         <source>Once removed, the selected waypoint cannot be restored.</source>
-        <translation type="unfinished"></translation>
+        <translation>Po usunięciu, wybrany punkt orientacyjny nie może być przywrócony.</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/WaypointLibraryPage.qml" line="586"/>
         <source>Once removed, the selected waypoints cannot be restored.</source>
-        <translation type="unfinished"></translation>
+        <translation>Po usunięciu, wybrane punkty orientacyjne nie mogą być przywrócone.</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/WaypointLibraryPage.qml" line="593"/>
         <source>Waypoints removed from device</source>
-        <translation type="unfinished"></translation>
+        <translation>Punkty orientacyjne usunięte z urządzenia</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/WaypointLibraryPage.qml" line="601"/>
@@ -14644,17 +14644,17 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="2491"/>
         <source>Duration of sunshine on the previous calendar day: %1 min</source>
-        <translation type="unfinished"></translation>
+        <translation>Czas nasłonecznienia w poprzednim dniu kalendarzowym: %1 min</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="2508"/>
         <source>Density altitude: %1 ft</source>
-        <translation type="unfinished"></translation>
+        <translation>Wysokość gęstościowa: %1 ft</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="2515"/>
         <source>Largest hailstone size: %1 in</source>
-        <translation type="unfinished"></translation>
+        <translation>Największy rozmiar gradu: %1 cala</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="2604"/>
