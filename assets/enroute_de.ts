@@ -2689,7 +2689,7 @@ Wenn Sie lieber mit einem Schreibtisch-PC arbeiten, können sie sich die Bankver
     </message>
     <message>
         <source>Invalid landing time</source>
-        <translation type="vanished">Ungültige Landeszeit</translation>
+        <translation type="vanished">Ungültige Landezeit</translation>
     </message>
     <message>
         <source>Invalid on-block time</source>
