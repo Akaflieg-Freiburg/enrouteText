@@ -1763,7 +1763,7 @@ Message: Enroute Flight Navigation
         <translation type="vanished">Départ (ICAO)</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/dialogs/FlightLogEntryEditor.qml" line="423"/>
+        <location filename="../../../src/qml/dialogs/FlightLogEntryEditor.qml" line="304"/>
         <source>e.g. EDTF</source>
         <translation>e.g. EDTF</translation>
     </message>
@@ -1772,7 +1772,7 @@ Message: Enroute Flight Navigation
         <translation type="vanished">Arrivée (ICAO)</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/dialogs/FlightLogEntryEditor.qml" line="439"/>
+        <location filename="../../../src/qml/dialogs/FlightLogEntryEditor.qml" line="324"/>
         <source>e.g. EDFE</source>
         <translation>e.g. EDFE</translation>
     </message>
@@ -1797,169 +1797,153 @@ Message: Enroute Flight Navigation
         <translation type="vanished">Arrivée bloc (UTC)</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/dialogs/FlightLogEntryEditor.qml" line="60"/>
         <source>Invalid takeoff date</source>
-        <translation>Date de décollage invalide</translation>
+        <translation type="vanished">Date de décollage invalide</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/dialogs/FlightLogEntryEditor.qml" line="62"/>
         <source>Invalid off-block time</source>
-        <translation>Heure off-block non valide</translation>
+        <translation type="vanished">Heure off-block non valide</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/dialogs/FlightLogEntryEditor.qml" line="64"/>
         <source>No takeoff time</source>
-        <translation>Aucune heure de décollage</translation>
+        <translation type="vanished">Aucune heure de décollage</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/dialogs/FlightLogEntryEditor.qml" line="66"/>
         <source>Invalid takeoff time</source>
-        <translation>Heure de décollage invalide</translation>
+        <translation type="vanished">Heure de décollage invalide</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/dialogs/FlightLogEntryEditor.qml" line="68"/>
         <source>Invalid landing time</source>
-        <translation>Heure d’atterrissage invalide</translation>
+        <translation type="vanished">Heure d’atterrissage invalide</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/dialogs/FlightLogEntryEditor.qml" line="70"/>
         <source>Invalid on-block time</source>
-        <translation>Heure on-block
+        <translation type="vanished">Heure on-block
  non valide</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/dialogs/FlightLogEntryEditor.qml" line="75"/>
         <source>Off-block time in the future</source>
-        <translation>Heure off-block dans le future</translation>
+        <translation type="vanished">Heure off-block dans le future</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/dialogs/FlightLogEntryEditor.qml" line="77"/>
         <source>Takeoff time in the future</source>
-        <translation>Heure de décollage dans le futur</translation>
+        <translation type="vanished">Heure de décollage dans le futur</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/dialogs/FlightLogEntryEditor.qml" line="79"/>
         <source>Landing time in the future</source>
-        <translation>Heure d&apos;atterrissage dans le futur</translation>
+        <translation type="vanished">Heure d&apos;atterrissage dans le futur</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/dialogs/FlightLogEntryEditor.qml" line="81"/>
         <source>On-block time in the future</source>
-        <translation>Heure on-block dans le futur</translation>
+        <translation type="vanished">Heure on-block dans le futur</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/dialogs/FlightLogEntryEditor.qml" line="83"/>
         <source>Invalid number of landings</source>
-        <translation>Nombre d&apos;atterrissages invalide</translation>
+        <translation type="vanished">Nombre d&apos;atterrissages invalide</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/dialogs/FlightLogEntryEditor.qml" line="99"/>
         <source>No departure location</source>
-        <translation>Aucun lieu de départ</translation>
+        <translation type="vanished">Aucun lieu de départ</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/dialogs/FlightLogEntryEditor.qml" line="102"/>
         <source>No arrival location</source>
-        <translation>Aucun lieu d’arrivée</translation>
+        <translation type="vanished">Aucun lieu d’arrivée</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/dialogs/FlightLogEntryEditor.qml" line="104"/>
         <source>More than 1 h between off-block and takeoff</source>
-        <translation>Plus d’une heure entre le départ du poste de stationnement et le décollage</translation>
+        <translation type="vanished">Plus d’une heure entre le départ du poste de stationnement et le décollage</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/dialogs/FlightLogEntryEditor.qml" line="106"/>
         <source>Flight time more than 12 h</source>
-        <translation>Durée du vol supérieure à 12 h</translation>
+        <translation type="vanished">Durée du vol supérieure à 12 h</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/dialogs/FlightLogEntryEditor.qml" line="108"/>
         <source>More than 1 h between landing and on-block</source>
-        <translation>Plus d’une heure entre l’atterrissage et le calage</translation>
+        <translation type="vanished">Plus d’une heure entre l’atterrissage et le calage</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/dialogs/FlightLogEntryEditor.qml" line="270"/>
+        <location filename="../../../src/qml/dialogs/FlightLogEntryEditor.qml" line="151"/>
         <source>hh:mm</source>
         <translation>hh:mm</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/dialogs/FlightLogEntryEditor.qml" line="327"/>
+        <location filename="../../../src/qml/dialogs/FlightLogEntryEditor.qml" line="208"/>
         <source>ddd d MMM</source>
         <extracomment>Format of the date in the marker next to a time that falls on another day than the takeoff, as in &quot;+1 Sat 22 Nov&quot;. See QDate::toString() for the format characters.</extracomment>
         <translatorcomment>Format de la date dans le marqueur associé à une heure qui se situe un autre jour que celui du décollage, par exemple « +1 sam. 22 nov. ». Consultez QDate::toString() pour connaître les caractères de formatage.</translatorcomment>
         <translation>ddd d MMM</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/dialogs/FlightLogEntryEditor.qml" line="330"/>
+        <location filename="../../../src/qml/dialogs/FlightLogEntryEditor.qml" line="211"/>
         <source>%1 %2</source>
         <extracomment>Marker next to a time that falls on another day than the takeoff. %1 is the difference in days (&quot;+1&quot;), %2 the date.</extracomment>
         <translatorcomment>Indicateur associé à une heure qui se situe un autre jour que celui du décollage. %1 correspond à l’écart en jours (« +1 »), %2 à la date.</translatorcomment>
         <translation>%1 %2</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/dialogs/FlightLogEntryEditor.qml" line="409"/>
+        <location filename="../../../src/qml/dialogs/FlightLogEntryEditor.qml" line="290"/>
         <source>Location</source>
         <translation>Emplacement</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/dialogs/FlightLogEntryEditor.qml" line="416"/>
+        <location filename="../../../src/qml/dialogs/FlightLogEntryEditor.qml" line="297"/>
         <source>Departure</source>
         <translation>Départ</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/dialogs/FlightLogEntryEditor.qml" line="432"/>
+        <location filename="../../../src/qml/dialogs/FlightLogEntryEditor.qml" line="317"/>
         <source>Arrival</source>
         <translation>Arrivée</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/dialogs/FlightLogEntryEditor.qml" line="452"/>
+        <location filename="../../../src/qml/dialogs/FlightLogEntryEditor.qml" line="339"/>
         <source>Date and Time (UTC)</source>
         <translation>Date et heure (UTC)</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/dialogs/FlightLogEntryEditor.qml" line="460"/>
+        <location filename="../../../src/qml/dialogs/FlightLogEntryEditor.qml" line="347"/>
         <source>Takeoff date</source>
         <translation>Date de décollage</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/dialogs/FlightLogEntryEditor.qml" line="469"/>
+        <location filename="../../../src/qml/dialogs/FlightLogEntryEditor.qml" line="356"/>
         <source>ddd, d MMM yyyy</source>
         <extracomment>Format of the takeoff date in the flight editor. See QDate::toString() for the format characters.</extracomment>
         <translatorcomment>Format de la date de décollage dans l&apos;éditeur de vol. Consultez QDate::toString() pour connaître les caractères de formatage.</translatorcomment>
         <translation>ddd, d MMM yyyy</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/dialogs/FlightLogEntryEditor.qml" line="476"/>
+        <location filename="../../../src/qml/dialogs/FlightLogEntryEditor.qml" line="363"/>
         <source>Off-Block</source>
         <translation>Off-Block</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/dialogs/FlightLogEntryEditor.qml" line="487"/>
+        <location filename="../../../src/qml/dialogs/FlightLogEntryEditor.qml" line="375"/>
         <source>Takeoff</source>
         <translation>Décollage</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/dialogs/FlightLogEntryEditor.qml" line="500"/>
+        <location filename="../../../src/qml/dialogs/FlightLogEntryEditor.qml" line="388"/>
         <source>Landing</source>
         <translation>Atterrissage</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/dialogs/FlightLogEntryEditor.qml" line="511"/>
+        <location filename="../../../src/qml/dialogs/FlightLogEntryEditor.qml" line="400"/>
         <source>On-Block</source>
         <translation>On-Block</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/dialogs/FlightLogEntryEditor.qml" line="523"/>
+        <location filename="../../../src/qml/dialogs/FlightLogEntryEditor.qml" line="413"/>
         <source>Details</source>
         <translation>Détails</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/dialogs/FlightLogEntryEditor.qml" line="530"/>
+        <location filename="../../../src/qml/dialogs/FlightLogEntryEditor.qml" line="420"/>
         <source>Pilot</source>
         <translation>Pilote</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/dialogs/FlightLogEntryEditor.qml" line="536"/>
+        <location filename="../../../src/qml/dialogs/FlightLogEntryEditor.qml" line="426"/>
         <source>Name</source>
         <translation>Nom</translation>
     </message>
@@ -1968,17 +1952,17 @@ Message: Enroute Flight Navigation
         <translation type="vanished">Nom du pilote (facultatif)</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/dialogs/FlightLogEntryEditor.qml" line="541"/>
+        <location filename="../../../src/qml/dialogs/FlightLogEntryEditor.qml" line="432"/>
         <source>Aircraft</source>
         <translation>Avion</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/dialogs/FlightLogEntryEditor.qml" line="547"/>
+        <location filename="../../../src/qml/dialogs/FlightLogEntryEditor.qml" line="438"/>
         <source>Callsign</source>
         <translation>Indicatif</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/dialogs/FlightLogEntryEditor.qml" line="552"/>
+        <location filename="../../../src/qml/dialogs/FlightLogEntryEditor.qml" line="444"/>
         <source>Comments</source>
         <translation>Commentaires</translation>
     </message>
@@ -1987,34 +1971,34 @@ Message: Enroute Flight Navigation
         <translation type="vanished">Commentaires facultatif</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/dialogs/FlightLogEntryEditor.qml" line="562"/>
+        <location filename="../../../src/qml/dialogs/FlightLogEntryEditor.qml" line="455"/>
         <source>Landings</source>
         <translation>Atterrissages</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/dialogs/FlightLogEntryEditor.qml" line="568"/>
+        <location filename="../../../src/qml/dialogs/FlightLogEntryEditor.qml" line="461"/>
         <source>Number of landings</source>
         <translation>Nombre d&apos;atterrissages</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/dialogs/FlightLogEntryEditor.qml" line="595"/>
+        <location filename="../../../src/qml/dialogs/FlightLogEntryEditor.qml" line="491"/>
         <source>Error: %1</source>
         <extracomment>Prefix of the list of problems in the flight editor. The list is a heading-like enumeration, so only singular and plural are distinguished.</extracomment>
         <translatorcomment>Préfixe de la liste des problèmes dans l’éditeur de vol. Cette liste s’apparente à une énumération sous forme de titres ; seuls le singulier et le pluriel sont donc distingués.</translatorcomment>
         <translation>Erreur: %1</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/dialogs/FlightLogEntryEditor.qml" line="597"/>
+        <location filename="../../../src/qml/dialogs/FlightLogEntryEditor.qml" line="493"/>
         <source>Errors: %1</source>
         <translation>Erreures: %1</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/dialogs/FlightLogEntryEditor.qml" line="599"/>
+        <location filename="../../../src/qml/dialogs/FlightLogEntryEditor.qml" line="495"/>
         <source>Warning: %1</source>
         <translation>Avertissement: %1</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/dialogs/FlightLogEntryEditor.qml" line="601"/>
+        <location filename="../../../src/qml/dialogs/FlightLogEntryEditor.qml" line="497"/>
         <source>Warnings: %1</source>
         <translation>Avertissements: %1</translation>
     </message>
@@ -2039,12 +2023,12 @@ Message: Enroute Flight Navigation
         <translation type="vanished">Saisissez les heures et les codes ICAO pour afficher les valeurs calculées</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/dialogs/FlightLogEntryEditor.qml" line="627"/>
+        <location filename="../../../src/qml/dialogs/FlightLogEntryEditor.qml" line="523"/>
         <source>Cancel</source>
         <translation>Annuler</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/dialogs/FlightLogEntryEditor.qml" line="633"/>
+        <location filename="../../../src/qml/dialogs/FlightLogEntryEditor.qml" line="529"/>
         <source>OK</source>
         <translation>OK</translation>
     </message>
@@ -2054,12 +2038,12 @@ Message: Enroute Flight Navigation
     <message>
         <location filename="../../../src/qml/pages/FlightLogPage.qml" line="35"/>
         <location filename="../../../src/qml/pages/FlightLogPage.qml" line="157"/>
-        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="169"/>
+        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="168"/>
         <source>Flight Log</source>
         <translation>Carnet de vol</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="182"/>
+        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="215"/>
         <source>Select flights</source>
         <translation>Sélectionner des vols</translation>
     </message>
@@ -2068,17 +2052,17 @@ Message: Enroute Flight Navigation
         <translation type="vanished">%1 sélectionné</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="212"/>
+        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="245"/>
         <source>Automatic flight detection</source>
         <translation>Détection automatique de vol</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="222"/>
+        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="255"/>
         <source>Record GPS track</source>
         <translation>Enregistrer la route GPS</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="233"/>
+        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="266"/>
         <source>Show live flight trace on map</source>
         <translation>Afficher en direct le suivi des vols sur la carte</translation>
     </message>
@@ -2092,11 +2076,9 @@ Message: Enroute Flight Navigation
     </message>
     <message>
         <location filename="../../../src/qml/pages/FlightLogPage.qml" line="157"/>
-        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="169"/>
-        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="776"/>
-        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="788"/>
-        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="819"/>
-        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="829"/>
+        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="168"/>
+        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="190"/>
+        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="202"/>
         <source>No data to export.</source>
         <translation>Aucune donnée à exporter.</translation>
     </message>
@@ -2105,7 +2087,7 @@ Message: Enroute Flight Navigation
         <translation type="vanished">Carnet de vol</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="124"/>
+        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="115"/>
         <source>Aborted</source>
         <translation>Annulé</translation>
     </message>
@@ -2140,22 +2122,22 @@ Message: Enroute Flight Navigation
         <translation type="vanished">Importer un carnet de vol JSON…</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="307"/>
+        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="310"/>
         <source>Import files</source>
         <translation>Importer des fichiers</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="308"/>
+        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="311"/>
         <source>Locate your file in the browser, then select &apos;Open with&apos; from the share menu, and choose Enroute</source>
         <translation>Localisez votre fichier dans le navigateur, sélectionnez &apos;Ouvrir avec&apos; dans le menu de partage, puis choisissez Enroute</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="321"/>
+        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="324"/>
         <source>Import</source>
         <translation>Importer</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="322"/>
+        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="325"/>
         <source>Cancel</source>
         <translation>Annuler</translation>
     </message>
@@ -2172,12 +2154,12 @@ Message: Enroute Flight Navigation
         <translation type="vanished">Aucun nouveau vol à importer — déjà dans le carnet</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="347"/>
+        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="346"/>
         <source>Hide Track from Map</source>
         <translation>Masquer la route sur la carte</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="445"/>
+        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="412"/>
         <source>Remove Selected Flights…</source>
         <translation>Supprimer les vols sélectionnés...</translation>
     </message>
@@ -2186,134 +2168,122 @@ Message: Enroute Flight Navigation
         <translation type="vanished">Effacer le carnet de bord</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="492"/>
+        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="460"/>
         <source>Takeoff detected — confirming altitude…</source>
         <translation>Décollage détecté — confirmation de l’altitude...</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="495"/>
+        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="464"/>
         <source>In flight — recording…</source>
         <translation>En vol — enregistrement...</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="496"/>
+        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="465"/>
         <source>In flight</source>
         <translation>En vol</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="498"/>
+        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="468"/>
         <source>Landing detected — confirming…</source>
         <translation>Atterrissage détecté — confirmation...</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="795"/>
-        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="834"/>
+        <location filename="../../../src/qml/items/ExportFormatMenu.qml" line="54"/>
         <source>… to IGC file</source>
         <translation>… vers un fichier IGC</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="939"/>
+        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="847"/>
         <source>End Flight</source>
         <translation>Fin du vol</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="552"/>
+        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="527"/>
         <source>&lt;h3&gt;No flights recorded&lt;/h3&gt;&lt;p&gt;Flights will be automatically recorded when takeoff and landing are detected near airfields. You can also add flights manually using the button below.&lt;/p&gt;</source>
         <translation>&lt;h3&gt;Aucun vol enregistré&lt;/h3&gt;&lt;p&gt;Les vols seront automatiquement enregistrés lorsque le décollage et l’atterrissage sont détectés à proximité des aérodromes. Vous pouvez également ajouter des vols manuellement en utilisant le bouton ci-dessous. &lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="116"/>
+        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="107"/>
         <source>Error Sharing Data</source>
         <translation>Erreur partage de données...</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="116"/>
+        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="107"/>
         <source>Error Exporting Data</source>
         <translation>Erreur lors de l&apos;exportation des données...</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="140"/>
+        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="131"/>
         <source>Error Saving Data</source>
         <translation>Erreur d’enregistrement des données...</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="247"/>
-        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="377"/>
-        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="768"/>
+        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="280"/>
+        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="376"/>
+        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="729"/>
         <source>Share…</source>
         <translation>Partager...</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="247"/>
-        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="377"/>
-        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="768"/>
+        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="280"/>
+        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="376"/>
+        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="729"/>
         <source>Export…</source>
         <translation>Exporter...</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="251"/>
-        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="278"/>
-        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="389"/>
-        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="423"/>
-        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="771"/>
-        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="814"/>
+        <location filename="../../../src/qml/items/ExportFormatMenu.qml" line="50"/>
         <source>… to ForeFlight CSV file</source>
         <translation>… vers un fichier CSV ForeFlight</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="261"/>
-        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="288"/>
-        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="398"/>
-        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="432"/>
-        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="783"/>
-        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="824"/>
+        <location filename="../../../src/qml/items/ExportFormatMenu.qml" line="52"/>
         <source>… to Flight Log JSON file</source>
         <translation>… vers un fichier CFlight Log JSON</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="274"/>
-        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="411"/>
-        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="811"/>
+        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="292"/>
+        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="394"/>
+        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="742"/>
         <source>Save…</source>
         <translation>Enregistrer...</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="299"/>
+        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="302"/>
         <source>Import Flight Log JSON…</source>
         <translation>Importer un carnet de vol JSON…</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="328"/>
+        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="331"/>
         <source>Flight Log JSON File (*.json)</source>
         <translation>Fichier JSON de carnet de vol (*.json)</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="335"/>
         <source>Error Importing Data</source>
-        <translation>Erreur lors de l’importation des données</translation>
+        <translation type="vanished">Erreur lors de l’importation des données</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="358"/>
+        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="357"/>
         <source>Clear Flight Log…</source>
         <translation>Effacer le carnet de bord</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="444"/>
+        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="411"/>
         <source>Remove Selected Flight…</source>
         <translation>Supprimer les vols sélectionnés...</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="550"/>
+        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="525"/>
         <source>&lt;h3&gt;Sorry!&lt;/h3&gt;&lt;p&gt;No flights match your filter.&lt;/p&gt;</source>
         <translation>&lt;h3&gt;Désolé ! &lt;/h3&gt;&lt;p&gt;Aucun vol ne correspond à votre filtre. &lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="553"/>
+        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="528"/>
         <source>&lt;h3&gt;No flights recorded&lt;/h3&gt;&lt;p&gt;Add flights using the button below.&lt;/p&gt;&lt;p&gt;The app can also record flights by itself, when it detects takeoff and landing near airfields. To use this, turn on “Automatic flight detection” in the menu at the top right.&lt;/p&gt;</source>
         <translation>&lt;h3&gt;Aucun vol enregistré&lt;/h3&gt;&lt;p&gt;Ajoutez des vols à l’aide du bouton ci-dessous.&lt;/p&gt;&lt;p&gt;L’application peut également enregistrer des vols automatiquement, lorsqu’elle détecte un décollage et un atterrissage à proximité d’aérodromes. Pour en profiter, activez l’option « Détection automatique des vols » dans le menu situé en haut à droite.&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="627"/>
+        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="610"/>
         <source>No time data</source>
         <translation>Aucune donnée temporelle</translation>
     </message>
@@ -2326,7 +2296,7 @@ Message: Enroute Flight Navigation
         <translation type="vanished">Bloc: %1</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="677"/>
+        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="636"/>
         <source>Landings: %1</source>
         <translation>Atterrissages: %1</translation>
     </message>
@@ -2335,24 +2305,22 @@ Message: Enroute Flight Navigation
         <translation type="vanished">Distance %1.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="754"/>
+        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="715"/>
         <source>Hide from Map</source>
         <translation>Masquer sur la carte</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="754"/>
+        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="715"/>
         <source>Show on Map</source>
         <translation>Montrer sur la carte</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="777"/>
-        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="789"/>
+        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="194"/>
         <source>Flight shared</source>
         <translation>Vol partagée</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="777"/>
-        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="789"/>
+        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="194"/>
         <source>Flight exported</source>
         <translation>Vol exportée</translation>
     </message>
@@ -2365,19 +2333,19 @@ Message: Enroute Flight Navigation
         <translation type="vanished">Exporter vers IGC...</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="762"/>
-        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="801"/>
-        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="840"/>
+        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="190"/>
+        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="202"/>
+        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="723"/>
         <source>Track data could not be read.</source>
         <translation>Les données de suivi n’ont pas pu être lues.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="802"/>
+        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="192"/>
         <source>Track shared</source>
         <translation>Route partagée</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="802"/>
+        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="192"/>
         <source>Track exported</source>
         <translation>Route exportée</translation>
     </message>
@@ -2386,18 +2354,18 @@ Message: Enroute Flight Navigation
         <translation type="vanished">Enregistrer dans IGC...</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="846"/>
+        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="753"/>
         <source>Delete IGC Track…</source>
         <translation>Supprimer la route IGC...</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="857"/>
+        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="766"/>
         <source>Remove…</source>
         <translation>Supprimer</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="899"/>
-        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="1061"/>
+        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="808"/>
+        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="974"/>
         <source>Add Flight</source>
         <translation>Ajouter vol</translation>
     </message>
@@ -2406,98 +2374,126 @@ Message: Enroute Flight Navigation
         <translation type="vanished">Erreur partage de données...</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="971"/>
+        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="879"/>
         <source>Delete Track?</source>
         <translation>Supprimer la route?</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="972"/>
+        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="880"/>
         <source>Once deleted, the recorded track data cannot be restored.</source>
         <translation>Une fois supprimées, les données de piste enregistrées ne peuvent pas être restaurées.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="977"/>
+        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="885"/>
         <source>Track deleted</source>
         <translation>Route supprimé</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="987"/>
+        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="898"/>
         <source>Remove Flight?</source>
         <translation>Supprimer vol?</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="988"/>
+        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="898"/>
+        <source>Remove Flight in Progress?</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="899"/>
+        <source>This flight is still being recorded. If you remove it, the recording stops.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="900"/>
+        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="901"/>
         <source>Once removed, this flight record cannot be restored.</source>
         <translation>Une fois effacé, cet enregistrement de vol ne peut pas être restauré.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="993"/>
-        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="1026"/>
+        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="906"/>
+        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="952"/>
         <source>Flight removed</source>
         <translation>Vol effacé</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="1001"/>
+        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="914"/>
         <source>Clear Flight Log?</source>
         <translation>Effacer le carnet de bord ?</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="1002"/>
+        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="917"/>
+        <source>A flight is being recorded. Clearing the flight log stops the recording.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="918"/>
+        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="919"/>
         <source>Once cleared, the flight log cannot be restored.</source>
         <translation>Une fois effacé, le carnet de bord ne peut pas être restauré.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="1007"/>
+        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="924"/>
         <source>Flight log cleared</source>
         <translation>Carnet de vol effacé</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="1015"/>
+        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="939"/>
         <source>Remove Selected Flight?</source>
         <translation>Effacer les vols sélectionnés ?</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="1016"/>
+        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="940"/>
         <source>Remove Selected Flights?</source>
         <translation>Effacer les vols sélectionnés ?</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="1017"/>
+        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="936"/>
         <source>Once removed, the selected flight record cannot be restored.</source>
         <translation>Une fois effacé, les enregistrements de vol sélectionnés ne peuvent pas être restaurés.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="1018"/>
+        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="476"/>
+        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="661"/>
+        <source>The flight in progress can be edited after landing.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="937"/>
         <source>Once removed, the selected flight records cannot be restored.</source>
         <translation>Une fois effacé, les enregistrements de vol sélectionnés ne peuvent pas être restaurés.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="1026"/>
+        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="942"/>
+        <source>The selection contains the flight in progress. If you remove it, the recording stops.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="952"/>
         <source>Flights removed</source>
         <translation>Vols supprimés</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="1035"/>
+        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="961"/>
         <source>End Flight?</source>
         <translation>Fin du vol ?</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="1036"/>
+        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="962"/>
         <source>This will set the landing time to the current UTC time. You can edit the flight entry afterwards to correct the details.</source>
         <translation>Cela définira l’heure d’atterrissage sur l’heure UTC actuelle. Vous pouvez ensuite modifier l’entrée du vol pour corriger les détails.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="1047"/>
+        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="974"/>
         <source>Edit Flight</source>
         <translation>Modifier le vol</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="1053"/>
+        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="979"/>
         <source>Flight updated</source>
         <translation>Vol mis à jour</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="1066"/>
+        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="979"/>
         <source>Flight added</source>
         <translation>Vol ajouté</translation>
     </message>
@@ -3108,75 +3104,196 @@ Message: Enroute Flight Navigation
     </message>
 </context>
 <context>
+    <name>Flightlog::FlightEditor</name>
+    <message>
+        <location filename="../../../src/flightlog/FlightEditor.cpp" line="164"/>
+        <source>Invalid takeoff date</source>
+        <translation type="unfinished">Date de décollage invalide</translation>
+    </message>
+    <message>
+        <location filename="../../../src/flightlog/FlightEditor.cpp" line="167"/>
+        <source>Invalid off-block time</source>
+        <translation type="unfinished">Heure off-block non valide</translation>
+    </message>
+    <message>
+        <location filename="../../../src/flightlog/FlightEditor.cpp" line="170"/>
+        <source>No takeoff time</source>
+        <translation type="unfinished">Aucune heure de décollage</translation>
+    </message>
+    <message>
+        <location filename="../../../src/flightlog/FlightEditor.cpp" line="173"/>
+        <source>Invalid takeoff time</source>
+        <translation type="unfinished">Heure de décollage invalide</translation>
+    </message>
+    <message>
+        <location filename="../../../src/flightlog/FlightEditor.cpp" line="176"/>
+        <source>Invalid landing time</source>
+        <translation type="unfinished">Heure d’atterrissage invalide</translation>
+    </message>
+    <message>
+        <location filename="../../../src/flightlog/FlightEditor.cpp" line="179"/>
+        <source>Invalid on-block time</source>
+        <translation type="unfinished">Heure on-block
+ non valide</translation>
+    </message>
+    <message>
+        <location filename="../../../src/flightlog/FlightEditor.cpp" line="182"/>
+        <source>Off-block time in the future</source>
+        <translation type="unfinished">Heure off-block dans le future</translation>
+    </message>
+    <message>
+        <location filename="../../../src/flightlog/FlightEditor.cpp" line="185"/>
+        <source>Takeoff time in the future</source>
+        <translation type="unfinished">Heure de décollage dans le futur</translation>
+    </message>
+    <message>
+        <location filename="../../../src/flightlog/FlightEditor.cpp" line="188"/>
+        <source>Landing time in the future</source>
+        <translation type="unfinished">Heure d&apos;atterrissage dans le futur</translation>
+    </message>
+    <message>
+        <location filename="../../../src/flightlog/FlightEditor.cpp" line="191"/>
+        <source>On-block time in the future</source>
+        <translation type="unfinished">Heure on-block dans le futur</translation>
+    </message>
+    <message>
+        <location filename="../../../src/flightlog/FlightEditor.cpp" line="194"/>
+        <source>Invalid number of landings</source>
+        <translation type="unfinished">Nombre d&apos;atterrissages invalide</translation>
+    </message>
+    <message>
+        <location filename="../../../src/flightlog/FlightEditor.cpp" line="203"/>
+        <source>No departure location</source>
+        <translation type="unfinished">Aucun lieu de départ</translation>
+    </message>
+    <message>
+        <location filename="../../../src/flightlog/FlightEditor.cpp" line="206"/>
+        <source>No arrival location</source>
+        <translation type="unfinished">Aucun lieu d’arrivée</translation>
+    </message>
+    <message>
+        <location filename="../../../src/flightlog/FlightEditor.cpp" line="209"/>
+        <source>Off-block time after takeoff</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../../src/flightlog/FlightEditor.cpp" line="212"/>
+        <source>More than 1 h between off-block and takeoff</source>
+        <translation type="unfinished">Plus d’une heure entre le départ du poste de stationnement et le décollage</translation>
+    </message>
+    <message>
+        <location filename="../../../src/flightlog/FlightEditor.cpp" line="215"/>
+        <source>Landing before takeoff</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../../src/flightlog/FlightEditor.cpp" line="218"/>
+        <source>Flight time more than 12 h</source>
+        <translation type="unfinished">Durée du vol supérieure à 12 h</translation>
+    </message>
+    <message>
+        <location filename="../../../src/flightlog/FlightEditor.cpp" line="221"/>
+        <source>On-block time before landing</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../../src/flightlog/FlightEditor.cpp" line="224"/>
+        <source>More than 1 h between landing and on-block</source>
+        <translation type="unfinished">Plus d’une heure entre l’atterrissage et le calage</translation>
+    </message>
+    <message>
+        <location filename="../../../src/flightlog/FlightEditor.cpp" line="227"/>
+        <source>On-block time before takeoff</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
     <name>Flightlog::FlightLog</name>
     <message>
-        <location filename="../../../src/flightlog/FlightLog.cpp" line="192"/>
+        <location filename="../../../src/flightlog/FlightLogBackground.cpp" line="142"/>
         <source>No Position Data</source>
         <translation>Aucune donnée de position</translation>
     </message>
     <message>
-        <location filename="../../../src/flightlog/FlightLog.cpp" line="193"/>
+        <location filename="../../../src/flightlog/FlightLogBackground.cpp" line="143"/>
         <source>Automatic flight detection is active but no GPS or traffic receiver data is being received. Enable Location Service.</source>
         <translation>La détection automatique de vol est active mais aucune donnée GPS ou du récepteur de trafic n’est reçue. Activez le service de localisation.</translation>
+    </message>
+    <message>
+        <location filename="../../../src/flightlog/FlightLogBackground.cpp" line="307"/>
+        <source>Flight Detection Paused</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../../src/flightlog/FlightLogBackground.cpp" line="308"/>
+        <source>Open the app to resume automatic flight detection.</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <source>The flight log file could not be read and has been reset (%1). Your previous flight log data is no longer available.</source>
         <translation type="vanished">Le fichier du journal de vol n’a pas pu être lu et a été réinitialisé (%1). Vos données précédentes du journal de vol ne sont plus disponibles.</translation>
     </message>
     <message>
-        <location filename="../../../src/flightlog/FlightLog.cpp" line="173"/>
+        <location filename="../../../src/flightlog/FlightLogBackground.cpp" line="123"/>
         <source>Automatic flight detection may stop working once the app is in the background. Please grant &quot;Always&quot; location access to this app in the system Settings.</source>
         <translation>La détection automatique des vols peut cesser de fonctionner lorsque l&apos;application est en arrière-plan. Veuillez accorder à cette application l&apos;accès à la position &quot;Toujours&quot; dans les réglages du système.</translation>
     </message>
     <message>
-        <location filename="../../../src/flightlog/FlightLog.cpp" line="723"/>
+        <location filename="../../../src/flightlog/FlightLog.cpp" line="473"/>
         <source>Cannot open file: %1</source>
         <translation>Impossible d&apos;ouvrir le fichier : %1</translation>
     </message>
     <message>
-        <location filename="../../../src/flightlog/FlightLog.cpp" line="730"/>
+        <location filename="../../../src/flightlog/FlightLog.cpp" line="486"/>
         <source>The file does not contain a valid flight log.</source>
         <translation>Le fichier ne contient pas de carnet de vol valide.</translation>
     </message>
     <message>
-        <location filename="../../../src/flightlog/FlightLog.cpp" line="764"/>
+        <location filename="../../../src/flightlog/FlightLog.cpp" line="525"/>
         <source>Failed to save the imported flights to storage. Nothing was imported.</source>
         <translation>Échec de l&apos;enregistrement des vols importés. Rien n&apos;a été importé.</translation>
     </message>
     <message>
-        <location filename="../../../src/flightlog/FlightLog.cpp" line="777"/>
+        <location filename="../../../src/flightlog/FlightLog.cpp" line="517"/>
         <source>No new flights to import — already in the log</source>
         <translation>Aucun nouveau vol à importer — déjà dans le carnet</translation>
     </message>
     <message>
-        <location filename="../../../src/flightlog/FlightLog.cpp" line="781"/>
+        <location filename="../../../src/flightlog/FlightLog.cpp" line="85"/>
+        <source>The flight could not be saved in the flight log. The app keeps the flight and tries again to save it. Reason: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../../src/flightlog/FlightLog.cpp" line="89"/>
+        <source>The flight from %1 could not be saved in the flight log. The app keeps the flight and tries again to save it. Reason: %2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../../src/flightlog/FlightLog.cpp" line="489"/>
+        <source>The file was written by a newer version of this app and cannot be imported with this version.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../../src/flightlog/FlightLog.cpp" line="535"/>
         <source>Flights imported: %1</source>
         <extracomment>Toast after a flight log import. %1 is the number of imported flights. Label form, so that the words do not depend on the number.</extracomment>
         <translatorcomment>Notification affichée après l&apos;importation d&apos;un journal de vols. %1 correspond au nombre de vols importés. Utilisation d&apos;une forme adaptée, afin que les termes employés ne dépendent pas du nombre.</translatorcomment>
         <translation>Vols importés : %1</translation>
     </message>
     <message>
-        <location filename="../../../src/flightlog/FlightLog.cpp" line="982"/>
-        <location filename="../../../src/flightlog/FlightLog.cpp" line="991"/>
         <source>Takeoff Detected</source>
-        <translation>Décollage détecté</translation>
+        <translation type="vanished">Décollage détecté</translation>
     </message>
     <message>
-        <location filename="../../../src/flightlog/FlightLog.cpp" line="983"/>
-        <location filename="../../../src/flightlog/FlightLog.cpp" line="992"/>
         <source>Departed %1 at %2 UTC</source>
-        <translation>Parti %1 à %2 UTC</translation>
+        <translation type="vanished">Parti %1 à %2 UTC</translation>
     </message>
     <message>
-        <location filename="../../../src/flightlog/FlightLog.cpp" line="984"/>
-        <location filename="../../../src/flightlog/FlightLog.cpp" line="993"/>
-        <location filename="../../../src/flightlog/FlightLog.cpp" line="1059"/>
-        <location filename="../../../src/flightlog/FlightLog.cpp" line="1068"/>
         <source>unknown</source>
-        <translation>inconnu</translation>
+        <translation type="vanished">inconnu</translation>
     </message>
     <message>
-        <location filename="../../../src/flightlog/FlightLog.cpp" line="1033"/>
+        <location filename="../../../src/flightlog/FlightLog.cpp" line="81"/>
         <source>The GPS track of the flight from %1 could not be saved. The flight is in the log without a track.</source>
         <translation>La trace GPS du vol en provenance de %1 n’a pas pu être enregistrée. Le vol figure dans le carnet de vol sans trace.</translation>
     </message>
@@ -3185,19 +3302,15 @@ Message: Enroute Flight Navigation
         <translation type="vanished">Échec de l’enregistrement du suivi GPS pour le vol depuis %1.</translation>
     </message>
     <message>
-        <location filename="../../../src/flightlog/FlightLog.cpp" line="1057"/>
-        <location filename="../../../src/flightlog/FlightLog.cpp" line="1066"/>
         <source>Landing Detected</source>
-        <translation>Atterrissage détecté</translation>
+        <translation type="vanished">Atterrissage détecté</translation>
     </message>
     <message>
-        <location filename="../../../src/flightlog/FlightLog.cpp" line="1058"/>
-        <location filename="../../../src/flightlog/FlightLog.cpp" line="1067"/>
         <source>Landed %1 at %2 UTC</source>
-        <translation>Atterri %1 à %2 UTC</translation>
+        <translation type="vanished">Atterri %1 à %2 UTC</translation>
     </message>
     <message>
-        <location filename="../../../src/flightlog/FlightLog.cpp" line="1218"/>
+        <location filename="../../../src/flightlog/FlightLogBackground.cpp" line="271"/>
         <source>Automatic flight detection needs access to the device location to keep running while the app is in the background. Please grant location access to this app in the system settings.</source>
         <translation>La détection automatique des vols a besoin d&apos;accéder à la position de l&apos;appareil pour continuer à fonctionner lorsque l&apos;application est en arrière-plan. Veuillez accorder à cette application l&apos;accès à la position dans les réglages du système.</translation>
     </message>
@@ -3205,34 +3318,35 @@ Message: Enroute Flight Navigation
 <context>
     <name>Flightlog::FlightLogStorage</name>
     <message>
-        <location filename="../../../src/flightlog/FlightLogStorage.cpp" line="146"/>
-        <location filename="../../../src/flightlog/FlightLogStorage.cpp" line="155"/>
+        <location filename="../../../src/flightlog/FlightLogStorage.cpp" line="353"/>
         <source>The flight log could not be opened. Changes to the flight log cannot be saved. Reason: %1</source>
         <translation>Le journal de vol n’a pas pu être ouvert. Les modifications apportées au journal de vol ne peuvent pas être enregistrées. Raison : %1</translation>
     </message>
     <message>
-        <location filename="../../../src/flightlog/FlightLogStorage.cpp" line="167"/>
+        <location filename="../../../src/flightlog/FlightLogStorage.cpp" line="333"/>
         <source>The flight log file could not be read and has been reset (%1). Your previous flight log data is no longer available.</source>
         <translation>Le fichier du journal de vol n’a pas pu être lu et a été réinitialisé (%1). Vos données précédentes du journal de vol ne sont plus disponibles.</translation>
     </message>
     <message>
-        <location filename="../../../src/flightlog/FlightLogStorage.cpp" line="187"/>
+        <location filename="../../../src/flightlog/FlightLogStorage.cpp" line="305"/>
+        <source>The flight log was saved by a newer version of this app and cannot be used with this version. Changes to the flight log cannot be saved.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../../src/flightlog/FlightLogStorage.cpp" line="359"/>
         <source>The change could not be saved, so the flight log was not changed. Reason: %1</source>
         <translation>La modification n’a pas pu être enregistrée ; le carnet de vol est donc resté inchangé. Motif : %1</translation>
     </message>
     <message>
-        <location filename="../../../src/flightlog/FlightLogStorage.cpp" line="228"/>
-        <location filename="../../../src/flightlog/FlightLogStorage.cpp" line="287"/>
-        <location filename="../../../src/flightlog/FlightLogStorage.cpp" line="310"/>
-        <location filename="../../../src/flightlog/FlightLogStorage.cpp" line="343"/>
-        <location filename="../../../src/flightlog/FlightLogStorage.cpp" line="366"/>
-        <location filename="../../../src/flightlog/FlightLogStorage.cpp" line="399"/>
+        <location filename="../../../src/flightlog/FlightLogStorage.cpp" line="486"/>
+        <location filename="../../../src/flightlog/FlightLogStorage.cpp" line="507"/>
+        <location filename="../../../src/flightlog/FlightLogStorage.cpp" line="544"/>
+        <location filename="../../../src/flightlog/FlightLogStorage.cpp" line="577"/>
         <source>The flight log database is not open.</source>
         <translation>La base de données du carnet de vol n&apos;est pas ouverte.</translation>
     </message>
     <message>
-        <location filename="../../../src/flightlog/FlightLogStorage.cpp" line="228"/>
-        <location filename="../../../src/flightlog/FlightLogStorage.cpp" line="234"/>
+        <location filename="../../../src/flightlog/FlightLogStorage.cpp" line="467"/>
         <source>The flight log could not be read. Reason: %1</source>
         <translation>Le journal de vol n’a pas pu être lu. Raison : %1</translation>
     </message>
@@ -3509,12 +3623,12 @@ Message: Enroute Flight Navigation
         <translation type="vanished">Aucun nouveau vol à importer — déjà dans le carnet</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/items/ImportManager.qml" line="574"/>
+        <location filename="../../../src/qml/items/ImportManager.qml" line="573"/>
         <source>Stand by</source>
         <translation>En attente</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/items/ImportManager.qml" line="586"/>
+        <location filename="../../../src/qml/items/ImportManager.qml" line="585"/>
         <source>Extracting and converting files from the trip kit. Please do not interrupt or close the app.</source>
         <translation>Extraction et conversion des fichiers du kit de voyage. Veuillez ne pas interrompre ou fermer l&apos;application.</translation>
     </message>
@@ -3570,7 +3684,7 @@ Message: Enroute Flight Navigation
         <translation>Kit de voyage importé</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/items/ImportManager.qml" line="560"/>
+        <location filename="../../../src/qml/items/ImportManager.qml" line="559"/>
         <source>Data Import Error</source>
         <translation>Erreur lors de l&apos;importation des données</translation>
     </message>
@@ -5120,12 +5234,12 @@ en programmation C++/Qt et avec les sytèmes Apple, contactez-nous via GitHub.&l
 <context>
     <name>Platform::FileExchange_Abstract</name>
     <message>
-        <location filename="../../../src/platform/FileExchange_Abstract.cpp" line="203"/>
+        <location filename="../../../src/platform/FileExchange_Abstract.cpp" line="215"/>
         <source>Unable to extract georeferencing information from the file. %1</source>
         <translation>Impossible d’extraire les informations de géoréférencement du fichier. %1</translation>
     </message>
     <message>
-        <location filename="../../../src/platform/FileExchange_Abstract.cpp" line="207"/>
+        <location filename="../../../src/platform/FileExchange_Abstract.cpp" line="219"/>
         <source>Unable to extract georeferencing information from the file.</source>
         <translation>Impossible d’extraire les informations de géoréférencement du fichier.</translation>
     </message>
@@ -6455,7 +6569,7 @@ en programmation C++/Qt et avec les sytèmes Apple, contactez-nous via GitHub.&l
         <translation>Aucun espace utilisable trouvé dans le fichier %1</translation>
     </message>
     <message>
-        <location filename="../../../src/flightlog/FlightLogExportJSON.cpp" line="173"/>
+        <location filename="../../../src/flightlog/FlightLogExportJSON.cpp" line="191"/>
         <source>Not a flight log file.</source>
         <comment>Flightlog::FlightLogExportJSON</comment>
         <translation>Ce n&apos;est pas un fichier de carnet de vol.</translation>
@@ -8557,47 +8671,47 @@ en programmation C++/Qt et avec les sytèmes Apple, contactez-nous via GitHub.&l
 <context>
     <name>Ui::SideviewQuickItem</name>
     <message>
-        <location filename="../../../src/ui/SideviewQuickItem.cpp" line="95"/>
+        <location filename="../../../src/ui/SideviewQuickItem.cpp" line="111"/>
         <source>Unable to show side view: Zoom value out of range.</source>
         <translation>Impossible d&apos;afficher la vue latérale&#xa0;: valeur de zoom hors plage.</translation>
     </message>
     <message>
-        <location filename="../../../src/ui/SideviewQuickItem.cpp" line="105"/>
+        <location filename="../../../src/ui/SideviewQuickItem.cpp" line="121"/>
         <source>Unable to show side view: No valid position data.</source>
         <translation>Impossible d&apos;afficher la vue latérale&#xa0;: aucune donnée de position valide.</translation>
     </message>
     <message>
-        <location filename="../../../src/ui/SideviewQuickItem.cpp" line="110"/>
+        <location filename="../../../src/ui/SideviewQuickItem.cpp" line="126"/>
         <source>Unable to show side view: Pressure altitude and GNSS altitude differ by an unrealistic amount. This can happen when the device does not measure static pressure, for instance in a pressurized cabin or when a flight simulator is used.</source>
         <translation>Impossible d’afficher la vue de côté&#xa0;: L’altitude-pression et l’altitude GNSS diffèrent d’une valeur irréaliste. Cela peut se produire lorsque l’appareil ne mesure pas la pression statique, par exemple dans une cabine pressurisée ou lorsqu’un simulateur de vol est utilisé.</translation>
     </message>
     <message>
-        <location filename="../../../src/ui/SideviewQuickItem.cpp" line="118"/>
+        <location filename="../../../src/ui/SideviewQuickItem.cpp" line="134"/>
         <source>Unable to show side view: No terrain data for current position. Please install the relevant terrain maps.</source>
         <translation>Impossible d&apos;afficher la vue latérale&#xa0;: aucune donnée de terrain pour la position actuelle. Veuillez installer les cartes de terrain appropriées.</translation>
     </message>
     <message>
-        <location filename="../../../src/ui/SideviewQuickItem.cpp" line="142"/>
+        <location filename="../../../src/ui/SideviewQuickItem.cpp" line="158"/>
         <source>Unable to show side view: No valid track data.</source>
         <translation>Impossible d&apos;afficher la vue latérale&#xa0;: aucune donnée de piste valide.</translation>
     </message>
     <message>
-        <location filename="../../../src/ui/SideviewQuickItem.cpp" line="149"/>
+        <location filename="../../../src/ui/SideviewQuickItem.cpp" line="165"/>
         <source>Unable to show side view: No valid altitude data for own aircraft.</source>
         <translation>Impossible d&apos;afficher la vue latérale&#xa0;: aucune donnée d&apos;altitude valide pour votre propre avion.</translation>
     </message>
     <message>
-        <location filename="../../../src/ui/SideviewQuickItem.cpp" line="160"/>
+        <location filename="../../../src/ui/SideviewQuickItem.cpp" line="176"/>
         <source>Unable to compute sufficiently precise vertical airspace boundaries because barometric altitude information is not available. &lt;a href=&apos;xx&apos;&gt;Click here&lt;/a&gt; for more information.</source>
         <translation>Impossible de calculer les limites de l&apos;espace aérien vertical de manière suffisamment précise car les informations d&apos;altitude barométrique ne sont pas disponibles. &lt;a href=&apos;xx&apos;&gt;Cliquez ici&lt;/a&gt; pour plus d&apos;informations.</translation>
     </message>
     <message>
-        <location filename="../../../src/ui/SideviewQuickItem.cpp" line="165"/>
+        <location filename="../../../src/ui/SideviewQuickItem.cpp" line="181"/>
         <source>Unable to compute sufficiently precise vertical airspace boundaries because the QNH is not available. Please wait while QNH information is downloaded from the internet.</source>
         <translation>Impossible de calculer les limites verticales de l&apos;espace aérien avec une précision suffisante, car le QNH n&apos;est pas disponible. Veuillez patienter pendant le téléchargement des informations QNH depuis Internet.</translation>
     </message>
     <message>
-        <location filename="../../../src/ui/SideviewQuickItem.cpp" line="223"/>
+        <location filename="../../../src/ui/SideviewQuickItem.cpp" line="239"/>
         <source>Incomplete terrain data. Please install the relevant terrain maps.</source>
         <translation>Données de terrain incomplètes. Veuillez installer les cartes de terrain correspondantes.</translation>
     </message>
