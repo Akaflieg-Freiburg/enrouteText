@@ -3266,12 +3266,12 @@ Wenn Sie lieber mit einem Schreibtisch-PC arbeiten, können sie sich die Bankver
     <message>
         <location filename="../../../src/qml/pages/FlightLogPage.qml" line="898"/>
         <source>Remove Flight in Progress?</source>
-        <translation type="unfinished"></translation>
+        <translation>Aktuellen Flug löschen?</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/FlightLogPage.qml" line="899"/>
         <source>This flight is still being recorded. If you remove it, the recording stops.</source>
-        <translation type="unfinished"></translation>
+        <translation>Dieser Flug wird gerade aufgezeichnet. Wenn Sie ihn löschen, stoppt die Aufzeichnung.</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/FlightLogPage.qml" line="900"/>
@@ -3293,7 +3293,7 @@ Wenn Sie lieber mit einem Schreibtisch-PC arbeiten, können sie sich die Bankver
     <message>
         <location filename="../../../src/qml/pages/FlightLogPage.qml" line="917"/>
         <source>A flight is being recorded. Clearing the flight log stops the recording.</source>
-        <translation type="unfinished"></translation>
+        <translation>Im Moment wird ein Flug aufgezeichnet. Die Löschung des Flugbuchs stoppt die Aufzeichnung.</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/FlightLogPage.qml" line="918"/>
@@ -3325,7 +3325,7 @@ Wenn Sie lieber mit einem Schreibtisch-PC arbeiten, können sie sich die Bankver
         <location filename="../../../src/qml/pages/FlightLogPage.qml" line="476"/>
         <location filename="../../../src/qml/pages/FlightLogPage.qml" line="661"/>
         <source>The flight in progress can be edited after landing.</source>
-        <translation type="unfinished"></translation>
+        <translation>Die Daten des aktuellen Flugs können nach der Landung bearbeitet werden.</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/FlightLogPage.qml" line="937"/>
@@ -3335,7 +3335,7 @@ Wenn Sie lieber mit einem Schreibtisch-PC arbeiten, können sie sich die Bankver
     <message>
         <location filename="../../../src/qml/pages/FlightLogPage.qml" line="942"/>
         <source>The selection contains the flight in progress. If you remove it, the recording stops.</source>
-        <translation type="unfinished"></translation>
+        <translation>Die Aufzeichnung enthält einen laufenden Flug. Wenn Sie ihn löschen, stoppt die Aufzeichnung.</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/FlightLogPage.qml" line="952"/>
@@ -4129,102 +4129,102 @@ Wenn Sie lieber mit einem Schreibtisch-PC arbeiten, können sie sich die Bankver
     <message>
         <location filename="../../../src/flightlog/FlightEditor.cpp" line="164"/>
         <source>Invalid takeoff date</source>
-        <translation type="unfinished">Ungültiges Startdatum</translation>
+        <translation>Ungültiges Startdatum</translation>
     </message>
     <message>
         <location filename="../../../src/flightlog/FlightEditor.cpp" line="167"/>
         <source>Invalid off-block time</source>
-        <translation type="unfinished">Ungültige Off-Block-Zeit</translation>
+        <translation>Ungültige Off-Block-Zeit</translation>
     </message>
     <message>
         <location filename="../../../src/flightlog/FlightEditor.cpp" line="170"/>
         <source>No takeoff time</source>
-        <translation type="unfinished">Keine Startzeit</translation>
+        <translation>Keine Startzeit</translation>
     </message>
     <message>
         <location filename="../../../src/flightlog/FlightEditor.cpp" line="173"/>
         <source>Invalid takeoff time</source>
-        <translation type="unfinished">Ungültige Startzeit</translation>
+        <translation>Ungültige Startzeit</translation>
     </message>
     <message>
         <location filename="../../../src/flightlog/FlightEditor.cpp" line="176"/>
         <source>Invalid landing time</source>
-        <translation type="unfinished">Ungültige Landeszeit</translation>
+        <translation>Ungültige Landeszeit</translation>
     </message>
     <message>
         <location filename="../../../src/flightlog/FlightEditor.cpp" line="179"/>
         <source>Invalid on-block time</source>
-        <translation type="unfinished">Ungültige On-Block-Zeit</translation>
+        <translation>Ungültige On-Block-Zeit</translation>
     </message>
     <message>
         <location filename="../../../src/flightlog/FlightEditor.cpp" line="182"/>
         <source>Off-block time in the future</source>
-        <translation type="unfinished">Off-Block-Zeit in der Zukunft</translation>
+        <translation>Off-Block-Zeit in der Zukunft</translation>
     </message>
     <message>
         <location filename="../../../src/flightlog/FlightEditor.cpp" line="185"/>
         <source>Takeoff time in the future</source>
-        <translation type="unfinished">Startzeit in der Zukunft</translation>
+        <translation>Startzeit in der Zukunft</translation>
     </message>
     <message>
         <location filename="../../../src/flightlog/FlightEditor.cpp" line="188"/>
         <source>Landing time in the future</source>
-        <translation type="unfinished">Landezeit in der Zukunft</translation>
+        <translation>Landezeit in der Zukunft</translation>
     </message>
     <message>
         <location filename="../../../src/flightlog/FlightEditor.cpp" line="191"/>
         <source>On-block time in the future</source>
-        <translation type="unfinished">On-Block-Zeit in der Zukunft</translation>
+        <translation>On-Block-Zeit in der Zukunft</translation>
     </message>
     <message>
         <location filename="../../../src/flightlog/FlightEditor.cpp" line="194"/>
         <source>Invalid number of landings</source>
-        <translation type="unfinished">Anzahl der Landungen ungültig</translation>
+        <translation>Anzahl der Landungen ungültig</translation>
     </message>
     <message>
         <location filename="../../../src/flightlog/FlightEditor.cpp" line="203"/>
         <source>No departure location</source>
-        <translation type="unfinished">Kein Abflugort</translation>
+        <translation>Kein Abflugort</translation>
     </message>
     <message>
         <location filename="../../../src/flightlog/FlightEditor.cpp" line="206"/>
         <source>No arrival location</source>
-        <translation type="unfinished">Kein Ankunftsort</translation>
+        <translation>Kein Ankunftsort</translation>
     </message>
     <message>
         <location filename="../../../src/flightlog/FlightEditor.cpp" line="209"/>
         <source>Off-block time after takeoff</source>
-        <translation type="unfinished"></translation>
+        <translation>Off-Block-Zeit liegt nach der Startzeit</translation>
     </message>
     <message>
         <location filename="../../../src/flightlog/FlightEditor.cpp" line="212"/>
         <source>More than 1 h between off-block and takeoff</source>
-        <translation type="unfinished">Mehr als eine Stunde zwischen Off-Block und Start</translation>
+        <translation>Mehr als eine Stunde zwischen Off-Block und Start</translation>
     </message>
     <message>
         <location filename="../../../src/flightlog/FlightEditor.cpp" line="215"/>
         <source>Landing before takeoff</source>
-        <translation type="unfinished"></translation>
+        <translation>Landung vor dem Start</translation>
     </message>
     <message>
         <location filename="../../../src/flightlog/FlightEditor.cpp" line="218"/>
         <source>Flight time more than 12 h</source>
-        <translation type="unfinished">Flugzeit mehr als 12 Stunden</translation>
+        <translation>Flugzeit mehr als 12 Stunden</translation>
     </message>
     <message>
         <location filename="../../../src/flightlog/FlightEditor.cpp" line="221"/>
         <source>On-block time before landing</source>
-        <translation type="unfinished"></translation>
+        <translation>On-Block-Zeit liegt vor der Landung</translation>
     </message>
     <message>
         <location filename="../../../src/flightlog/FlightEditor.cpp" line="224"/>
         <source>More than 1 h between landing and on-block</source>
-        <translation type="unfinished">Mehr als 1 h zwischen Landung und On-Block</translation>
+        <translation>Mehr als 1 h zwischen Landung und On-Block</translation>
     </message>
     <message>
         <location filename="../../../src/flightlog/FlightEditor.cpp" line="227"/>
         <source>On-block time before takeoff</source>
-        <translation type="unfinished"></translation>
+        <translation>On-Block-Zeit liegt vor der Startzeit</translation>
     </message>
 </context>
 <context>
@@ -4242,12 +4242,12 @@ Wenn Sie lieber mit einem Schreibtisch-PC arbeiten, können sie sich die Bankver
     <message>
         <location filename="../../../src/flightlog/FlightLogBackground.cpp" line="307"/>
         <source>Flight Detection Paused</source>
-        <translation type="unfinished"></translation>
+        <translation>Flugerkennung pausiert</translation>
     </message>
     <message>
         <location filename="../../../src/flightlog/FlightLogBackground.cpp" line="308"/>
         <source>Open the app to resume automatic flight detection.</source>
-        <translation type="unfinished"></translation>
+        <translation>Öffnen Sie die App, um die automatische Flugerkennung wieder aufzunehmen.</translation>
     </message>
     <message>
         <source>The flight log file could not be read and has been reset (%1). Your previous flight log data is no longer available.</source>
@@ -4281,17 +4281,17 @@ Wenn Sie lieber mit einem Schreibtisch-PC arbeiten, können sie sich die Bankver
     <message>
         <location filename="../../../src/flightlog/FlightLog.cpp" line="85"/>
         <source>The flight could not be saved in the flight log. The app keeps the flight and tries again to save it. Reason: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Der Flug konnte nicht im Flugbuch gespeichert werden. Die App merkt sich den Flug weiterhin und versucht erneut, ihn zu speichern. Grund: %1</translation>
     </message>
     <message>
         <location filename="../../../src/flightlog/FlightLog.cpp" line="89"/>
         <source>The flight from %1 could not be saved in the flight log. The app keeps the flight and tries again to save it. Reason: %2</source>
-        <translation type="unfinished"></translation>
+        <translation>Der Flug von %1 konnte nicht im Flugbuch gespeichert werden. Die App merkt sich den Flug weiterhin und versucht erneut, ihn zu speichern. Grund: %2</translation>
     </message>
     <message>
         <location filename="../../../src/flightlog/FlightLog.cpp" line="489"/>
         <source>The file was written by a newer version of this app and cannot be imported with this version.</source>
-        <translation type="unfinished"></translation>
+        <translation>Die Datei wurde mit einer jüngeren Version dieser App geschrieben und kann von dieser Version nicht importiert werden.</translation>
     </message>
     <message>
         <location filename="../../../src/flightlog/FlightLog.cpp" line="535"/>
@@ -4349,7 +4349,7 @@ Wenn Sie lieber mit einem Schreibtisch-PC arbeiten, können sie sich die Bankver
     <message>
         <location filename="../../../src/flightlog/FlightLogStorage.cpp" line="305"/>
         <source>The flight log was saved by a newer version of this app and cannot be used with this version. Changes to the flight log cannot be saved.</source>
-        <translation type="unfinished"></translation>
+        <translation>Das Flugbuch wurde mit einer jüngeren Version dieser App gespeichert und kann mit dieser Version nicht verwendet werden. Änderungen am Flugbuch können nicht gespeichert werden.</translation>
     </message>
     <message>
         <location filename="../../../src/flightlog/FlightLogStorage.cpp" line="359"/>
