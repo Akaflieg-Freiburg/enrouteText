@@ -2094,12 +2094,12 @@ Message: Enroute Flight Navigation
     <message>
         <location filename="../../../src/qml/pages/FlightLogPage.qml" line="158"/>
         <source>Flight log shared</source>
-        <translation>Carnet de vol partagée</translation>
+        <translation>Carnet de vol partagé</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/FlightLogPage.qml" line="158"/>
         <source>Flight log exported</source>
-        <translation>Carnet de vol exportée</translation>
+        <translation>Carnet de vol exporté</translation>
     </message>
     <message>
         <source>Share as Flightlog JSON…</source>
@@ -2239,7 +2239,7 @@ Message: Enroute Flight Navigation
     <message>
         <location filename="../../../src/qml/items/ExportFormatMenu.qml" line="52"/>
         <source>… to Flight Log JSON file</source>
-        <translation>… vers un fichier CFlight Log JSON</translation>
+        <translation>… vers un fichier JSON de carnet de vol</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/FlightLogPage.qml" line="292"/>
@@ -2265,12 +2265,12 @@ Message: Enroute Flight Navigation
     <message>
         <location filename="../../../src/qml/pages/FlightLogPage.qml" line="357"/>
         <source>Clear Flight Log…</source>
-        <translation>Effacer le carnet de bord</translation>
+        <translation>Effacer le carnet de vol…</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/FlightLogPage.qml" line="411"/>
         <source>Remove Selected Flight…</source>
-        <translation>Supprimer les vols sélectionnés...</translation>
+        <translation>Supprimer le vol sélectionné…</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/FlightLogPage.qml" line="525"/>
@@ -2396,12 +2396,12 @@ Message: Enroute Flight Navigation
     <message>
         <location filename="../../../src/qml/pages/FlightLogPage.qml" line="898"/>
         <source>Remove Flight in Progress?</source>
-        <translation type="unfinished"></translation>
+        <translation>Supprimer le vol en cours ?</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/FlightLogPage.qml" line="899"/>
         <source>This flight is still being recorded. If you remove it, the recording stops.</source>
-        <translation type="unfinished"></translation>
+        <translation>Ce vol est toujours en cours d&apos;enregistrement. Si vous le supprimez, l&apos;enregistrement s&apos;arrête.</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/FlightLogPage.qml" line="900"/>
@@ -2418,18 +2418,18 @@ Message: Enroute Flight Navigation
     <message>
         <location filename="../../../src/qml/pages/FlightLogPage.qml" line="914"/>
         <source>Clear Flight Log?</source>
-        <translation>Effacer le carnet de bord ?</translation>
+        <translation>Effacer le carnet de vol ?</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/FlightLogPage.qml" line="917"/>
         <source>A flight is being recorded. Clearing the flight log stops the recording.</source>
-        <translation type="unfinished"></translation>
+        <translation>Un vol est en cours d&apos;enregistrement. Effacer le carnet de vol arrête l&apos;enregistrement.</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/FlightLogPage.qml" line="918"/>
         <location filename="../../../src/qml/pages/FlightLogPage.qml" line="919"/>
         <source>Once cleared, the flight log cannot be restored.</source>
-        <translation>Une fois effacé, le carnet de bord ne peut pas être restauré.</translation>
+        <translation>Une fois effacé, le carnet de vol ne peut pas être restauré.</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/FlightLogPage.qml" line="924"/>
@@ -2439,7 +2439,7 @@ Message: Enroute Flight Navigation
     <message>
         <location filename="../../../src/qml/pages/FlightLogPage.qml" line="939"/>
         <source>Remove Selected Flight?</source>
-        <translation>Effacer les vols sélectionnés ?</translation>
+        <translation>Supprimer le vol sélectionné ?</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/FlightLogPage.qml" line="940"/>
@@ -2449,13 +2449,13 @@ Message: Enroute Flight Navigation
     <message>
         <location filename="../../../src/qml/pages/FlightLogPage.qml" line="936"/>
         <source>Once removed, the selected flight record cannot be restored.</source>
-        <translation>Une fois effacé, les enregistrements de vol sélectionnés ne peuvent pas être restaurés.</translation>
+        <translation>Une fois supprimé, l&apos;enregistrement de vol sélectionné ne peut pas être restauré.</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/FlightLogPage.qml" line="476"/>
         <location filename="../../../src/qml/pages/FlightLogPage.qml" line="661"/>
         <source>The flight in progress can be edited after landing.</source>
-        <translation type="unfinished"></translation>
+        <translation>Le vol en cours pourra être modifié après l&apos;atterrissage.</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/FlightLogPage.qml" line="937"/>
@@ -2465,7 +2465,7 @@ Message: Enroute Flight Navigation
     <message>
         <location filename="../../../src/qml/pages/FlightLogPage.qml" line="942"/>
         <source>The selection contains the flight in progress. If you remove it, the recording stops.</source>
-        <translation type="unfinished"></translation>
+        <translation>La sélection contient le vol en cours. Si vous le supprimez, l&apos;enregistrement s&apos;arrête.</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/FlightLogPage.qml" line="952"/>
@@ -3108,103 +3108,102 @@ Message: Enroute Flight Navigation
     <message>
         <location filename="../../../src/flightlog/FlightEditor.cpp" line="164"/>
         <source>Invalid takeoff date</source>
-        <translation type="unfinished">Date de décollage invalide</translation>
+        <translation>Date de décollage non valide</translation>
     </message>
     <message>
         <location filename="../../../src/flightlog/FlightEditor.cpp" line="167"/>
         <source>Invalid off-block time</source>
-        <translation type="unfinished">Heure off-block non valide</translation>
+        <translation>Heure off-block non valide</translation>
     </message>
     <message>
         <location filename="../../../src/flightlog/FlightEditor.cpp" line="170"/>
         <source>No takeoff time</source>
-        <translation type="unfinished">Aucune heure de décollage</translation>
+        <translation>Aucune heure de décollage</translation>
     </message>
     <message>
         <location filename="../../../src/flightlog/FlightEditor.cpp" line="173"/>
         <source>Invalid takeoff time</source>
-        <translation type="unfinished">Heure de décollage invalide</translation>
+        <translation>Heure de décollage non valide</translation>
     </message>
     <message>
         <location filename="../../../src/flightlog/FlightEditor.cpp" line="176"/>
         <source>Invalid landing time</source>
-        <translation type="unfinished">Heure d’atterrissage invalide</translation>
+        <translation>Heure d&apos;atterrissage non valide</translation>
     </message>
     <message>
         <location filename="../../../src/flightlog/FlightEditor.cpp" line="179"/>
         <source>Invalid on-block time</source>
-        <translation type="unfinished">Heure on-block
- non valide</translation>
+        <translation>Heure on-block non valide</translation>
     </message>
     <message>
         <location filename="../../../src/flightlog/FlightEditor.cpp" line="182"/>
         <source>Off-block time in the future</source>
-        <translation type="unfinished">Heure off-block dans le future</translation>
+        <translation>Heure off-block dans le futur</translation>
     </message>
     <message>
         <location filename="../../../src/flightlog/FlightEditor.cpp" line="185"/>
         <source>Takeoff time in the future</source>
-        <translation type="unfinished">Heure de décollage dans le futur</translation>
+        <translation>Heure de décollage dans le futur</translation>
     </message>
     <message>
         <location filename="../../../src/flightlog/FlightEditor.cpp" line="188"/>
         <source>Landing time in the future</source>
-        <translation type="unfinished">Heure d&apos;atterrissage dans le futur</translation>
+        <translation>Heure d&apos;atterrissage dans le futur</translation>
     </message>
     <message>
         <location filename="../../../src/flightlog/FlightEditor.cpp" line="191"/>
         <source>On-block time in the future</source>
-        <translation type="unfinished">Heure on-block dans le futur</translation>
+        <translation>Heure on-block dans le futur</translation>
     </message>
     <message>
         <location filename="../../../src/flightlog/FlightEditor.cpp" line="194"/>
         <source>Invalid number of landings</source>
-        <translation type="unfinished">Nombre d&apos;atterrissages invalide</translation>
+        <translation>Nombre d&apos;atterrissages non valide</translation>
     </message>
     <message>
         <location filename="../../../src/flightlog/FlightEditor.cpp" line="203"/>
         <source>No departure location</source>
-        <translation type="unfinished">Aucun lieu de départ</translation>
+        <translation>Aucun lieu de départ</translation>
     </message>
     <message>
         <location filename="../../../src/flightlog/FlightEditor.cpp" line="206"/>
         <source>No arrival location</source>
-        <translation type="unfinished">Aucun lieu d’arrivée</translation>
+        <translation>Aucun lieu d&apos;arrivée</translation>
     </message>
     <message>
         <location filename="../../../src/flightlog/FlightEditor.cpp" line="209"/>
         <source>Off-block time after takeoff</source>
-        <translation type="unfinished"></translation>
+        <translation>Heure off-block après le décollage</translation>
     </message>
     <message>
         <location filename="../../../src/flightlog/FlightEditor.cpp" line="212"/>
         <source>More than 1 h between off-block and takeoff</source>
-        <translation type="unfinished">Plus d’une heure entre le départ du poste de stationnement et le décollage</translation>
+        <translation>Plus d&apos;1 h entre off-block et décollage</translation>
     </message>
     <message>
         <location filename="../../../src/flightlog/FlightEditor.cpp" line="215"/>
         <source>Landing before takeoff</source>
-        <translation type="unfinished"></translation>
+        <translation>Atterrissage avant le décollage</translation>
     </message>
     <message>
         <location filename="../../../src/flightlog/FlightEditor.cpp" line="218"/>
         <source>Flight time more than 12 h</source>
-        <translation type="unfinished">Durée du vol supérieure à 12 h</translation>
+        <translation>Temps de vol supérieur à 12 h</translation>
     </message>
     <message>
         <location filename="../../../src/flightlog/FlightEditor.cpp" line="221"/>
         <source>On-block time before landing</source>
-        <translation type="unfinished"></translation>
+        <translation>Heure on-block avant l&apos;atterrissage</translation>
     </message>
     <message>
         <location filename="../../../src/flightlog/FlightEditor.cpp" line="224"/>
         <source>More than 1 h between landing and on-block</source>
-        <translation type="unfinished">Plus d’une heure entre l’atterrissage et le calage</translation>
+        <translation>Plus d&apos;1 h entre atterrissage et on-block</translation>
     </message>
     <message>
         <location filename="../../../src/flightlog/FlightEditor.cpp" line="227"/>
         <source>On-block time before takeoff</source>
-        <translation type="unfinished"></translation>
+        <translation>Heure on-block avant le décollage</translation>
     </message>
 </context>
 <context>
@@ -3222,12 +3221,12 @@ Message: Enroute Flight Navigation
     <message>
         <location filename="../../../src/flightlog/FlightLogBackground.cpp" line="307"/>
         <source>Flight Detection Paused</source>
-        <translation type="unfinished"></translation>
+        <translation>Détection de vol en pause</translation>
     </message>
     <message>
         <location filename="../../../src/flightlog/FlightLogBackground.cpp" line="308"/>
         <source>Open the app to resume automatic flight detection.</source>
-        <translation type="unfinished"></translation>
+        <translation>Ouvrez l&apos;application pour reprendre la détection automatique de vol.</translation>
     </message>
     <message>
         <source>The flight log file could not be read and has been reset (%1). Your previous flight log data is no longer available.</source>
@@ -3261,17 +3260,17 @@ Message: Enroute Flight Navigation
     <message>
         <location filename="../../../src/flightlog/FlightLog.cpp" line="85"/>
         <source>The flight could not be saved in the flight log. The app keeps the flight and tries again to save it. Reason: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Le vol n&apos;a pas pu être enregistré dans le carnet de vol. L&apos;application conserve le vol et réessaiera de l&apos;enregistrer. Raison : %1</translation>
     </message>
     <message>
         <location filename="../../../src/flightlog/FlightLog.cpp" line="89"/>
         <source>The flight from %1 could not be saved in the flight log. The app keeps the flight and tries again to save it. Reason: %2</source>
-        <translation type="unfinished"></translation>
+        <translation>Le vol au départ de %1 n&apos;a pas pu être enregistré dans le carnet de vol. L&apos;application conserve le vol et réessaiera de l&apos;enregistrer. Raison : %2</translation>
     </message>
     <message>
         <location filename="../../../src/flightlog/FlightLog.cpp" line="489"/>
         <source>The file was written by a newer version of this app and cannot be imported with this version.</source>
-        <translation type="unfinished"></translation>
+        <translation>Le fichier a été créé par une version plus récente de cette application et ne peut pas être importé avec cette version.</translation>
     </message>
     <message>
         <location filename="../../../src/flightlog/FlightLog.cpp" line="535"/>
@@ -3320,17 +3319,17 @@ Message: Enroute Flight Navigation
     <message>
         <location filename="../../../src/flightlog/FlightLogStorage.cpp" line="353"/>
         <source>The flight log could not be opened. Changes to the flight log cannot be saved. Reason: %1</source>
-        <translation>Le journal de vol n’a pas pu être ouvert. Les modifications apportées au journal de vol ne peuvent pas être enregistrées. Raison : %1</translation>
+        <translation>Le carnet de vol n&apos;a pas pu être ouvert. Les modifications apportées au carnet de vol ne peuvent pas être enregistrées. Raison : %1</translation>
     </message>
     <message>
         <location filename="../../../src/flightlog/FlightLogStorage.cpp" line="333"/>
         <source>The flight log file could not be read and has been reset (%1). Your previous flight log data is no longer available.</source>
-        <translation>Le fichier du journal de vol n’a pas pu être lu et a été réinitialisé (%1). Vos données précédentes du journal de vol ne sont plus disponibles.</translation>
+        <translation>Le fichier du carnet de vol n&apos;a pas pu être lu et a été réinitialisé (%1). Les données précédentes de votre carnet de vol ne sont plus disponibles.</translation>
     </message>
     <message>
         <location filename="../../../src/flightlog/FlightLogStorage.cpp" line="305"/>
         <source>The flight log was saved by a newer version of this app and cannot be used with this version. Changes to the flight log cannot be saved.</source>
-        <translation type="unfinished"></translation>
+        <translation>Le carnet de vol a été enregistré par une version plus récente de cette application et ne peut pas être utilisé avec cette version. Les modifications du carnet de vol ne peuvent pas être enregistrées.</translation>
     </message>
     <message>
         <location filename="../../../src/flightlog/FlightLogStorage.cpp" line="359"/>
@@ -3348,7 +3347,7 @@ Message: Enroute Flight Navigation
     <message>
         <location filename="../../../src/flightlog/FlightLogStorage.cpp" line="467"/>
         <source>The flight log could not be read. Reason: %1</source>
-        <translation>Le journal de vol n’a pas pu être lu. Raison : %1</translation>
+        <translation>Le carnet de vol n&apos;a pas pu être lu. Raison : %1</translation>
     </message>
 </context>
 <context>
@@ -12622,7 +12621,7 @@ en programmation C++/Qt et avec les sytèmes Apple, contactez-nous via GitHub.&l
     <message>
         <location filename="../../../src/qml/main.qml" line="1130"/>
         <source>Flight log error</source>
-        <translation>Erreur du journal de vol</translation>
+        <translation>Erreur du carnet de vol</translation>
     </message>
     <message>
         <source>The flight log could not be saved to storage. Recent changes will be lost when the app closes.</source>
