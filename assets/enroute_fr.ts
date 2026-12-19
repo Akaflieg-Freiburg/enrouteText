@@ -11228,12 +11228,12 @@ en programmation C++/Qt et avec les sytèmes Apple, contactez-nous via GitHub.&l
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="1950"/>
         <source>rough, wave height 2.5 to 4 meters</source>
-        <translation>agitée, hauteur de vague entre 2.5 et 4 mètres</translation>
+        <translation>forte, hauteur de vague entre 2.5 et 4 mètres</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="1953"/>
         <source>very rough, wave height 4 to 6 meters</source>
-        <translation>très agitée, hauteur de vague entre 4 et 6 mètres</translation>
+        <translation>très forte, hauteur de vague entre 4 et 6 mètres</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="1956"/>
