@@ -14138,8 +14138,8 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="2534"/>
-        <source>Color code BLUE+: visibility &gt;8000 m or lowest cloud base height &gt;2000 ft</source>
-        <translation>Kod koloru NIEBIESKI+: widzialność &gt;8000 m lub najniższa wysokość podstawy chmur &gt;2000 stóp</translation>
+        <source>Color code BLUE+: visibility &gt;8000 m and lowest cloud base height ≥20000 ft</source>
+        <translation>Kod koloru NIEBIESKI+: widzialność &gt;8000 m i najniższa wysokość podstawy chmur ≥20000 stóp</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="2544"/>

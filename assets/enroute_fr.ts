@@ -11584,8 +11584,8 @@ en programmation C++/Qt et avec les sytèmes Apple, contactez-nous via GitHub.&l
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="2534"/>
-        <source>Color code BLUE+: visibility &gt;8000 m or lowest cloud base height &gt;2000 ft</source>
-        <translation>Code BLEU+ : visibilité &gt;8000 m ou base des nuages &gt;2000 ft</translation>
+        <source>Color code BLUE+: visibility &gt;8000 m and lowest cloud base height ≥20000 ft</source>
+        <translation>Code BLEU+ : visibilité &gt;8000 m et base des nuages ≥20000 ft</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="2544"/>

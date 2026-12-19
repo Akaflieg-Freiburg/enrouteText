@@ -11048,8 +11048,8 @@ můžeme získat.&lt;/p&gt;
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="2534"/>
-        <source>Color code BLUE+: visibility &gt;8000 m or lowest cloud base height &gt;2000 ft</source>
-        <translation>Barevný kód BLUE+: dohlednost &gt;8000 m nebo výška základny nejnižší oblačnosti &gt;2000 ft</translation>
+        <source>Color code BLUE+: visibility &gt;8000 m and lowest cloud base height ≥20000 ft</source>
+        <translation>Barevný kód BLUE+: dohlednost &gt;8000 m a výška základny nejnižší oblačnosti ≥20000 ft</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="2544"/>

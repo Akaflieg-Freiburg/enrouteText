@@ -13342,8 +13342,8 @@ por favor, póngase en contacto con nosotros abriendo una solicitud GitHub.&lt;/
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="2534"/>
-        <source>Color code BLUE+: visibility &gt;8000 m or lowest cloud base height &gt;2000 ft</source>
-        <translation>Código de color AZUL+: visibilidad &gt;8000 m o altura mínima de la base de la nube &gt;2000 pies</translation>
+        <source>Color code BLUE+: visibility &gt;8000 m and lowest cloud base height ≥20000 ft</source>
+        <translation>Código de color AZUL+: visibilidad &gt;8000 m y altura mínima de la base de la nube ≥20000 pies</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="2544"/>
