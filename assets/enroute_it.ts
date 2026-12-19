@@ -1958,7 +1958,7 @@ la nostra App.&lt;/p&gt;
     <message>
         <location filename="../../../src/dataManagement/SSLErrorHandler.cpp" line="78"/>
         <source>On recent devices, this problem is a strong indication that your internet connection is being manipulated.</source>
-        <translation>Sui dispositivi recenti, questo problema è un forte sintomo che la tua connessione Internet è stata manipolata.</translation>
+        <translation>Sui dispositivi recenti, questo problema è un forte sintomo che la tua connessione Internet viene manipolata.</translation>
     </message>
 </context>
 <context>
@@ -7375,7 +7375,7 @@ mettiti in contatto con noi aprendo un problema di GitHub.&lt;/p&gt;
     <message>
         <location filename="../../../src/qml/pages/Positioning.qml" line="168"/>
         <source>True altitude AGL or AMSL is the vertical distance from the aircraft to the terrain or to the mean sea level, respectively.</source>
-        <translation>Le quote AGL o AMSL sono rispettivamente la distanza verticale dell&apos;aeromobile dal terreno o dal livello medio del mare.</translation>
+        <translation>Le quote reali AGL o AMSL sono rispettivamente la distanza verticale dell&apos;aeromobile dal terreno o dal livello medio del mare.</translation>
     </message>
     <message>
         <source>Altitude</source>
