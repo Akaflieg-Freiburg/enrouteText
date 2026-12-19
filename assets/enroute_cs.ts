@@ -322,7 +322,7 @@
         <location filename="../../../src/qml/pages/AircraftPage.qml" line="348"/>
         <location filename="../../../src/qml/pages/AircraftPage.qml" line="593"/>
         <source>Cruise</source>
-        <translation>Přímý let</translation>
+        <translation>Cestovní let</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/AircraftPage.qml" line="427"/>
@@ -444,7 +444,7 @@
         <location filename="../../../src/qml/pages/BugReportPage.qml" line="92"/>
         <location filename="../../../src/qml/pages/BugReportPage.qml" line="273"/>
         <source>Report a bug or make a suggestion for improvement</source>
-        <translation>Nahlasit chybu nebo návrh na zlepšení</translation>
+        <translation>Nahlásit chybu nebo návrh na zlepšení</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/BugReportPage.qml" line="95"/>
@@ -483,7 +483,7 @@
 &lt;h4&gt;Thank you for your help!&lt;/h4&gt;
 </source>
         <translation>
-&lt;h4&gt;Děkujeme za vaší pomoc!&lt;/h4&gt;
+&lt;h4&gt;Děkujeme za vaši pomoc!&lt;/h4&gt;
 </translation>
     </message>
     <message>
@@ -516,12 +516,12 @@ GitHub by e-mail.&lt;/p&gt;
 &lt;p&gt;Jako mnoho jiných softwarových projektů, vývojáři
 &lt;strong&gt;Enroute Flight Navigation&lt;/strong&gt; používají webový
 nástroj &lt;a href=&apos;https://github.com&apos;&gt;GitHub&lt;/a&gt; pro
-koordinaci své práce. Žádáme vás timto o využití GitHub pro
+koordinaci své práce. Žádáme vás tímto o využití GitHub pro
 zadání vašeho ohlášení. To zajistí, že se vaše ohlášení 
 dostane ke správným lidem, nebude zapomenuto,
-a budete informování o pokroku při řešení.&lt;/p&gt;
+a budete informováni o pokroku při řešení.&lt;/p&gt;
 
-&lt;p&gt;Použijte prosím níže uvedené tlačítko pro navigaci na naší GitHub Issue
+&lt;p&gt;Použijte prosím níže uvedené tlačítko pro navigaci na naši GitHub Issue
 stránku a zkontrolujte, jestli váš problém již nebyl ohlášen.
 Pokud ne, vytvořte prosím nové ohlášení. Pokud raději používáte 
 váš stolní počítač, můžete si rovněž poslat odkaz na
@@ -563,21 +563,21 @@ comes first!&lt;/p&gt;
 &lt;h3&gt;Thank you for your help!&lt;/h3&gt;
 </source>
         <translation>
-&lt;p&gt;Pokud máte potíže s GitHub, můžete pro kontakt použít 
+&lt;p&gt;Pokud máte potíže s GitHub, můžete kontaktovat 
 &lt;a href=&apos;mailto:ms@squawk-vfr.de?subject=Enroute Flight 
-Navigation, Issue Report&apos;&gt;Markus Sachs&lt;/a&gt; e.mail.
-Markus se dobrovolně přihlásil být nápomocen naším uživatelům 
+Navigation, Issue Report&apos;&gt;Markuse Sachse&lt;/a&gt; e-mailem.
+Markus se dobrovolně přihlásil být nápomocen našim uživatelům 
 ve svém volném čase. Hovoří německy a anglicky.&lt;/p&gt;
 
 &lt;p&gt;Mějte prosím na vědomí, že &lt;strong&gt;Enroute Flight 
 Navigation&lt;/strong&gt; je programován velmi malou skupinou 
-nadšenců létání, jako služba letecké komunitě. 
+nadšenců létání v jejich volném čase, jako služba letecké komunitě. 
 Vývoj kvalitního softwaru zabere mnoho času, 
 prosíme tímto o pochopení, že nejsme schopni 
 naimplementovat všechny požadavky. Opravy chyb 
 mají vždy přednost.&lt;/p&gt;
 
-&lt;h3&gt;Děkujememe za vaší pomoc!&lt;/h3&gt;
+&lt;h3&gt;Děkujeme za vaši pomoc!&lt;/h3&gt;
 </translation>
     </message>
     <message>
@@ -613,7 +613,7 @@ mají vždy přednost.&lt;/p&gt;
     <message>
         <location filename="../../../src/qml/pages/BugReportPage.qml" line="305"/>
         <source>Thank you for your help!</source>
-        <translation>Děkujeme za vaší pomoc!</translation>
+        <translation>Děkujeme za vaši pomoc!</translation>
     </message>
 </context>
 <context>
@@ -824,7 +824,7 @@ mají vždy přednost.&lt;/p&gt;
     <message>
         <location filename="../../../src/qml/pages/ConnectionManager.qml" line="325"/>
         <source>When using this service, &lt;strong&gt;Enroute Flight Navigation&lt;/strong&gt; will send your position data to servers of the Open Glider Network at regular intervals.</source>
-        <translation>Při používání této služby bude &lt;strong&gt;Enroute Flight Navigation&lt;/strong&gt; v pravidlených intervalech posílat vaší polohu do Open Glider Network.</translation>
+        <translation>Při používání této služby bude &lt;strong&gt;Enroute Flight Navigation&lt;/strong&gt; v pravidelných intervalech posílat vaši polohu do Open Glider Network.</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/ConnectionManager.qml" line="326"/>
@@ -921,7 +921,7 @@ mají vždy přednost.&lt;/p&gt;
     <message>
         <location filename="../../../src/qml/pages/ConnectionManager.qml" line="487"/>
         <source>Add Serial Port Connection</source>
-        <translation>Přidat seriové spojení</translation>
+        <translation>Přidat sériové spojení</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/ConnectionManager.qml" line="501"/>
@@ -1144,7 +1144,7 @@ mají vždy přednost.&lt;/p&gt;
     <message>
         <location filename="../../../src/dataManagement/Downloadable_SingleFile.cpp" line="572"/>
         <source>while following redirects, the network access API detected a redirect from an encrypted protocol (https) to an unencrypted one (http)</source>
-        <translation>při následování přesměrování detekovalo API pro síťové spojení  přesměrování z šifrovaného protokolu (https) na nešifrovaný (http)</translation>
+        <translation>při následování přesměrování detekovalo API pro síťové spojení přesměrování z šifrovaného protokolu (https) na nešifrovaný (http)</translation>
     </message>
     <message>
         <location filename="../../../src/dataManagement/Downloadable_SingleFile.cpp" line="577"/>
@@ -1249,7 +1249,7 @@ mají vždy přednost.&lt;/p&gt;
     <message>
         <location filename="../../../src/dataManagement/Downloadable_SingleFile.cpp" line="667"/>
         <source>a breakdown in protocol was detected (parsing error, invalid or unexpected responses, etc.)</source>
-        <translation>byla detekována chyba ve zpracování protokolu (chyba při extrakci údajů, nevalidní nebo neočekávané odpovědí, apod.)</translation>
+        <translation>byla detekována chyba ve zpracování protokolu (chyba při extrakci údajů, nevalidní nebo neočekávané odpovědi apod.)</translation>
     </message>
     <message>
         <location filename="../../../src/dataManagement/Downloadable_SingleFile.cpp" line="672"/>
@@ -1272,7 +1272,7 @@ mají vždy přednost.&lt;/p&gt;
     <message>
         <location filename="../../../src/dataManagement/SSLErrorHandler.cpp" line="57"/>
         <source>Enroute is unable to establish a secure internet connection to one or several servers.</source>
-        <translation>Enroute nedokáže navázat zabezpečené internetové spojení k jednomu nebo více serverů.</translation>
+        <translation>Enroute nedokáže navázat zabezpečené internetové spojení k jednomu nebo více serverům.</translation>
     </message>
     <message>
         <location filename="../../../src/dataManagement/SSLErrorHandler.cpp" line="65"/>
@@ -1282,12 +1282,12 @@ mají vždy přednost.&lt;/p&gt;
     <message>
         <location filename="../../../src/dataManagement/SSLErrorHandler.cpp" line="69"/>
         <source>On older Android devices, the problem is most likely caused by outdated security certificates in your system.  Certificates can only be installed by the hardware manufacturer via system updates. If your device has not received any system security updates in a while, then secure internet connections are no longer possible. &lt;a href=&apos;https://akaflieg-freiburg.github.io/enrouteManual/forward.html#networksecurity&apos;&gt;See the platform notes in the manual&lt;/a&gt; for more details.</source>
-        <translation>Na starších Android zařízeních je problém pravděpodobně způsoben zastaralými bezpečnostními certifikáty ve vašem systému. Certifikáty mohou být instalovány pouze výrobcem skrze systémové aktualizace. Pokud vaše zařízení nebylo dlouho aktualizováno, zabezpečné internetové připojení není možné. &lt;a href=&apos;https://akaflieg-freiburg.github.io/enrouteManual/forward.html#networksecurity&apos;&gt;Viz. poznámky k platformám v návodu pro více podrobností.&lt;/a&gt;.</translation>
+        <translation>Na starších Android zařízeních je problém pravděpodobně způsoben zastaralými bezpečnostními certifikáty ve vašem systému. Certifikáty mohou být instalovány pouze výrobcem skrze systémové aktualizace. Pokud vaše zařízení nebylo dlouho aktualizováno, zabezpečené internetové připojení není možné. &lt;a href=&apos;https://akaflieg-freiburg.github.io/enrouteManual/forward.html#networksecurity&apos;&gt;Viz poznámky k platformám v návodu pro více podrobností&lt;/a&gt;.</translation>
     </message>
     <message>
         <location filename="../../../src/dataManagement/SSLErrorHandler.cpp" line="78"/>
         <source>On recent devices, this problem is a strong indication that your internet connection is being manipulated.</source>
-        <translation>Na novějších zařízení, tento problém je závažným indikátorem, že s vaším internetovým připojením je manipulováno.</translation>
+        <translation>Na novějších zařízeních je tento problém závažným indikátorem, že s vaším internetovým připojením je manipulováno.</translation>
     </message>
 </context>
 <context>
@@ -1345,7 +1345,7 @@ mají vždy přednost.&lt;/p&gt;
     <message>
         <location filename="../../../src/qml/pages/DataManagerPage.qml" line="269"/>
         <source>Locate your file in the browser, then select &apos;Open with&apos; from the share menu, and choose Enroute</source>
-        <translation>Vyhledejte soubor ve vašem prohlížečí, následně vyberte &apos;Otevřít v&apos; v menu pro sdílení a zvolte Enroute</translation>
+        <translation>Vyhledejte soubor ve vašem prohlížeči, následně vyberte &apos;Otevřít v&apos; v menu pro sdílení a zvolte Enroute</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/DataManagerPage.qml" line="282"/>
@@ -1360,7 +1360,7 @@ mají vždy přednost.&lt;/p&gt;
     <message>
         <location filename="../../../src/qml/pages/DataManagerPage.qml" line="289"/>
         <source>OpenAir Airspace Data (*.txt)</source>
-        <translation>Letecké vzdušné soubory OpenAir (*.txt)</translation>
+        <translation>Data vzdušných prostorů OpenAir (*.txt)</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/DataManagerPage.qml" line="290"/>
@@ -1420,7 +1420,7 @@ mají vždy přednost.&lt;/p&gt;
     <message>
         <location filename="../../../src/qml/pages/DataManagerPage.qml" line="547"/>
         <source>There are no approach charts installed. The &lt;a href=&apos;x&apos;&gt;manual&lt;/a&gt; explains how to install and use them.</source>
-        <translation>Nejsou nainstalováný žádné mapy pro vizuální přiblížení. V&lt;a href=&apos;x&apos;&gt;manuálu&lt;/a&gt; můžete najít návod pro jejich instalaci.</translation>
+        <translation>Nejsou nainstalovány žádné mapy pro vizuální přiblížení. V &lt;a href=&apos;x&apos;&gt;manuálu&lt;/a&gt; můžete najít návod k jejich instalaci a použití.</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/DataManagerPage.qml" line="548"/>
@@ -1635,7 +1635,7 @@ Zpráva:  Enroute Flight Navigation
     <message>
         <location filename="../../../src/qml/dialogs/FirstRunDialog.qml" line="51"/>
         <source>&lt;strong&gt;This app is no substitute for proper flight preparation or good pilotage.&lt;/strong&gt; We hope you enjoy the app and that you do find it useful.</source>
-        <translation>&lt;strong&gt;Tato aplikace nenahrazuje předletovou přípravu či správnou pilotáž.&lt;/strong&gt; Doufáme, že se vám aplikace bude líbit a že jí shledáte užitečnou.</translation>
+        <translation>&lt;strong&gt;Tato aplikace nenahrazuje předletovou přípravu či správnou pilotáž.&lt;/strong&gt; Doufáme, že se vám aplikace bude líbit a že ji shledáte užitečnou.</translation>
     </message>
     <message>
         <location filename="../../../src/qml/dialogs/FirstRunDialog.qml" line="52"/>
@@ -1665,7 +1665,7 @@ Zpráva:  Enroute Flight Navigation
     <message>
         <location filename="../../../src/qml/dialogs/FirstRunDialog.qml" line="196"/>
         <source>Regretfully, we do not offer maps for your present location (%1).</source>
-        <translation>Pro vaší lokalitu (%1) bohužel nejsou k dispozici žádné mapy.</translation>
+        <translation>Pro vaši lokalitu (%1) bohužel nejsou k dispozici žádné mapy.</translation>
     </message>
     <message>
         <location filename="../../../src/qml/dialogs/FirstRunDialog.qml" line="198"/>
@@ -1699,12 +1699,12 @@ Zpráva:  Enroute Flight Navigation
     <message>
         <location filename="../../../src/qml/dialogs/FirstRunDialog.qml" line="217"/>
         <source>Please grant location permissions, so we can suggest maps to download.</source>
-        <translation>Přidělte prosím aplikaci oprávnění k polohovám údajům, abychom vám mohli nabídnout vhodné mapy ke stažení.</translation>
+        <translation>Přidělte prosím aplikaci oprávnění k polohovým údajům, abychom vám mohli nabídnout vhodné mapy ke stažení.</translation>
     </message>
     <message>
         <location filename="../../../src/qml/dialogs/FirstRunDialog.qml" line="222"/>
         <source>We&apos;re unable to suggest maps to download because the location permission was denied.</source>
-        <translation>Nemůžeme vám doporučit mapy ke stažení, protože aplikaci nebylo uděleno povolené k přístupu k polohovým údajům.</translation>
+        <translation>Nemůžeme vám doporučit mapy ke stažení, protože aplikaci nebylo uděleno povolení k přístupu k polohovým údajům.</translation>
     </message>
     <message>
         <location filename="../../../src/qml/dialogs/FirstRunDialog.qml" line="268"/>
@@ -1714,7 +1714,7 @@ Zpráva:  Enroute Flight Navigation
     <message>
         <location filename="../../../src/qml/dialogs/FirstRunDialog.qml" line="307"/>
         <source>For the full list of maps, close this dialog, open the main menu and go to &apos;Library/Maps and Data&apos;. It is also possible to import raster maps into this app. Check the manual for details.</source>
-        <translation>Pro kompletní seznam map zavřete toto okno a navigujte do hlavního menu do sekce &quot;Knihovna/Mapy a data&quot;. Do aplikace lze také naimportovat rasterové mapy - podrobnější informace jsou dostupny v návodu.</translation>
+        <translation>Pro kompletní seznam map zavřete toto okno a navigujte do hlavního menu do sekce &quot;Knihovna/Mapy a údaje&quot;. Do aplikace lze také naimportovat rasterové mapy - podrobnější informace jsou dostupny v návodu.</translation>
     </message>
     <message>
         <location filename="../../../src/qml/dialogs/FirstRunDialog.qml" line="366"/>
@@ -2459,7 +2459,7 @@ Zpráva:  Enroute Flight Navigation
     <message>
         <location filename="../../../src/qml/pages/FlightRouteEditor.qml" line="140"/>
         <source>Locate your file in the browser, then select &apos;Open with&apos; from the share menu, and choose Enroute</source>
-        <translation>Vyhledejte soubor ve vašem prohlížečí, následně vyberte &apos;Otevřít v&apos; v menu pro sdílení a zvolte Enroute</translation>
+        <translation>Vyhledejte soubor ve vašem prohlížeči, následně vyberte &apos;Otevřít v&apos; v menu pro sdílení a zvolte Enroute</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/FlightRouteEditor.qml" line="152"/>
@@ -2685,7 +2685,7 @@ Zpráva:  Enroute Flight Navigation
     <message>
         <location filename="../../../src/qml/pages/FlightRouteEditor.qml" line="1142"/>
         <source>&lt;h3&gt;Sorry!&lt;/h3&gt;&lt;p&gt;No waypoints match your filter criteria.&lt;/p&gt;</source>
-        <translation>&lt;h3&gt;Omlouváme se!&lt;/h3&gt;&lt;p&gt;Žádné navigační body neodpovídají vaším vyhledávaným údajům.&lt;/p&gt;</translation>
+        <translation>&lt;h3&gt;Omlouváme se!&lt;/h3&gt;&lt;p&gt;Žádné navigační body neodpovídají vašim vyhledávaným údajům.&lt;/p&gt;</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/FlightRouteEditor.qml" line="1185"/>
@@ -2859,7 +2859,7 @@ Zpráva:  Enroute Flight Navigation
     <message>
         <location filename="../../../src/qml/pages/FlightRouteLibrary.qml" line="447"/>
         <source>&lt;h3&gt;Sorry!&lt;/h3&gt;&lt;p&gt;No flight routes available. To add a route here, choose &apos;Flight Route&apos; from the main menu, edit a route and save it to the library.&lt;/p&gt;</source>
-        <translation>&lt;h3&gt;Omlouváme se!&lt;/h3&gt;&lt;p&gt;Žádne tratě nejsou k dispozici. Pro přidání zvolte &apos;Trať&apos; z hlavní nabídky, upravte trať a uložtě jí do knihovny.&lt;/p&gt;</translation>
+        <translation>&lt;h3&gt;Omlouváme se!&lt;/h3&gt;&lt;p&gt;Žádné tratě nejsou k dispozici. Pro přidání zvolte &apos;Trať&apos; z hlavní nabídky, upravte trať a uložte ji do knihovny.&lt;/p&gt;</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/FlightRouteLibrary.qml" line="448"/>
@@ -2983,7 +2983,7 @@ Zpráva:  Enroute Flight Navigation
     <message>
         <location filename="../../../src/qml/dialogs/FlightRouteSaveDialog.qml" line="154"/>
         <source>The route &lt;strong&gt;%1&lt;/strong&gt; already exists in the library. Do you wish to overwrite it?</source>
-        <translation>Trať &lt;strong&gt;%1&lt;/strong&gt; již v knihovně existuje. Chcete jí přepsat?</translation>
+        <translation>Trať &lt;strong&gt;%1&lt;/strong&gt; již v knihovně existuje. Chcete ji přepsat?</translation>
     </message>
 </context>
 <context>
@@ -3720,12 +3720,12 @@ Zpráva:  Enroute Flight Navigation
     <message>
         <location filename="../../../src/qml/pages/InfoPage.qml" line="262"/>
         <source>This page presents four tabs with information about the app, its authors, the software license, and the current system.</source>
-        <translation>Tato stránka obsahuje čtyři záložky s informacemi o aplikaci, autorech, licenci pro používání softwaru, a informaci o systému.</translation>
+        <translation>Tato stránka obsahuje čtyři záložky s informacemi o aplikaci, autorech, licenci pro používání softwaru a o systému.</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/InfoPage.qml" line="263"/>
         <source>System information can be helpful to the developers when you report a bug. The button &apos;Share Info&apos; at the bottom of the &apos;System&apos; tab can be used to forward this information to the developers.</source>
-        <translation>Systémové informace mohou být užitečné pro vývojáře, v případě, že chcete nahlásit chybu. Pro sdílení těchto informací vývojářům můžete použít tlačítko &quot;Sdílet informace&quot; na konci záložky &quot;System&quot;.</translation>
+        <translation>Systémové informace mohou být užitečné pro vývojáře v případě, že chcete nahlásit chybu. Pro sdílení těchto informací vývojářům můžete použít tlačítko &quot;Sdílet informace&quot; na konci záložky &quot;Systém&quot;.</translation>
     </message>
 </context>
 <context>
@@ -3808,7 +3808,7 @@ Zpráva:  Enroute Flight Navigation
 &lt;li&gt;&lt;strong&gt;German:&lt;/strong&gt; Markus Sachs. Markus flies trikes and is an enthusiastic &apos;Co&apos; on everything else that flies.&lt;/li&gt;
 </source>
         <translation>
-&lt;li&gt;&lt;strong&gt;Němčina:&lt;/strong&gt; Markus Sachs. Markus létá na trikách a je nadšeným „druhým pilotem“ na všem ostatním, co létá.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Němčina:&lt;/strong&gt; Markus Sachs. Markus létá na motorových rogalech a je nadšeným „druhým pilotem“ na všem ostatním, co létá.&lt;/li&gt;
 </translation>
     </message>
     <message>
@@ -4319,7 +4319,7 @@ Zpráva:  Enroute Flight Navigation
     <message>
         <location filename="../../../src/qml/items/MFM.qml" line="533"/>
         <source>Choose &lt;a href=&apos;xx&apos;&gt;Library/Maps and Data&lt;/a&gt; to open the map management page.</source>
-        <translation>Pro správu map zvolte &lt;a href=&apos;xx&apos;&gt;Knihovna/Mapy a data&lt;/a&gt;.</translation>
+        <translation>Pro správu map zvolte &lt;a href=&apos;xx&apos;&gt;Knihovna/Mapy a údaje&lt;/a&gt;.</translation>
     </message>
     <message>
         <source>Map Mode: Autopan</source>
@@ -4554,12 +4554,12 @@ Zpráva:  Enroute Flight Navigation
     <message>
         <location filename="../../../src/qml/pages/Nearby.qml" line="31"/>
         <source>Nearby Waypoints</source>
-        <translation>Blízký navigační bod</translation>
+        <translation>Blízké navigační body</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/Nearby.qml" line="104"/>
         <source>&lt;h3&gt;Sorry!&lt;/h3&gt;&lt;p&gt;No aerodrome data available. Please make sure that an aviation map is installed.&lt;/p&gt;</source>
-        <translation>&lt;h3&gt;Omlouváme se!&lt;/h3&gt;&lt;p&gt;Žádné letištní údaje nejsou k dispozici. Ujistěte se prosím, že je neinstalována letecká mapa.&lt;/p&gt;</translation>
+        <translation>&lt;h3&gt;Omlouváme se!&lt;/h3&gt;&lt;p&gt;Žádné letištní údaje nejsou k dispozici. Ujistěte se prosím, že je nainstalována letecká mapa.&lt;/p&gt;</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/Nearby.qml" line="128"/>
@@ -4647,7 +4647,7 @@ Zpráva:  Enroute Flight Navigation
     <message>
         <location filename="../../../src/notification/NotificationManager.cpp" line="310"/>
         <source>Alert!</source>
-        <translation>Upozornění!</translation>
+        <translation>Výstraha!</translation>
     </message>
     <message>
         <location filename="../../../src/notification/NotificationManager.cpp" line="370"/>
@@ -4788,7 +4788,7 @@ můžeme získat.&lt;/p&gt;
     <message>
         <location filename="../../../src/qml/dialogs/PasswordDialog.qml" line="42"/>
         <source>Enter the password for the traffic data receiver in the WiFi network &lt;strong&gt;%1&lt;/strong&gt;.</source>
-        <translation>Zadejte heslo pro prijímač provozu &lt;strong&gt;%1&lt;/strong&gt;.</translation>
+        <translation>Zadejte heslo pro přijímač provozu v síti WiFi &lt;strong&gt;%1&lt;/strong&gt;.</translation>
     </message>
     <message>
         <location filename="../../../src/qml/dialogs/PasswordDialog.qml" line="56"/>
@@ -4968,12 +4968,12 @@ můžeme získat.&lt;/p&gt;
     <message>
         <location filename="../../../src/qml/pages/Positioning.qml" line="139"/>
         <source>True Track</source>
-        <translation>Skutečný kurz</translation>
+        <translation>Skutečný traťový úhel</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/Positioning.qml" line="148"/>
         <source>Error (True Track)</source>
-        <translation>Odchylka skutečného kurzu</translation>
+        <translation>Odchylka (skutečný traťový úhel)</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/Positioning.qml" line="168"/>
@@ -5000,7 +5000,7 @@ můžeme získat.&lt;/p&gt;
     <message>
         <location filename="../../../src/qml/pages/Positioning.qml" line="169"/>
         <source>&lt;strong&gt;Warning:&lt;/strong&gt; Vertical airspace limits are defined in terms of barometric altitude. Depending on weather, true altitude and barometric altitude may differ substantially. &lt;strong&gt;Never use true altitude to judge the vertical distance from your aircraft to an airspace boundary.&lt;/strong&gt;</source>
-        <translation>&lt;strong&gt;Upozornění:&lt;/strong&gt; Vertikální hranice vzdušných prostorů jsou definovány skrze tlakovou výšku. V závislosti na počasí se skutečná výška a tlaková výška mohou lišit. &lt;strong&gt;Nikdy nepoužívejte skutečnou výšku za účelem posuzování vzdálenosti od vertikálních hranic vzdušných prostorů.&lt;/strong&gt;</translation>
+        <translation>&lt;strong&gt;Upozornění:&lt;/strong&gt; Vertikální hranice vzdušných prostorů jsou definovány pomocí barometrické výšky. V závislosti na počasí se skutečná výška a barometrická výška mohou podstatně lišit. &lt;strong&gt;Nikdy nepoužívejte skutečnou výšku za účelem posuzování vzdálenosti od vertikálních hranic vzdušných prostorů.&lt;/strong&gt;</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/Positioning.qml" line="159"/>
@@ -5063,7 +5063,7 @@ můžeme získat.&lt;/p&gt;
     <message>
         <location filename="../../../src/positioning/PositionInfoSource_Satellite.cpp" line="73"/>
         <source>Access denied</source>
-        <translation>Přístup zamitnut</translation>
+        <translation>Přístup zamítnut</translation>
     </message>
     <message>
         <location filename="../../../src/positioning/PositionInfoSource_Satellite.cpp" line="79"/>
@@ -5235,7 +5235,7 @@ můžeme získat.&lt;/p&gt;
     <message>
         <location filename="../../../src/qml/dialogs/PrivacyWarning.qml" line="61"/>
         <source>Click OK only if you agree with the terms and privacy policies of that site.</source>
-        <translation>Pokud souhlasíte s podmínkami pro použítí a s podmínkami pro ochranu soukromí dané stránky, klikněte na OK.</translation>
+        <translation>Pokud souhlasíte s podmínkami pro použití a s podmínkami pro ochranu soukromí dané stránky, klikněte na OK.</translation>
     </message>
     <message>
         <location filename="../../../src/qml/dialogs/PrivacyWarning.qml" line="79"/>
@@ -6318,7 +6318,7 @@ můžeme získat.&lt;/p&gt;
     <message>
         <location filename="../../../src/qml/pages/SettingsPage.qml" line="218"/>
         <source>The “Night Mode” of Enroute Flight Navigation is similar to the “Dark Mode” found in many other apps. We designed the night mode for pilots performing VFR flights by night, whose eyes have adapted to the darkness. Compared with other apps, you will find that the display is quite dark indeed.</source>
-        <translation>&quot;Noční režim&quot; Enroute Flight Navigation je podobný “Tmavému režimu” ostatních aplikací. Tento režim je navržen pro piloty, provádějící VFR lety v noci, jejichž oči se adaptovaly na tmu. V porovnání s ostaními aplikacemi je noční režim této aplikace opravdu hodně tmavý.</translation>
+        <translation>&quot;Noční režim&quot; Enroute Flight Navigation je podobný “Tmavému režimu” ostatních aplikací. Tento režim je navržen pro piloty, provádějící VFR lety v noci, jejichž oči se adaptovaly na tmu. V porovnání s ostatními aplikacemi je noční režim této aplikace opravdu hodně tmavý.</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/SettingsPage.qml" line="225"/>
@@ -6361,7 +6361,7 @@ můžeme získat.&lt;/p&gt;
     <message>
         <location filename="../../../src/qml/pages/SettingsPage.qml" line="278"/>
         <source>System</source>
-        <translation>System</translation>
+        <translation>Systém</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/SettingsPage.qml" line="288"/>
@@ -6408,7 +6408,7 @@ můžeme získat.&lt;/p&gt;
     <message>
         <location filename="../../../src/qml/pages/SettingsPage.qml" line="333"/>
         <source>Use this item to register traffic data receivers that connect via Bluetooth.</source>
-        <translation>Touto položkou přidáte přijímače leteckého rovozu, připojované přes Bluetooth.</translation>
+        <translation>Touto položkou přidáte přijímače leteckého provozu, připojované přes Bluetooth.</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/SettingsPage.qml" line="340"/>
@@ -6430,7 +6430,7 @@ můžeme získat.&lt;/p&gt;
     <message>
         <location filename="../../../src/qml/pages/SettingsPage.qml" line="378"/>
         <source>This entry is visible if you have connected to a traffic data receiver that requires a password in addition to the Wi-Fi password and if you have asked the app to remember the password. Tap on this entry to clear the password storage.</source>
-        <translation>Tato položka se zobrazuje, pokud jste se připojili k přijímačí leteckého provozu, který kromě WiFi hesla vyžaduje vlastní heslo, a pokud jste zvolili, aby si aplikace heslo zapamatovala. Kliknutím na tuto položku uložená hesla odstraníte.</translation>
+        <translation>Tato položka se zobrazuje, pokud jste se připojili k přijímači leteckého provozu, který kromě WiFi hesla vyžaduje vlastní heslo, a pokud jste zvolili, aby si aplikace heslo zapamatovala. Kliknutím na tuto položku uložená hesla odstraníte.</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/SettingsPage.qml" line="386"/>
@@ -6445,7 +6445,7 @@ můžeme získat.&lt;/p&gt;
     <message>
         <location filename="../../../src/qml/pages/SettingsPage.qml" line="406"/>
         <source>Connect to a flight simulator…</source>
-        <translation>Připojit k leteckému limulátoru...</translation>
+        <translation>Připojit k leteckému simulátoru...</translation>
     </message>
     <message>
         <source>Terrain Data Missing</source>
@@ -6517,7 +6517,7 @@ můžeme získat.&lt;/p&gt;
     <message>
         <location filename="../../../src/qml/pages/SettingsPage.qml" line="561"/>
         <source>Cannot set reasonable airspace altitude limit because the present own altitude is too high.</source>
-        <translation>Nelze nastavit rozumný výškový limit vzdušnách prostorů - současná výška je příliš velká.</translation>
+        <translation>Nelze nastavit rozumný výškový limit vzdušných prostorů - současná výška je příliš velká.</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/SettingsPage.qml" line="586"/>
@@ -6537,7 +6537,7 @@ můžeme získat.&lt;/p&gt;
     <message>
         <location filename="../../../src/qml/pages/SettingsPage.qml" line="608"/>
         <source>Traffic Data Receiver (when available)</source>
-        <translation>Přijímač dopravních dat (pokud jsou k dispozici)</translation>
+        <translation>Přijímač leteckého provozu (pokud je k dispozici)</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/SettingsPage.qml" line="647"/>
@@ -6582,7 +6582,7 @@ můžeme získat.&lt;/p&gt;
     <message>
         <location filename="../../../src/qml/pages/SettingsPage.qml" line="714"/>
         <source>Alert</source>
-        <translation>Upozornění</translation>
+        <translation>Výstraha</translation>
     </message>
 </context>
 <context>
@@ -6654,7 +6654,7 @@ můžeme získat.&lt;/p&gt;
     <message>
         <location filename="../../../src/traffic/ConnectionScanner_Bluetooth.cpp" line="131"/>
         <source>The operating system requests permissions which were not granted by the user.</source>
-        <translation>Oprávnění, požadovaná operačním systémem, nebyly uživatelem povoleny.</translation>
+        <translation>Oprávnění, požadovaná operačním systémem, nebyla uživatelem povolena.</translation>
     </message>
     <message>
         <location filename="../../../src/traffic/ConnectionScanner_Bluetooth.cpp" line="134"/>
@@ -6701,12 +6701,12 @@ můžeme získat.&lt;/p&gt;
     <message>
         <location filename="../../../src/traffic/TrafficDataProvider.cpp" line="232"/>
         <source>Serial ports are not supported on this platform.</source>
-        <translation>Seriové porty nejsou na této platformě podporovány.</translation>
+        <translation>Sériové porty nejsou na této platformě podporovány.</translation>
     </message>
     <message>
         <location filename="../../../src/traffic/TrafficDataProvider.cpp" line="697"/>
         <source>Receiving data through an internet service, which might be unreliable. Consider connecting to a proper traffic data receiver.</source>
-        <translation>Dostávám udaje skrz internetovou službu, která může být nespolehlivá. Zvažte připojení k zažízení, určené pro příjem údajů o leteckém provozu.</translation>
+        <translation>Dostávám údaje skrz internetovou službu, která může být nespolehlivá. Zvažte připojení k zařízení, určenému pro příjem údajů o leteckém provozu.</translation>
     </message>
     <message>
         <location filename="../../../src/traffic/TrafficDataProvider.cpp" line="701"/>
@@ -6759,7 +6759,7 @@ můžeme získat.&lt;/p&gt;
     <message>
         <location filename="../../../src/traffic/TrafficDataSource_Abstract_FLARM.cpp" line="585"/>
         <source>Error code: %1</source>
-        <translation>Chybová hláška: %1</translation>
+        <translation>Chybový kód: %1</translation>
     </message>
     <message>
         <location filename="../../../src/traffic/TrafficDataSource_Abstract_FLARM.cpp" line="589"/>
@@ -6850,7 +6850,7 @@ můžeme získat.&lt;/p&gt;
     <message>
         <location filename="../../../src/traffic/TrafficDataSource_Abstract_FLARM.cpp" line="661"/>
         <source>Another FLARM device with the same Radio ID is being received. Alarms are suppressed for the relevant device.</source>
-        <translation>Jsou přijímaná signály od dalšího FLARM zařízení se stejným Radio ID. Výstrahy pro dané zařízení jsou potlačeny.</translation>
+        <translation>Jsou přijímány signály od dalšího FLARM zařízení se stejným Radio ID. Výstrahy pro dané zařízení jsou potlačeny.</translation>
     </message>
     <message>
         <location filename="../../../src/traffic/TrafficDataSource_Abstract_FLARM.cpp" line="665"/>
@@ -6880,7 +6880,7 @@ můžeme získat.&lt;/p&gt;
     <message>
         <location filename="../../../src/traffic/TrafficDataSource_Abstract_FLARM.cpp" line="685"/>
         <source>Obstacle database expired.</source>
-        <translation>Platnost databáze překážek výpršela.</translation>
+        <translation>Platnost databáze překážek vypršela.</translation>
     </message>
     <message>
         <location filename="../../../src/traffic/TrafficDataSource_Abstract_FLARM.cpp" line="689"/>
@@ -6895,7 +6895,7 @@ můžeme získat.&lt;/p&gt;
     <message>
         <location filename="../../../src/traffic/TrafficDataSource_Abstract_FLARM.cpp" line="697"/>
         <source>Range analyzer</source>
-        <translation>Analyzér vzdálenosti</translation>
+        <translation>Analyzér dosahu</translation>
     </message>
     <message>
         <location filename="../../../src/traffic/TrafficDataSource_Abstract_FLARM.cpp" line="701"/>
@@ -6905,7 +6905,7 @@ můžeme získat.&lt;/p&gt;
     <message>
         <location filename="../../../src/traffic/TrafficDataSource_Abstract_FLARM.cpp" line="705"/>
         <source>Invalid obstacle database license (e.g. wrong serial number)</source>
-        <translation>Neplatná licence databáze překážek (např. chybné seriové číslo)</translation>
+        <translation>Neplatná licence databáze překážek (např. chybné sériové číslo)</translation>
     </message>
     <message>
         <location filename="../../../src/traffic/TrafficDataSource_Abstract_FLARM.cpp" line="709"/>
@@ -6950,7 +6950,7 @@ můžeme získat.&lt;/p&gt;
     <message>
         <location filename="../../../src/traffic/TrafficDataSource_Abstract_FLARM.cpp" line="741"/>
         <source>Device is operated outside the designated region. The device does not work.</source>
-        <translation>Zažízení je provozováno mimo určený region. Zařízení je nefunkční.</translation>
+        <translation>Zařízení je provozováno mimo určený region. Zařízení je nefunkční.</translation>
     </message>
     <message>
         <location filename="../../../src/traffic/TrafficDataSource_Abstract_FLARM.cpp" line="782"/>
@@ -7246,7 +7246,7 @@ můžeme získat.&lt;/p&gt;
     <message>
         <location filename="../../../src/traffic/TrafficDataSource_BluetoothLowEnergy.cpp" line="83"/>
         <source>Necessary permissions have been denied.</source>
-        <translation>Požadované oprávnění byly zamítnuty.</translation>
+        <translation>Požadovaná oprávnění byla zamítnuta.</translation>
     </message>
     <message>
         <location filename="../../../src/traffic/TrafficDataSource_BluetoothLowEnergy.cpp" line="90"/>
@@ -7301,7 +7301,7 @@ můžeme získat.&lt;/p&gt;
     <message>
         <location filename="../../../src/traffic/TrafficDataSource_BluetoothLowEnergy.cpp" line="161"/>
         <source>The operating system requests permissions which were not granted by the user.</source>
-        <translation>Operační systém požaduje oprávnění, které nebyly uživatelem povoleny.</translation>
+        <translation>Operační systém požaduje oprávnění, která nebyla uživatelem povolena.</translation>
     </message>
     <message>
         <location filename="../../../src/traffic/TrafficDataSource_BluetoothLowEnergy.cpp" line="164"/>
@@ -7326,12 +7326,12 @@ můžeme získat.&lt;/p&gt;
     <message>
         <location filename="../../../src/traffic/TrafficDataSource_BluetoothLowEnergy.cpp" line="196"/>
         <source>Nordic UART Service found. Requesting service characteristics.</source>
-        <translation>Nalezeno Nordic UART Service. Výžaduji charakteristiky service.</translation>
+        <translation>Nalezeno Nordic UART Service. Vyžaduji charakteristiky service.</translation>
     </message>
     <message>
         <location filename="../../../src/traffic/TrafficDataSource_BluetoothLowEnergy.cpp" line="208"/>
         <source>Simple UART Service found. Requesting service characteristics.</source>
-        <translation>Simple Nordic UART Service. Výžaduji charakteristiky service.</translation>
+        <translation>Nalezeno Simple UART Service. Vyžaduji charakteristiky service.</translation>
     </message>
     <message>
         <location filename="../../../src/traffic/TrafficDataSource_BluetoothLowEnergy.cpp" line="215"/>
@@ -7341,7 +7341,7 @@ můžeme získat.&lt;/p&gt;
     <message>
         <location filename="../../../src/traffic/TrafficDataSource_BluetoothLowEnergy.cpp" line="242"/>
         <source>The Nordic UART Service does not contain the TX characteristic.</source>
-        <translation>Nordic UART Service neobsahuje TX characteristiku.</translation>
+        <translation>Nordic UART Service neobsahuje TX charakteristiku.</translation>
     </message>
     <message>
         <location filename="../../../src/traffic/TrafficDataSource_BluetoothLowEnergy.cpp" line="316"/>
@@ -7366,13 +7366,13 @@ můžeme získat.&lt;/p&gt;
     <message>
         <location filename="../../../src/traffic/TrafficDataSource_BluetoothLowEnergy.cpp" line="229"/>
         <source>Requesting service details.</source>
-        <translation>Výžaduji podrobnosti service.</translation>
+        <translation>Vyžaduji podrobnosti service.</translation>
     </message>
     <message>
         <location filename="../../../src/traffic/TrafficDataSource_BluetoothLowEnergy.cpp" line="248"/>
         <location filename="../../../src/traffic/TrafficDataSource_BluetoothLowEnergy.cpp" line="266"/>
         <source>Cannot open the client characteristic configuration descriptor.</source>
-        <translation>Nelze otevřít deskriptor konfigurace klientské cjarakteristiky.</translation>
+        <translation>Nelze otevřít deskriptor konfigurace klientské charakteristiky.</translation>
     </message>
     <message>
         <location filename="../../../src/traffic/TrafficDataSource_BluetoothLowEnergy.cpp" line="252"/>
@@ -7383,7 +7383,7 @@ můžeme získat.&lt;/p&gt;
     <message>
         <location filename="../../../src/traffic/TrafficDataSource_BluetoothLowEnergy.cpp" line="260"/>
         <source>The Simple UART Service does not contain the TX characteristic.</source>
-        <translation>Simple UART Service neobsahuje TX characteristiku.</translation>
+        <translation>Simple UART Service neobsahuje TX charakteristiku.</translation>
     </message>
     <message>
         <location filename="../../../src/traffic/TrafficDataSource_BluetoothLowEnergy.cpp" line="274"/>
@@ -7562,7 +7562,7 @@ můžeme získat.&lt;/p&gt;
     <message>
         <location filename="../../../src/traffic/TrafficDataSource_SerialPort.cpp" line="221"/>
         <source>Non-existing device</source>
-        <translation>Neexistující zažízení</translation>
+        <translation>Neexistující zařízení</translation>
     </message>
     <message>
         <location filename="../../../src/traffic/TrafficDataSource_SerialPort.cpp" line="224"/>
@@ -7582,12 +7582,12 @@ můžeme získat.&lt;/p&gt;
     <message>
         <location filename="../../../src/traffic/TrafficDataSource_SerialPort.cpp" line="233"/>
         <source>I/O error while writing data.</source>
-        <translation>I/O chyba při čtení dat.</translation>
+        <translation>I/O chyba při zápisu dat.</translation>
     </message>
     <message>
         <location filename="../../../src/traffic/TrafficDataSource_SerialPort.cpp" line="236"/>
         <source>I/O error while reading data.</source>
-        <translation>I/O chyba při zápisu dat.</translation>
+        <translation>I/O chyba při čtení dat.</translation>
     </message>
     <message>
         <location filename="../../../src/traffic/TrafficDataSource_SerialPort.cpp" line="239"/>
@@ -7617,7 +7617,7 @@ můžeme získat.&lt;/p&gt;
     <message>
         <location filename="../../../src/traffic/TrafficDataSource_SerialPort.cpp" line="367"/>
         <source>Serial port connection to %1</source>
-        <translation>Serioové připojení k %1</translation>
+        <translation>Sériové připojení k %1</translation>
     </message>
 </context>
 <context>
@@ -7664,7 +7664,7 @@ můžeme získat.&lt;/p&gt;
     <message>
         <location filename="../../../src/traffic/TrafficFactor_Abstract.cpp" line="88"/>
         <source>Aircraft</source>
-        <translation>Letadla</translation>
+        <translation>Letadlo</translation>
     </message>
     <message>
         <location filename="../../../src/traffic/TrafficFactor_Abstract.cpp" line="90"/>
@@ -7714,7 +7714,7 @@ můžeme získat.&lt;/p&gt;
     <message>
         <location filename="../../../src/traffic/TrafficFactor_Abstract.cpp" line="108"/>
         <source>Static Obstacle</source>
-        <translation>Pevný bod</translation>
+        <translation>Statická překážka</translation>
     </message>
     <message>
         <location filename="../../../src/traffic/TrafficFactor_Abstract.cpp" line="110"/>
@@ -7862,7 +7862,7 @@ můžeme získat.&lt;/p&gt;
     <message>
         <location filename="../../../src/traffic/TrafficFactor_WithPosition.cpp" line="157"/>
         <source>Static Obstacle</source>
-        <translation>Pevný bod</translation>
+        <translation>Statická překážka</translation>
     </message>
     <message>
         <source>Tow Plane</source>
@@ -8046,7 +8046,7 @@ můžeme získat.&lt;/p&gt;
     <message>
         <location filename="../../../src/qml/pages/TrafficReceiver.qml" line="406"/>
         <source>&lt;strong&gt;Warning:&lt;/strong&gt; Vertical airspace limits are defined in terms of barometric altitude. Depending on weather, true altitude and barometric altitude may differ substantially. &lt;strong&gt;Never use true altitude to judge the vertical distance from your aircraft to an airspace boundary.&lt;/strong&gt;</source>
-        <translation>&lt;strong&gt;Upozornění:&lt;/strong&gt; Vertikální hranice vzdušných prostorů jsou definovány pomocí tlakové výšky. V závislosti na počasí se skutečná výška a tlaková výška mohou podstatně lišit. &lt;strong&gt;Nikdy nepoužívejte skutečnou výšku k posouzení vertikální vzdálenosti vašeho letadla od hranice vzdušného prostoru.&lt;/strong&gt;</translation>
+        <translation>&lt;strong&gt;Upozornění:&lt;/strong&gt; Vertikální hranice vzdušných prostorů jsou definovány pomocí barometrické výšky. V závislosti na počasí se skutečná výška a barometrická výška mohou podstatně lišit. &lt;strong&gt;Nikdy nepoužívejte skutečnou výšku k posouzení vertikální vzdálenosti vašeho letadla od hranice vzdušného prostoru.&lt;/strong&gt;</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/TrafficReceiver.qml" line="437"/>
@@ -8123,7 +8123,7 @@ můžeme získat.&lt;/p&gt;
     <message>
         <location filename="../../../src/qml/pages/TrafficReceiver.qml" line="591"/>
         <source>Connect to a flight simulator…</source>
-        <translation>Připojit k leteckému limulátoru...</translation>
+        <translation>Připojit k leteckému simulátoru...</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/TrafficReceiver.qml" line="612"/>
@@ -8222,7 +8222,7 @@ můžeme získat.&lt;/p&gt;
     <message>
         <location filename="../../../src/qml/pages/VAC.qml" line="164"/>
         <source>There are no approach charts installed. The &lt;a href=&apos;x&apos;&gt;manual&lt;/a&gt; explains how to install and use them.</source>
-        <translation>Nejsou nainstalovány žádné mapy pro vizuální přiblížení  V &lt;a href=&apos;x&apos;&gt;návodu&lt;/a&gt; naleznete postup, jak je nainstalovat a používat.</translation>
+        <translation>Nejsou nainstalovány žádné mapy pro vizuální přiblížení. V &lt;a href=&apos;x&apos;&gt;návodu&lt;/a&gt; naleznete postup, jak je nainstalovat a používat.</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/VAC.qml" line="165"/>
@@ -8232,7 +8232,7 @@ můžeme získat.&lt;/p&gt;
     <message>
         <location filename="../../../src/qml/pages/VAC.qml" line="177"/>
         <source>This page presents the visual approach charts that are installed in your system, sorted by distance to the current position. Click on an entry to open a moving map that includes the selected VAC.</source>
-        <translation>Tato sekce zobrazuje mapy pro vizuální přiblížení, nainstalovány na vašem systému, seřazeny podle vzdálenosti k vaší současné poloze. Klikněte na položku pro otevření pohyblivé mapy s vybranou VAC.</translation>
+        <translation>Tato sekce zobrazuje mapy pro vizuální přiblížení, nainstalované na vašem systému, seřazené podle vzdálenosti k vaší současné poloze. Klikněte na položku pro otevření pohyblivé mapy s vybranou VAC.</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/VAC.qml" line="178"/>
@@ -8323,7 +8323,7 @@ můžeme získat.&lt;/p&gt;
     <message>
         <location filename="../../../src/qml/dialogs/WaypointDescription.qml" line="446"/>
         <source>In order to show a satellite view, &lt;strong&gt;Enroute Flight Navigation&lt;/strong&gt; will ask your system to open Google Earth or Google Maps in an external web browser or a dedicated app.</source>
-        <translation>Pro zobrazení satelitního pohledu požádá &lt;strong&gt;Enroute Flight Navigation&lt;/strong&gt; váš systém o otevření Google Earth nebo Google Maps v externím prohlížecí nebo v samostatné aplikaci.</translation>
+        <translation>Pro zobrazení satelitního pohledu požádá &lt;strong&gt;Enroute Flight Navigation&lt;/strong&gt; váš systém o otevření Google Earth nebo Google Maps v externím prohlížeči nebo v samostatné aplikaci.</translation>
     </message>
     <message>
         <location filename="../../../src/qml/dialogs/WaypointDescription.qml" line="447"/>
@@ -8360,7 +8360,7 @@ můžeme získat.&lt;/p&gt;
     <message>
         <location filename="../../../src/qml/dialogs/WaypointDescription.qml" line="452"/>
         <source>Click OK only if you agree with the terms and privacy policies of that site.</source>
-        <translation>Kliknutím na OK udělujete souhlas s podmínkami používání a nakládání s osobními údaji uvedené stránky.</translation>
+        <translation>Na OK klikněte pouze tehdy, pokud souhlasíte s podmínkami používání a se zásadami ochrany osobních údajů uvedené stránky.</translation>
     </message>
     <message>
         <source>Always open external web sites, do not ask again</source>
@@ -8558,7 +8558,7 @@ můžeme získat.&lt;/p&gt;
     <message>
         <location filename="../../../src/qml/pages/WaypointLibraryPage.qml" line="121"/>
         <source>Locate your file in the browser, then select &apos;Open with&apos; from the share menu, and choose Enroute</source>
-        <translation>Vyhledejte soubor ve vašem prohlížečí, následně vyberte &apos;Otevřít v&apos; v menu pro sdílení, a zvolte Enroute</translation>
+        <translation>Vyhledejte soubor ve vašem prohlížeči, následně vyberte &apos;Otevřít v&apos; v menu pro sdílení, a zvolte Enroute</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/WaypointLibraryPage.qml" line="134"/>
@@ -8573,7 +8573,7 @@ můžeme získat.&lt;/p&gt;
     <message>
         <location filename="../../../src/qml/pages/WaypointLibraryPage.qml" line="141"/>
         <source>CUP File (*.cup *.txt)</source>
-        <translation>CU soubor (*.cup *.txt)</translation>
+        <translation>CUP soubor (*.cup *.txt)</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/WaypointLibraryPage.qml" line="142"/>
@@ -8686,12 +8686,12 @@ můžeme získat.&lt;/p&gt;
     <message>
         <location filename="../../../src/qml/pages/WaypointLibraryPage.qml" line="521"/>
         <source>&lt;h3&gt;Sorry!&lt;/h3&gt;&lt;p&gt;No waypoint available. To add a waypoint here, choose &apos;Add Waypoint&apos; below or double-tap on a point in the moving map.&lt;/p&gt;</source>
-        <translation>&lt;h3&gt;Omlouváme se!&lt;/h3&gt;&lt;p&gt;Žádne navigační body nejsou k dispozici. Pro přidání zvolte &apos;Přidat navigační bod&apos; níže, nebo dvakrát klikněte na bod na pohyblivé mapě.&lt;/p&gt;</translation>
+        <translation>&lt;h3&gt;Omlouváme se!&lt;/h3&gt;&lt;p&gt;Žádné navigační body nejsou k dispozici. Pro přidání zvolte &apos;Přidat navigační bod&apos; níže, nebo dvakrát klikněte na bod na pohyblivé mapě.&lt;/p&gt;</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/WaypointLibraryPage.qml" line="522"/>
         <source>&lt;h3&gt;Sorry!&lt;/h3&gt;&lt;p&gt;No waypoints match your filter.&lt;/p&gt;</source>
-        <translation>&lt;h3&gt;Omouváme se!&lt;/h3&gt;&lt;p&gt;Nebyly nalezeny žádné navigační body, odpovídající vaším kritériím.&lt;/p&gt;</translation>
+        <translation>&lt;h3&gt;Omlouváme se!&lt;/h3&gt;&lt;p&gt;Nebyly nalezeny žádné navigační body, odpovídající vašim kritériím.&lt;/p&gt;</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/WaypointLibraryPage.qml" line="542"/>
@@ -8758,7 +8758,7 @@ můžeme získat.&lt;/p&gt;
     <message>
         <location filename="../../../src/qml/pages/WaypointLibraryPage.qml" line="608"/>
         <source>Waypoint library cleared</source>
-        <translation>Knihovna navigačních bofů smazána</translation>
+        <translation>Knihovna navigačních bodů smazána</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/WaypointLibraryPage.qml" line="621"/>
@@ -11874,7 +11874,7 @@ můžeme získat.&lt;/p&gt;
     <message>
         <location filename="../../../src/weather/WeatherDataProvider.cpp" line="514"/>
         <source>%1 hPa in %2, %3</source>
-        <translation>%1 hPa in %2, %3</translation>
+        <translation>%1 hPa v %2, %3</translation>
     </message>
 </context>
 <context>
@@ -12087,12 +12087,12 @@ můžeme získat.&lt;/p&gt;
     <message>
         <location filename="../../../src/qml/main.qml" line="1037"/>
         <source>Connected to traffic receiver.</source>
-        <translation>Připojeno k prijímači provozu.</translation>
+        <translation>Připojeno k přijímači provozu.</translation>
     </message>
     <message>
         <location filename="../../../src/qml/main.qml" line="1039"/>
         <source>Lost connection to traffic receiver.</source>
-        <translation>Připojení k prijímači provozu přerušeno.</translation>
+        <translation>Připojení k přijímači provozu přerušeno.</translation>
     </message>
     <message>
         <location filename="../../../src/qml/main.qml" line="1071"/>
@@ -12155,7 +12155,7 @@ můžeme získat.&lt;/p&gt;
     <message>
         <location filename="../../../src/qml/main.qml" line="1176"/>
         <source>You have chosen to ignore network security errors in the future.</source>
-        <translation>Zvojili jste do budoucna ignorovat chyby při zabezpečení síťového připojení.</translation>
+        <translation>Zvolili jste do budoucna ignorovat chyby při zabezpečení síťového připojení.</translation>
     </message>
     <message>
         <location filename="../../../src/qml/main.qml" line="1177"/>
@@ -12187,8 +12187,8 @@ můžeme získat.&lt;/p&gt;
         <location filename="../../../src/main.cpp" line="158"/>
         <source>Enroute Flight Navigation is a free navigation app for VFR pilots,
 developed as a project of Akaflieg Freiburg.</source>
-        <translation>Enroute Flight Navigation je aplikace zdarma pro VFR Piloty,
-vyvinuta jako projekt Akaflieg Freiburg.</translation>
+        <translation>Enroute Flight Navigation je aplikace zdarma pro VFR piloty,
+vyvinutá jako projekt Akaflieg Freiburg.</translation>
     </message>
     <message>
         <location filename="../../../src/main.cpp" line="163"/>
