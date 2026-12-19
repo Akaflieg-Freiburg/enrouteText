@@ -2364,9 +2364,8 @@ anderes dazu sagen können.&lt;/p&gt;
 <context>
     <name>DemoSerialPort</name>
     <message>
-        <location filename="../../../src/DemoRunner.cpp" line="154"/>
         <source>Connected.</source>
-        <translation type="unfinished">Verbunden.</translation>
+        <translation type="obsolete">Verbunden.</translation>
     </message>
 </context>
 <context>
@@ -10537,6 +10536,7 @@ haben, melden Sie sich bitte bei uns über einen neuen GitHub-Issue.&lt;/p&gt;
         <translation>Gerät nicht gefunden.</translation>
     </message>
     <message>
+        <location filename="../../../src/DemoRunner.cpp" line="156"/>
         <location filename="../../../src/traffic/TrafficDataSource_SerialPort.cpp" line="143"/>
         <location filename="../../../src/traffic/TrafficDataSource_SerialPort.cpp" line="176"/>
         <source>Connected.</source>

@@ -1568,9 +1568,8 @@ de rester patients, car le développement d&apos;un logiciel de qualité demande
 <context>
     <name>DemoSerialPort</name>
     <message>
-        <location filename="../../../src/DemoRunner.cpp" line="154"/>
         <source>Connected.</source>
-        <translation type="unfinished">Connecté.</translation>
+        <translation type="obsolete">Connecté.</translation>
     </message>
 </context>
 <context>
@@ -8080,6 +8079,7 @@ en programmation C++/Qt et avec les sytèmes Apple, contactez-nous via GitHub.&l
         <translation>Aucun appareil trouvé</translation>
     </message>
     <message>
+        <location filename="../../../src/DemoRunner.cpp" line="156"/>
         <location filename="../../../src/traffic/TrafficDataSource_SerialPort.cpp" line="143"/>
         <location filename="../../../src/traffic/TrafficDataSource_SerialPort.cpp" line="176"/>
         <source>Connected.</source>

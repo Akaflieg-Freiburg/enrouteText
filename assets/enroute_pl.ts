@@ -2360,9 +2360,8 @@ nie mamy lepszych wiadomości. &lt;/p&gt;
 <context>
     <name>DemoSerialPort</name>
     <message>
-        <location filename="../../../src/DemoRunner.cpp" line="154"/>
         <source>Connected.</source>
-        <translation type="unfinished">Połączony.</translation>
+        <translation type="obsolete">Połączony.</translation>
     </message>
 </context>
 <context>
@@ -10373,6 +10372,7 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
         <translation>Urządzenie nie znalezione.</translation>
     </message>
     <message>
+        <location filename="../../../src/DemoRunner.cpp" line="156"/>
         <location filename="../../../src/traffic/TrafficDataSource_SerialPort.cpp" line="143"/>
         <location filename="../../../src/traffic/TrafficDataSource_SerialPort.cpp" line="176"/>
         <source>Connected.</source>

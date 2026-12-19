@@ -1547,14 +1547,6 @@ mají vždy přednost.&lt;/p&gt;
     </message>
 </context>
 <context>
-    <name>DemoSerialPort</name>
-    <message>
-        <location filename="../../../src/DemoRunner.cpp" line="154"/>
-        <source>Connected.</source>
-        <translation type="unfinished"></translation>
-    </message>
-</context>
-<context>
     <name>DonatePage</name>
     <message>
         <location filename="../../../src/qml/pages/DonatePage.qml" line="30"/>
@@ -7544,6 +7536,7 @@ můžeme získat.&lt;/p&gt;
         <translation>Zařízení nenalezeno.</translation>
     </message>
     <message>
+        <location filename="../../../src/DemoRunner.cpp" line="156"/>
         <location filename="../../../src/traffic/TrafficDataSource_SerialPort.cpp" line="143"/>
         <location filename="../../../src/traffic/TrafficDataSource_SerialPort.cpp" line="176"/>
         <source>Connected.</source>

@@ -2357,9 +2357,8 @@ la nostra App.&lt;/p&gt;
 <context>
     <name>DemoSerialPort</name>
     <message>
-        <location filename="../../../src/DemoRunner.cpp" line="154"/>
         <source>Connected.</source>
-        <translation type="unfinished">Connesso.</translation>
+        <translation type="obsolete">Connesso.</translation>
     </message>
 </context>
 <context>
@@ -10490,6 +10489,7 @@ mettiti in contatto con noi aprendo un problema di GitHub.&lt;/p&gt;
         <translation>Dispositivo non trovato.</translation>
     </message>
     <message>
+        <location filename="../../../src/DemoRunner.cpp" line="156"/>
         <location filename="../../../src/traffic/TrafficDataSource_SerialPort.cpp" line="143"/>
         <location filename="../../../src/traffic/TrafficDataSource_SerialPort.cpp" line="176"/>
         <source>Connected.</source>
