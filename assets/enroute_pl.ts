@@ -4528,27 +4528,27 @@ z danymi konta bankowego.
     <message>
         <location filename="../../../src/geomaps/WaypointLibrary.cpp" line="468"/>
         <source>The file with your waypoint library could not be read completely, and it was not possible to make a backup copy. In order to protect the file, changes to the waypoint library will not be saved.</source>
-        <translation type="unfinished"></translation>
+        <translation>Nie udało się w całości odczytać pliku biblioteki punktów orientacyjnych ani utworzyć jego kopii zapasowej. Aby chronić plik, zmiany w bibliotece punktów orientacyjnych nie będą zapisywane.</translation>
     </message>
     <message>
         <location filename="../../../src/geomaps/WaypointLibrary.cpp" line="476"/>
         <source>The file with your waypoint library could not be read. The waypoint library is now empty.</source>
-        <translation type="unfinished"></translation>
+        <translation>Nie udało się odczytać pliku biblioteki punktów orientacyjnych. Biblioteka punktów orientacyjnych jest teraz pusta.</translation>
     </message>
     <message>
         <location filename="../../../src/geomaps/WaypointLibrary.cpp" line="480"/>
         <source>Some entries of your waypoint library could not be read and have been left out.</source>
-        <translation type="unfinished"></translation>
+        <translation>Niektórych wpisów biblioteki punktów orientacyjnych nie udało się odczytać i zostały one pominięte.</translation>
     </message>
     <message>
         <location filename="../../../src/geomaps/WaypointLibrary.cpp" line="484"/>
         <source>A copy of the original file has been kept.</source>
-        <translation type="unfinished"></translation>
+        <translation>Kopia oryginalnego pliku została zachowana.</translation>
     </message>
     <message>
         <location filename="../../../src/geomaps/WaypointLibrary.cpp" line="486"/>
         <source>A copy of the original file has been kept as &apos;%1&apos;.</source>
-        <translation type="unfinished"></translation>
+        <translation>Kopia oryginalnego pliku została zachowana jako &apos;%1&apos;.</translation>
     </message>
     <message>
         <location filename="../../../src/geomaps/WaypointLibrary.cpp" line="220"/>
@@ -6824,7 +6824,7 @@ Wybierz &lt;strong&gt;Biblioteka/Mapy i dane&lt;/strong&gt; aby otworzyć stron�
     <message>
         <location filename="../../../src/notification/NotificationManager.cpp" line="409"/>
         <source>Waypoint library damaged</source>
-        <translation type="unfinished"></translation>
+        <translation>Biblioteka punktów orientacyjnych jest uszkodzona</translation>
     </message>
     <message>
         <source>Downloading map and data…</source>

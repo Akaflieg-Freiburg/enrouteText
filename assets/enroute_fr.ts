@@ -3496,27 +3496,27 @@ Message: Enroute Flight Navigation
     <message>
         <location filename="../../../src/geomaps/WaypointLibrary.cpp" line="468"/>
         <source>The file with your waypoint library could not be read completely, and it was not possible to make a backup copy. In order to protect the file, changes to the waypoint library will not be saved.</source>
-        <translation type="unfinished"></translation>
+        <translation>Le fichier de votre bibliothèque des points de cheminement n&apos;a pas pu être lu entièrement, et il n&apos;a pas été possible d&apos;en faire une copie de sauvegarde. Afin de protéger le fichier, les modifications de la bibliothèque des points de cheminement ne seront pas enregistrées.</translation>
     </message>
     <message>
         <location filename="../../../src/geomaps/WaypointLibrary.cpp" line="476"/>
         <source>The file with your waypoint library could not be read. The waypoint library is now empty.</source>
-        <translation type="unfinished"></translation>
+        <translation>Le fichier de votre bibliothèque des points de cheminement n&apos;a pas pu être lu. La bibliothèque des points de cheminement est maintenant vide.</translation>
     </message>
     <message>
         <location filename="../../../src/geomaps/WaypointLibrary.cpp" line="480"/>
         <source>Some entries of your waypoint library could not be read and have been left out.</source>
-        <translation type="unfinished"></translation>
+        <translation>Certaines entrées de votre bibliothèque des points de cheminement n&apos;ont pas pu être lues et ont été omises.</translation>
     </message>
     <message>
         <location filename="../../../src/geomaps/WaypointLibrary.cpp" line="484"/>
         <source>A copy of the original file has been kept.</source>
-        <translation type="unfinished"></translation>
+        <translation>Une copie du fichier original a été conservée.</translation>
     </message>
     <message>
         <location filename="../../../src/geomaps/WaypointLibrary.cpp" line="486"/>
         <source>A copy of the original file has been kept as &apos;%1&apos;.</source>
-        <translation type="unfinished"></translation>
+        <translation>Une copie du fichier original a été conservée sous &apos;%1&apos;.</translation>
     </message>
     <message>
         <location filename="../../../src/geomaps/WaypointLibrary.cpp" line="220"/>
@@ -4974,7 +4974,7 @@ Message: Enroute Flight Navigation
     <message>
         <location filename="../../../src/notification/NotificationManager.cpp" line="409"/>
         <source>Waypoint library damaged</source>
-        <translation type="unfinished"></translation>
+        <translation>Bibliothèque des points de cheminement endommagée</translation>
     </message>
     <message>
         <location filename="../../../src/notification/NotificationManager.cpp" line="421"/>
@@ -11471,7 +11471,7 @@ en programmation C++/Qt et avec les sytèmes Apple, contactez-nous via GitHub.&l
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="2360"/>
         <source>Less than 1 strike per minute.</source>
-        <translation>Moins de %1 coup par minute.</translation>
+        <translation>Moins de 1 coup par minute.</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="2364"/>
@@ -11824,7 +11824,7 @@ en programmation C++/Qt et avec les sytèmes Apple, contactez-nous via GitHub.&l
         <location filename="../../../src/weather/Decoder.cpp" line="2880"/>
         <location filename="../../../src/weather/Decoder.cpp" line="2897"/>
         <source>until %1</source>
-        <translation>à %1</translation>
+        <translation>jusqu&apos;à %1</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="2884"/>
@@ -12051,7 +12051,7 @@ en programmation C++/Qt et avec les sytèmes Apple, contactez-nous via GitHub.&l
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="3185"/>
         <source>Runway visual range for %1 is variable from %2 to %3</source>
-        <translation>Portée visuelle de la pisté</translation>
+        <translation>Portée visuelle de la piste pour %1 variable de %2 à %3</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="3191"/>

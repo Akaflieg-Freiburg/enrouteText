@@ -3392,27 +3392,27 @@ Zpráva:  Enroute Flight Navigation
     <message>
         <location filename="../../../src/geomaps/WaypointLibrary.cpp" line="468"/>
         <source>The file with your waypoint library could not be read completely, and it was not possible to make a backup copy. In order to protect the file, changes to the waypoint library will not be saved.</source>
-        <translation type="unfinished"></translation>
+        <translation>Soubor s vaší knihovnou navigačních bodů se nepodařilo úplně přečíst a nebylo možné vytvořit záložní kopii. Z důvodu ochrany souboru se změny v knihovně navigačních bodů nebudou ukládat.</translation>
     </message>
     <message>
         <location filename="../../../src/geomaps/WaypointLibrary.cpp" line="476"/>
         <source>The file with your waypoint library could not be read. The waypoint library is now empty.</source>
-        <translation type="unfinished"></translation>
+        <translation>Soubor s vaší knihovnou navigačních bodů se nepodařilo přečíst. Knihovna navigačních bodů je nyní prázdná.</translation>
     </message>
     <message>
         <location filename="../../../src/geomaps/WaypointLibrary.cpp" line="480"/>
         <source>Some entries of your waypoint library could not be read and have been left out.</source>
-        <translation type="unfinished"></translation>
+        <translation>Některé položky vaší knihovny navigačních bodů se nepodařilo přečíst a byly vynechány.</translation>
     </message>
     <message>
         <location filename="../../../src/geomaps/WaypointLibrary.cpp" line="484"/>
         <source>A copy of the original file has been kept.</source>
-        <translation type="unfinished"></translation>
+        <translation>Kopie původního souboru byla zachována.</translation>
     </message>
     <message>
         <location filename="../../../src/geomaps/WaypointLibrary.cpp" line="486"/>
         <source>A copy of the original file has been kept as &apos;%1&apos;.</source>
-        <translation type="unfinished"></translation>
+        <translation>Kopie původního souboru byla zachována jako &apos;%1&apos;.</translation>
     </message>
     <message>
         <location filename="../../../src/geomaps/WaypointLibrary.cpp" line="220"/>
@@ -4655,7 +4655,7 @@ Zpráva:  Enroute Flight Navigation
     <message>
         <location filename="../../../src/notification/NotificationManager.cpp" line="409"/>
         <source>Waypoint library damaged</source>
-        <translation type="unfinished"></translation>
+        <translation>Knihovna navigačních bodů je poškozena</translation>
     </message>
     <message>
         <location filename="../../../src/notification/NotificationManager.cpp" line="421"/>

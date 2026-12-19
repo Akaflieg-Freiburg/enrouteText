@@ -4524,27 +4524,27 @@ Wenn Sie lieber mit einem Schreibtisch-PC arbeiten, können sie sich die Bankver
     <message>
         <location filename="../../../src/geomaps/WaypointLibrary.cpp" line="468"/>
         <source>The file with your waypoint library could not be read completely, and it was not possible to make a backup copy. In order to protect the file, changes to the waypoint library will not be saved.</source>
-        <translation type="unfinished"></translation>
+        <translation>Die Datei mit Ihrer Wegpunktbibliothek konnte nicht vollständig gelesen werden, und es konnte keine Sicherungskopie angelegt werden. Um die Datei zu schützen, werden Änderungen an der Wegpunktbibliothek nicht gespeichert.</translation>
     </message>
     <message>
         <location filename="../../../src/geomaps/WaypointLibrary.cpp" line="476"/>
         <source>The file with your waypoint library could not be read. The waypoint library is now empty.</source>
-        <translation type="unfinished"></translation>
+        <translation>Die Datei mit Ihrer Wegpunktbibliothek konnte nicht gelesen werden. Die Wegpunktbibliothek ist jetzt leer.</translation>
     </message>
     <message>
         <location filename="../../../src/geomaps/WaypointLibrary.cpp" line="480"/>
         <source>Some entries of your waypoint library could not be read and have been left out.</source>
-        <translation type="unfinished"></translation>
+        <translation>Einige Einträge Ihrer Wegpunktbibliothek konnten nicht gelesen werden und wurden ausgelassen.</translation>
     </message>
     <message>
         <location filename="../../../src/geomaps/WaypointLibrary.cpp" line="484"/>
         <source>A copy of the original file has been kept.</source>
-        <translation type="unfinished"></translation>
+        <translation>Eine Kopie der Originaldatei wurde aufbewahrt.</translation>
     </message>
     <message>
         <location filename="../../../src/geomaps/WaypointLibrary.cpp" line="486"/>
         <source>A copy of the original file has been kept as &apos;%1&apos;.</source>
-        <translation type="unfinished"></translation>
+        <translation>Eine Kopie der Originaldatei wurde als &apos;%1&apos; aufbewahrt.</translation>
     </message>
     <message>
         <location filename="../../../src/geomaps/WaypointLibrary.cpp" line="220"/>
@@ -6920,7 +6920,7 @@ Choose &lt;strong&gt;Library/Maps and Data&lt;/strong&gt; to open the map manage
     <message>
         <location filename="../../../src/notification/NotificationManager.cpp" line="409"/>
         <source>Waypoint library damaged</source>
-        <translation type="unfinished"></translation>
+        <translation>Wegpunktbibliothek beschädigt</translation>
     </message>
     <message>
         <source>Downloading map and data…</source>

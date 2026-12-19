@@ -4114,27 +4114,27 @@ con los datos de la cuenta bancaria.</translation>
     <message>
         <location filename="../../../src/geomaps/WaypointLibrary.cpp" line="468"/>
         <source>The file with your waypoint library could not be read completely, and it was not possible to make a backup copy. In order to protect the file, changes to the waypoint library will not be saved.</source>
-        <translation type="unfinished"></translation>
+        <translation>No se pudo leer por completo el archivo de su biblioteca de puntos de ruta y no fue posible crear una copia de seguridad. Para proteger el archivo, los cambios en la biblioteca de puntos de ruta no se guardarán.</translation>
     </message>
     <message>
         <location filename="../../../src/geomaps/WaypointLibrary.cpp" line="476"/>
         <source>The file with your waypoint library could not be read. The waypoint library is now empty.</source>
-        <translation type="unfinished"></translation>
+        <translation>No se pudo leer el archivo de su biblioteca de puntos de ruta. La biblioteca de puntos de ruta está ahora vacía.</translation>
     </message>
     <message>
         <location filename="../../../src/geomaps/WaypointLibrary.cpp" line="480"/>
         <source>Some entries of your waypoint library could not be read and have been left out.</source>
-        <translation type="unfinished"></translation>
+        <translation>Algunas entradas de su biblioteca de puntos de ruta no se pudieron leer y se han omitido.</translation>
     </message>
     <message>
         <location filename="../../../src/geomaps/WaypointLibrary.cpp" line="484"/>
         <source>A copy of the original file has been kept.</source>
-        <translation type="unfinished"></translation>
+        <translation>Se ha conservado una copia del archivo original.</translation>
     </message>
     <message>
         <location filename="../../../src/geomaps/WaypointLibrary.cpp" line="486"/>
         <source>A copy of the original file has been kept as &apos;%1&apos;.</source>
-        <translation type="unfinished"></translation>
+        <translation>Se ha conservado una copia del archivo original como &apos;%1&apos;.</translation>
     </message>
     <message>
         <location filename="../../../src/geomaps/WaypointLibrary.cpp" line="220"/>
@@ -5819,7 +5819,7 @@ Elija &lt;strong&gt;Biblioteca/Mapas y datos&lt;/strong&gt; para abrir la págin
         <location filename="../../../src/navigation/Clock.cpp" line="89"/>
         <location filename="../../../src/navigation/Clock.cpp" line="134"/>
         <source>in %1</source>
-        <translation>en 1%</translation>
+        <translation>en %1</translation>
     </message>
     <message>
         <location filename="../../../src/navigation/Clock.cpp" line="152"/>
@@ -6050,7 +6050,7 @@ Elija &lt;strong&gt;Biblioteca/Mapas y datos&lt;/strong&gt; para abrir la págin
     <message>
         <location filename="../../../src/notification/NotificationManager.cpp" line="409"/>
         <source>Waypoint library damaged</source>
-        <translation type="unfinished"></translation>
+        <translation>Biblioteca de puntos de ruta dañada</translation>
     </message>
     <message>
         <source>Downloading map and data…</source>
@@ -13244,7 +13244,7 @@ por favor, póngase en contacto con nosotros abriendo una solicitud GitHub.&lt;/
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="2391"/>
         <source>Lightning types: %1.</source>
-        <translation>Rayo tipo: 1%</translation>
+        <translation>Tipos de rayos: %1.</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="2397"/>
@@ -13259,7 +13259,7 @@ por favor, póngase en contacto con nosotros abriendo una solicitud GitHub.&lt;/
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="2420"/>
         <source>Report for %1</source>
-        <translation>Informe para 1%</translation>
+        <translation>Informe para %1</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="2430"/>
@@ -13607,19 +13607,19 @@ por favor, póngase en contacto con nosotros abriendo una solicitud GitHub.&lt;/
         <location filename="../../../src/weather/Decoder.cpp" line="2876"/>
         <location filename="../../../src/weather/Decoder.cpp" line="2893"/>
         <source>from %1</source>
-        <translation>de 1%</translation>
+        <translation>de %1</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="2880"/>
         <location filename="../../../src/weather/Decoder.cpp" line="2897"/>
         <source>until %1</source>
-        <translation>hasta 1%</translation>
+        <translation>hasta %1</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="2884"/>
         <location filename="../../../src/weather/Decoder.cpp" line="2901"/>
         <source>at %1</source>
-        <translation>en 1%</translation>
+        <translation>en %1</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="2890"/>
@@ -13644,12 +13644,12 @@ por favor, póngase en contacto con nosotros abriendo una solicitud GitHub.&lt;/
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="2944"/>
         <source>Forecast from %1 to %2 (%3)</source>
-        <translation>Pronóstico desde %1 hasta 2% (3%)</translation>
+        <translation>Pronóstico desde %1 hasta %2 (%3)</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="2951"/>
         <source>Forecast from %1 to %2</source>
-        <translation>Pronóstico desde %1 hasta 2%</translation>
+        <translation>Pronóstico desde %1 hasta %2</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="2958"/>
@@ -13659,7 +13659,7 @@ por favor, póngase en contacto con nosotros abriendo una solicitud GitHub.&lt;/
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="2971"/>
         <source>Not recognized by parser: %1</source>
-        <translation>No reconocido por el analizador:% 1</translation>
+        <translation>No reconocido por el analizador: %1</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="2986"/>
@@ -13886,7 +13886,7 @@ por favor, póngase en contacto con nosotros abriendo una solicitud GitHub.&lt;/
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="3257"/>
         <source>Recent weather: %1</source>
-        <translation>Meteo reciente: 1%</translation>
+        <translation>Meteo reciente: %1</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="3260"/>
@@ -14137,7 +14137,7 @@ por favor, póngase en contacto con nosotros abriendo una solicitud GitHub.&lt;/
     <message>
         <location filename="../../../src/weather/METAR.cpp" line="369"/>
         <source>Expect %1% decrease in climb rate</source>
-        <translation>Se espera una disminución del 1% en la tasa de ascenso</translation>
+        <translation>Se espera una disminución del %1% en la tasa de ascenso</translation>
     </message>
     <message>
         <location filename="../../../src/weather/METAR.cpp" line="376"/>
