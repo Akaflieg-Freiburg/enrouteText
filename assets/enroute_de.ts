@@ -368,77 +368,77 @@
     </message>
     <message>
         <location filename="../../../src/qml/pages/AircraftPage.qml" line="348"/>
-        <location filename="../../../src/qml/pages/AircraftPage.qml" line="593"/>
+        <location filename="../../../src/qml/pages/AircraftPage.qml" line="610"/>
         <source>Cruise</source>
         <translation>Reiseflug</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/AircraftPage.qml" line="427"/>
+        <location filename="../../../src/qml/pages/AircraftPage.qml" line="434"/>
         <source>Descent</source>
         <translation>Sinkflug</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/AircraftPage.qml" line="506"/>
+        <location filename="../../../src/qml/pages/AircraftPage.qml" line="518"/>
         <source>Minimum</source>
         <translation>Minimum</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/AircraftPage.qml" line="585"/>
+        <location filename="../../../src/qml/pages/AircraftPage.qml" line="602"/>
         <source>Fuel Consumption</source>
         <translation>Treibstoffverbrauch</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/AircraftPage.qml" line="685"/>
+        <location filename="../../../src/qml/pages/AircraftPage.qml" line="707"/>
         <source>Flight Safety Warning!</source>
         <translation>Flugsicherheitswarnung!</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/AircraftPage.qml" line="687"/>
+        <location filename="../../../src/qml/pages/AircraftPage.qml" line="709"/>
         <source>Know what you are doing!</source>
         <translation>Hier muss man wissen,was man tut!</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/AircraftPage.qml" line="688"/>
+        <location filename="../../../src/qml/pages/AircraftPage.qml" line="710"/>
         <source>If you enable this option, Enroute Flight Navigation will use the pressure sensor of your mobile device to determine pressure altitude and vertical distances to airspaces.</source>
         <translation>Ist diese Option aktiv, wird Enroute Flight Navigation den Drucksensor Ihres mobilen Geräts verwenden, um die Druckhöhe und den vertikalen Abstand zu Lufträumen zu bestimmen.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/AircraftPage.qml" line="689"/>
+        <location filename="../../../src/qml/pages/AircraftPage.qml" line="711"/>
         <source>This is safety critical.</source>
         <translation>Dies ist sicherheitskritisch.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/AircraftPage.qml" line="692"/>
+        <location filename="../../../src/qml/pages/AircraftPage.qml" line="714"/>
         <source>The pressure sensor of your device is probably not certified for use in aviation.</source>
         <translation>Der Drucksensor Ihres Geräts ist wahrscheinlich nicht Luftfahrt-zertifiziert.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/AircraftPage.qml" line="693"/>
+        <location filename="../../../src/qml/pages/AircraftPage.qml" line="715"/>
         <source>In typical GA aircraft, cabin pressure is not equal to static pressure.</source>
         <translation>In einem typischen Luftfahrzeug der Allgemeinen Luftfahrt ist der Kabinendruck ungleich dem statischen Druck.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/AircraftPage.qml" line="694"/>
+        <location filename="../../../src/qml/pages/AircraftPage.qml" line="716"/>
         <source>The precise difference depends on factors such as airspeed and configuration of ventilation and heating.</source>
         <translation>Der genaue Unterschied hängt u.a. von Faktoren wie der Fahrt und der Einstellung von Lüftung und Heizung ab.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/AircraftPage.qml" line="696"/>
+        <location filename="../../../src/qml/pages/AircraftPage.qml" line="718"/>
         <source>Do not enable this option unless you convinced yourself that the data provided by your sensor is good enough for the intended use.</source>
         <translation>Aktivieren Sie diese Option NUR, wenn Sie ganz sicher sind, dass die von Ihrem Sensor gelieferten Daten für den beabsichtigten Zweck taugen.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/AircraftPage.qml" line="697"/>
+        <location filename="../../../src/qml/pages/AircraftPage.qml" line="719"/>
         <source>Do not rely on data shown in this app.</source>
         <translation>Verlassen Sie sich nicht auf Daten, die diese App anzeigt.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/AircraftPage.qml" line="698"/>
+        <location filename="../../../src/qml/pages/AircraftPage.qml" line="720"/>
         <source>Always use an approved altimeter to judge vertical distance to airspaces.</source>
         <translation>Benutzen Sie für die Abschätzung der vertikalen Abstände zu Lufträumen immer einen abgenommenen Höhenmesser.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/AircraftPage.qml" line="701"/>
+        <location filename="../../../src/qml/pages/AircraftPage.qml" line="723"/>
         <source>We strongly recommend connecting Enroute Flight Navigation to a proper traffic data receiver, such as a FLARM or ADS-B device, that provides static pressure data.</source>
         <translation>Wir empfehlen dringend, Enroute Flight Navigation mit einem geeigneten Verkehrsdatenempfänger zu verbinden, der den statischen Druck liefert, z.B. ein FLARM- oder ADS-B-Gerät.</translation>
     </message>
@@ -1161,7 +1161,7 @@ anderes dazu sagen können.&lt;/p&gt;
         <translation>Verbinde erneut</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="228"/>
+        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="230"/>
         <source>New Connection</source>
         <translation>Neue Verbindung</translation>
     </message>
@@ -1170,7 +1170,7 @@ anderes dazu sagen können.&lt;/p&gt;
         <translation type="vanished">Bluetooth Classic</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="259"/>
+        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="261"/>
         <source>Bluetooth</source>
         <translation>Bluetooth</translation>
     </message>
@@ -1191,38 +1191,38 @@ anderes dazu sagen können.&lt;/p&gt;
         <translation type="vanished">Verbindung zu OGN glidernet.org</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="296"/>
+        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="306"/>
         <source>Flight Safety Warning!</source>
         <translation>Flugsicherheitswarnung!</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="298"/>
+        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="308"/>
         <source>Know what you are doing!</source>
         <translation>Hier muss man wissen,was man tut!</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="299"/>
-        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="324"/>
+        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="309"/>
+        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="334"/>
         <source>You are about to add an internet connection to the &apos;Open Glider Network&apos; as a traffic data source.</source>
         <translation>Sie stellen hier eine Internetverbindung zum &apos;Open Glider Network&apos; als Verkehrsdatenquelle her.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="300"/>
+        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="310"/>
         <source>While OGN data can be useful in certain scenarios, we recommend against using traffic data from internet services in real flight.</source>
         <translation>OGN-Daten können in gewissen Szenarios nützlich sein, während eines echten Flugs raten wir aber von der Nutzung solcher Verkehrsdaten übers Internet ab.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="303"/>
+        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="313"/>
         <source>Internet connectivity is not reliable in flight. Even when flying over populated areas, expect the internet connection to fail for about half of the time.</source>
         <translation>Internetverbindungen sind im Flug nicht verlässlich. Selbst über bewohntem Gebiet sollten Sie in der Hälfte der Zeit mit ihrem Ausfall rechnen.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="304"/>
+        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="314"/>
         <source>Experience shows that data is frequently laggy and often outdated.</source>
         <translation>Erfahrungsgemäß kommen die Daten oft verzögert an und sind oft veraltet.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="305"/>
+        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="315"/>
         <source>You will not be visible to others.</source>
         <translation>Sie werden für andere nicht sichtbar sein.</translation>
     </message>
@@ -1236,12 +1236,12 @@ anderes dazu sagen können.&lt;/p&gt;
 </translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="240"/>
+        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="242"/>
         <source>Network/TCP</source>
         <translation>Netzwerk/TCP</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="249"/>
+        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="251"/>
         <source>Network/UDP</source>
         <translation>Netzwerk/UDP</translation>
     </message>
@@ -1251,124 +1251,124 @@ anderes dazu sagen können.&lt;/p&gt;
 </translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="271"/>
+        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="273"/>
         <source>Serial Port or USB</source>
         <translation>Serieller Port oder USB</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="281"/>
+        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="283"/>
         <source>Open Glider Network</source>
         <translation>Open Glider Network</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="308"/>
+        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="318"/>
         <source>We strongly feel that no responsible pilot should ever fly without a proper traffic data receiver, such as a FLARM or ADS-B device.</source>
         <translatorcomment>Komisch, den hatte ich gestern schon, und heute ist er &quot;vanished&quot;</translatorcomment>
         <translation>Nach unserer Überzeugung sollte kein verantwortungsbewusster Pilot jemals ohne geeigneten Verkehrsdatenempfänger wie z.B. FLARM oder ADS-B fliegen.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="322"/>
+        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="332"/>
         <source>Privacy Warning</source>
         <translation>Datenschutz-Warnung</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="325"/>
+        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="335"/>
         <source>When using this service, &lt;strong&gt;Enroute Flight Navigation&lt;/strong&gt; will send your position data to servers of the Open Glider Network at regular intervals.</source>
         <translation>Bei Nutzung dieses Dienstes sendet &lt;strong&gt;Enroute Flight Navigation&lt;/strong&gt; Ihre Position regelmäßig an Server des Open Glider Network.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="326"/>
+        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="336"/>
         <source>We do not control these servers. We do not know what data they collect.</source>
         <translation>Wir haben keinen Einfluss auf diese Server und wissen nicht, welche Daten man dort sammelt.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="327"/>
+        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="337"/>
         <source>Use these services only if you agree to the data handling practices of the Open Glider Network.</source>
         <translation>Nutzen Sie diese Dienste nur, wenn Sie mit der Datenverarbeitung beim Open Glider Network einverstanden sind.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="340"/>
+        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="350"/>
         <source>Adding OGN Connection</source>
         <translation>Füge OGN-Verbindung hinzu</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="348"/>
+        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="358"/>
         <source>Error Adding Connection</source>
         <translation>Fehler beim Hinzufügen einer Verbindung</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="356"/>
+        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="366"/>
         <source>Add UDP Connection</source>
         <translation>UDP-Verbindung hinzufügen</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="366"/>
+        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="376"/>
         <source>Please enter the port used by your traffic data receiver.</source>
         <translation>Bitte geben Sie den Verbindungsport Ihres Verkehrsdatenempfängers ein.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="368"/>
+        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="378"/>
         <source>This is a number between 0 and 65535.</source>
         <translation>Dies ist eine Zahl zwischen 0 und 65535.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="375"/>
-        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="447"/>
+        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="385"/>
+        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="457"/>
         <source>Port</source>
         <translation>Port</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="402"/>
+        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="412"/>
         <source>Adding UDP Connection: Port %1</source>
         <translation>Füge UDP-Verbindung hinzu: Port %1</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="412"/>
+        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="422"/>
         <source>Add TCP Connection</source>
         <translation>Füge TCP-Verbindung hinzu</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="426"/>
+        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="436"/>
         <source>Please enter the host name and port number used by your traffic data receiver.</source>
         <translation>Bitte geben Sie den Hostnamen und die Portnummer Ihres Verkehrsdatenempfängers ein.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="428"/>
+        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="438"/>
         <source>The host is typically an IPv4 address of the form &apos;192.168.4.1&apos;, but can be any internet address.</source>
         <translation>Der Host ist typischerweise eine IPv4-Adresse in der Form &apos;192.168.4.1&apos;, kann aber jede Internetadresse sein.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="430"/>
+        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="440"/>
         <source>The port is a number between 0 and 65535.</source>
         <translation>Der Port ist eine Zahl zwischen 0 und 65535.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="437"/>
+        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="447"/>
         <source>Host</source>
         <translation>Host</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="477"/>
+        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="487"/>
         <source>Adding TCP Connection to %1, Port %2</source>
         <translation>Füge TCP-Verbindung hinzu zu %1, Port %2</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="487"/>
+        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="497"/>
         <source>Add Serial Port Connection</source>
         <translation>Füge serielle Verbindung hinzu</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="501"/>
+        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="511"/>
         <source>No Device Found</source>
         <translation>Kein Gerät gefunden</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="534"/>
+        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="544"/>
         <source>Adding Connection: %1</source>
         <translation>Füge Verbindung %1 hinzu</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="543"/>
+        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="553"/>
         <source>Scan for Devices</source>
         <translation>Scanne nach Geräten</translation>
     </message>
@@ -2127,7 +2127,7 @@ anderes dazu sagen können.&lt;/p&gt;
         <translation>Karten wählen</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/DataManagerPage.qml" line="730"/>
+        <location filename="../../../src/qml/pages/DataManagerPage.qml" line="734"/>
         <source>Download Error</source>
         <translation>Fehler beim Download</translation>
     </message>
@@ -2226,97 +2226,97 @@ anderes dazu sagen können.&lt;/p&gt;
         <translation>Daten</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/DataManagerPage.qml" line="484"/>
+        <location filename="../../../src/qml/pages/DataManagerPage.qml" line="486"/>
         <source>&lt;h3&gt;Sorry!&lt;/h3&gt;&lt;p&gt;No maps match your filter.&lt;/p&gt;</source>
         <translation>&lt;h3&gt;Sorry!&lt;/h3&gt;&lt;p&gt;Keine passenden Karten gefunden.&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/DataManagerPage.qml" line="547"/>
+        <location filename="../../../src/qml/pages/DataManagerPage.qml" line="551"/>
         <source>There are no approach charts installed. The &lt;a href=&apos;x&apos;&gt;manual&lt;/a&gt; explains how to install and use them.</source>
         <translation>Keine Anflugkarten installiert. Das &lt;a href=&apos;x&apos;&gt;Handbuch&lt;/a&gt; erklärt ihre Installation und ihren Gebrauch.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/DataManagerPage.qml" line="548"/>
+        <location filename="../../../src/qml/pages/DataManagerPage.qml" line="552"/>
         <source>&lt;h3&gt;Sorry!&lt;/h3&gt;&lt;p&gt;No approach charts match your filter.&lt;/p&gt;</source>
         <translation>&lt;h3&gt;Sorry!&lt;/h3&gt;&lt;p&gt;Keine passenden Anflugkarten gefunden.&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/DataManagerPage.qml" line="600"/>
+        <location filename="../../../src/qml/pages/DataManagerPage.qml" line="604"/>
         <source>&lt;h3&gt;Update required!&lt;/h3&gt;</source>
         <translation>&lt;h3&gt;Update erforderlich!&lt;/h3&gt;</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/DataManagerPage.qml" line="621"/>
+        <location filename="../../../src/qml/pages/DataManagerPage.qml" line="625"/>
         <source>&lt;h3&gt;Sorry!&lt;/h3&gt;&lt;p&gt;The list of available maps has not yet been downloaded from the server. You can restart the download manually using button below.&lt;/p&gt;</source>
         <translation>&lt;h3&gt;Sorry!&lt;/h3&gt;&lt;p&gt;Die Liste verfügbarer Karten wurde noch nicht heruntergeladen. Sie können das manuell mit dem Knopf unten neu anstoßen.&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/DataManagerPage.qml" line="652"/>
+        <location filename="../../../src/qml/pages/DataManagerPage.qml" line="656"/>
         <source>&lt;h3&gt;Download in progress…&lt;/h3&gt;&lt;p&gt;Please stand by while we download the list of available maps from the server…&lt;/p&gt;</source>
         <translation>&lt;h3&gt;Download läuft…&lt;/h3&gt;&lt;p&gt;Bitte einen Moment Geduld, während wir die Liste der verfügbaren Karten herunterladen…&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/DataManagerPage.qml" line="701"/>
+        <location filename="../../../src/qml/pages/DataManagerPage.qml" line="705"/>
         <source>Download list of maps…</source>
         <translation>Liste der Karten herunterladen…</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/DataManagerPage.qml" line="715"/>
+        <location filename="../../../src/qml/pages/DataManagerPage.qml" line="719"/>
         <source>Update</source>
         <translation>Update</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/DataManagerPage.qml" line="731"/>
+        <location filename="../../../src/qml/pages/DataManagerPage.qml" line="735"/>
         <source>&lt;p&gt;Failed to download the list of aviation maps.&lt;/p&gt;&lt;p&gt;Reason: %1.&lt;/p&gt;</source>
         <translation>&lt;p&gt;Download der Liste der Luftfahrtkarten fehlgeschlagen.&lt;/p&gt;&lt;p&gt;Grund: %1.&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/DataManagerPage.qml" line="740"/>
+        <location filename="../../../src/qml/pages/DataManagerPage.qml" line="744"/>
         <source>Uninstall Selected Maps?</source>
         <translation>Ausgewählte Karten deinstallieren?</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/DataManagerPage.qml" line="741"/>
+        <location filename="../../../src/qml/pages/DataManagerPage.qml" line="745"/>
         <source>The selected maps will be removed from this device. You can download them again later.</source>
         <translation>Die ausgewählten Karten werden von diesem Gerät entfernt. Sie können sie später wieder neu herunterladen.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/DataManagerPage.qml" line="749"/>
+        <location filename="../../../src/qml/pages/DataManagerPage.qml" line="753"/>
         <source>Maps uninstalled</source>
         <translation>Karten deinstalliert</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/DataManagerPage.qml" line="757"/>
+        <location filename="../../../src/qml/pages/DataManagerPage.qml" line="761"/>
         <source>Uninstall Selected Approach Charts?</source>
         <translation>Ausgewählte Anflugkarten deinstallieren?</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/DataManagerPage.qml" line="758"/>
+        <location filename="../../../src/qml/pages/DataManagerPage.qml" line="762"/>
         <source>Once uninstalled, the selected approach charts cannot be restored.</source>
         <translation>Die ausgewählten Anflugkarten können nach dem Deinstallieren nicht wiederhergestellt werden.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/DataManagerPage.qml" line="766"/>
+        <location filename="../../../src/qml/pages/DataManagerPage.qml" line="770"/>
         <source>Approach charts uninstalled</source>
         <translation>Anflugkarten deinstalliert</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/DataManagerPage.qml" line="774"/>
+        <location filename="../../../src/qml/pages/DataManagerPage.qml" line="778"/>
         <source>Clear approach chart Library?</source>
         <translation>Alle Anflugkarten löschen?</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/DataManagerPage.qml" line="777"/>
+        <location filename="../../../src/qml/pages/DataManagerPage.qml" line="781"/>
         <source>Once cleared, the approach charts cannot be restored.</source>
         <translation>Die Anflugkarten können nach dem Löschen nicht wiederhergestellt werden.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/DataManagerPage.qml" line="778"/>
+        <location filename="../../../src/qml/pages/DataManagerPage.qml" line="782"/>
         <source>Charts from downloaded collections are not affected; remove them by deleting the corresponding maps.</source>
         <translation>Karten aus heruntergeladenen Sammlungen sind nicht betroffen; um sie zu entfernen, löschen Sie die betreffenden Karten.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/DataManagerPage.qml" line="782"/>
+        <location filename="../../../src/qml/pages/DataManagerPage.qml" line="786"/>
         <source>Approach chart library cleared</source>
         <translation>Anflugkarten gelöscht</translation>
     </message>
@@ -3240,7 +3240,7 @@ Wenn Sie lieber mit einem Schreibtisch-PC arbeiten, können sie sich die Bankver
     </message>
     <message>
         <location filename="../../../src/qml/pages/FlightLogPage.qml" line="808"/>
-        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="974"/>
+        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="982"/>
         <source>Add Flight</source>
         <translation>Flug hinzufügen</translation>
     </message>
@@ -3358,17 +3358,17 @@ Wenn Sie lieber mit einem Schreibtisch-PC arbeiten, können sie sich die Bankver
         <translation>Dies notiert die aktuelle UTC-Zeit als Landezeit. Sie können die Daten dieses Flugs später noch bearbeiten.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="974"/>
+        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="982"/>
         <source>Edit Flight</source>
         <translation>Flug bearbeiten</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="979"/>
+        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="987"/>
         <source>Flight updated</source>
         <translation>Flug aktualisiert</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="979"/>
+        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="987"/>
         <source>Flight added</source>
         <translation>Flug hinzugefügt</translation>
     </message>
@@ -6765,22 +6765,22 @@ Choose &lt;strong&gt;Library/Maps and Data&lt;/strong&gt; to open the map manage
 <context>
     <name>Navigation::Navigator</name>
     <message>
-        <location filename="../../../src/navigation/Navigator.cpp" line="352"/>
+        <location filename="../../../src/navigation/Navigator.cpp" line="358"/>
         <source>Cruise speed not specified.</source>
         <translation>Reisegeschwindigkeit nicht angegeben.</translation>
     </message>
     <message>
-        <location filename="../../../src/navigation/Navigator.cpp" line="356"/>
+        <location filename="../../../src/navigation/Navigator.cpp" line="362"/>
         <source>Wind speed not specified.</source>
         <translation>Windgeschwindigkeit nicht angegeben.</translation>
     </message>
     <message>
-        <location filename="../../../src/navigation/Navigator.cpp" line="360"/>
+        <location filename="../../../src/navigation/Navigator.cpp" line="366"/>
         <source>Wind direction not specified.</source>
         <translation>Windrichtung nicht angegeben.</translation>
     </message>
     <message>
-        <location filename="../../../src/navigation/Navigator.cpp" line="364"/>
+        <location filename="../../../src/navigation/Navigator.cpp" line="370"/>
         <source>Computation incomplete. %1</source>
         <translation>Berechnung unvollständig. %1</translation>
     </message>
@@ -6828,7 +6828,7 @@ Choose &lt;strong&gt;Library/Maps and Data&lt;/strong&gt; to open the map manage
         <translation type="vanished">Nach Namen filtern</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/Nearby.qml" line="204"/>
+        <location filename="../../../src/qml/pages/Nearby.qml" line="207"/>
         <source>&lt;h3&gt;Sorry!&lt;/h3&gt;&lt;p&gt;No waypoints match your filter.&lt;/p&gt;</source>
         <translation>&lt;h3&gt;Sorry!&lt;/h3&gt;&lt;p&gt;Keinen zum Filter passenden Wegpunkt gefunden.&lt;/p&gt;</translation>
     </message>
@@ -11943,12 +11943,12 @@ haben, melden Sie sich bitte bei uns über einen neuen GitHub-Issue.&lt;/p&gt;
     </message>
     <message>
         <location filename="../../../src/qml/pages/WaypointLibraryPage.qml" line="542"/>
-        <location filename="../../../src/qml/pages/WaypointLibraryPage.qml" line="629"/>
+        <location filename="../../../src/qml/pages/WaypointLibraryPage.qml" line="637"/>
         <source>Add Waypoint</source>
         <translation>Wegpunkt hinzufügen</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/WaypointLibraryPage.qml" line="637"/>
+        <location filename="../../../src/qml/pages/WaypointLibraryPage.qml" line="645"/>
         <source>Waypoint added</source>
         <translation>Wegpunkt hinzugefügt</translation>
     </message>
@@ -15213,124 +15213,124 @@ haben, melden Sie sich bitte bei uns über einen neuen GitHub-Issue.&lt;/p&gt;
 <context>
     <name>main</name>
     <message>
-        <location filename="../../../src/qml/main.qml" line="492"/>
+        <location filename="../../../src/qml/main.qml" line="530"/>
         <source>Settings</source>
         <translation>Einstellungen</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="357"/>
+        <location filename="../../../src/qml/main.qml" line="395"/>
         <source>Nearby Waypoints</source>
         <translation>Nahegelegene Wegpunkte</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="179"/>
+        <location filename="../../../src/qml/main.qml" line="207"/>
         <source>Help</source>
         <translation>Hilfe</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="303"/>
-        <location filename="../../../src/qml/main.qml" line="429"/>
+        <location filename="../../../src/qml/main.qml" line="341"/>
+        <location filename="../../../src/qml/main.qml" line="467"/>
         <source>Aircraft</source>
         <translation>Luftfahrzeug</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="320"/>
+        <location filename="../../../src/qml/main.qml" line="358"/>
         <source>Route and Wind</source>
         <translation>Route und Wind</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="338"/>
+        <location filename="../../../src/qml/main.qml" line="376"/>
         <source>Approach Charts</source>
         <translation>Anflugkarten</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="375"/>
+        <location filename="../../../src/qml/main.qml" line="413"/>
         <source>Weather</source>
         <translation>Wetter</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="393"/>
+        <location filename="../../../src/qml/main.qml" line="431"/>
         <source>Flight Log</source>
         <translation>Flugbuch</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="417"/>
+        <location filename="../../../src/qml/main.qml" line="455"/>
         <source>Library</source>
         <translation>Bibliothek</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="442"/>
+        <location filename="../../../src/qml/main.qml" line="480"/>
         <source>Flight Routes</source>
         <translation>Routen</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="456"/>
+        <location filename="../../../src/qml/main.qml" line="494"/>
         <source>Updates available</source>
         <translation>Aktualisierungen verfügbar</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="457"/>
+        <location filename="../../../src/qml/main.qml" line="495"/>
         <source>Item not available in flight</source>
         <translation>Funktion im Flug nicht aktiv</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="515"/>
+        <location filename="../../../src/qml/main.qml" line="553"/>
         <source>Information</source>
         <translation>Information</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="527"/>
+        <location filename="../../../src/qml/main.qml" line="565"/>
         <source>SatNav Positioning</source>
         <translation>GPS-Positionierung</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="576"/>
+        <location filename="../../../src/qml/main.qml" line="614"/>
         <source>Device Sensors</source>
         <translation>Gerätesensoren</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="595"/>
+        <location filename="../../../src/qml/main.qml" line="633"/>
         <source>About Enroute Flight Navigation</source>
         <translation>Über Enroute Flight Navigation</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="634"/>
+        <location filename="../../../src/qml/main.qml" line="672"/>
         <source>Donate</source>
         <translation>Spenden</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="716"/>
+        <location filename="../../../src/qml/main.qml" line="70"/>
         <source>In order to show the manual, &lt;strong&gt;Enroute Flight Navigation&lt;/strong&gt; will ask your system to open an external web site hosted by GitHub.</source>
         <translation>Zur Anzeige des Handbuchs öffnet &lt;strong&gt;Enroute Flight Navigation&lt;/strong&gt; über Ihr System eine externe Website auf GitHub.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="743"/>
         <location filename="../../../src/qml/main.qml" line="769"/>
+        <location filename="../../../src/qml/main.qml" line="795"/>
         <source>In order to download the manual, &lt;strong&gt;Enroute Flight Navigation&lt;/strong&gt; will ask your system to open an external web site hosted by GitHub.</source>
         <translation>Zum Download des Handbuchs öffnet &lt;strong&gt;Enroute Flight Navigation&lt;/strong&gt; über Ihr System eine externe Website auf GitHub.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="785"/>
+        <location filename="../../../src/qml/main.qml" line="811"/>
         <source>Bug Report</source>
         <translation>Fehlermeldung</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="621"/>
+        <location filename="../../../src/qml/main.qml" line="659"/>
         <source>Participate</source>
         <translation>Mitmachen</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="550"/>
+        <location filename="../../../src/qml/main.qml" line="588"/>
         <source>Traffic Receiver</source>
         <translation>Verkehrsdatenempfänger</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="455"/>
+        <location filename="../../../src/qml/main.qml" line="493"/>
         <source>Maps and Data</source>
         <translation>Karten und Daten</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="471"/>
+        <location filename="../../../src/qml/main.qml" line="509"/>
         <source>Waypoints</source>
         <translation>Wegpunkte</translation>
     </message>
@@ -15339,12 +15339,12 @@ haben, melden Sie sich bitte bei uns über einen neuen GitHub-Issue.&lt;/p&gt;
         <translation type="vanished">Positionsbestimmung</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="529"/>
+        <location filename="../../../src/qml/main.qml" line="567"/>
         <source>Receiving position information.</source>
         <translation>Empfange Positionsdaten.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="529"/>
+        <location filename="../../../src/qml/main.qml" line="567"/>
         <source>Not receiving position information.</source>
         <translation>Empfange keine Positionsdaten.</translation>
     </message>
@@ -15361,42 +15361,42 @@ haben, melden Sie sich bitte bei uns über einen neuen GitHub-Issue.&lt;/p&gt;
         <translation type="vanished">Empfange keine Druckhöhe.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="552"/>
+        <location filename="../../../src/qml/main.qml" line="590"/>
         <source>Receiving heartbeat.</source>
         <translation>Empfange Heartbeat.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="552"/>
+        <location filename="../../../src/qml/main.qml" line="590"/>
         <source>Not receiving heartbeat.</source>
         <translation>Empfange keinen Heartbeat.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="608"/>
+        <location filename="../../../src/qml/main.qml" line="646"/>
         <source>Privacy Policy</source>
         <translation>Datenschutz</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="658"/>
+        <location filename="../../../src/qml/main.qml" line="696"/>
         <source>Manual</source>
         <translation>Handbuch</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="671"/>
+        <location filename="../../../src/qml/main.qml" line="709"/>
         <source>Read manual</source>
         <translation>Handbuch lesen</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="698"/>
+        <location filename="../../../src/qml/main.qml" line="736"/>
         <source>Open in browser</source>
         <translation>Im Browser öffnen</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="725"/>
+        <location filename="../../../src/qml/main.qml" line="751"/>
         <source>Download as ebook</source>
         <translation>Als eBook herunterladen</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="751"/>
+        <location filename="../../../src/qml/main.qml" line="777"/>
         <source>Download as PDF</source>
         <translation>Als PDF herunterladen</translation>
     </message>
@@ -15405,63 +15405,63 @@ haben, melden Sie sich bitte bei uns über einen neuen GitHub-Issue.&lt;/p&gt;
         <translation type="vanished">Fehlermeldung</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="810"/>
+        <location filename="../../../src/qml/main.qml" line="836"/>
         <source>Exit</source>
         <translation>Beenden</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="888"/>
+        <location filename="../../../src/qml/main.qml" line="919"/>
         <source>Update required!</source>
         <translation>Update erforderlich!</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="1017"/>
+        <location filename="../../../src/qml/main.qml" line="1048"/>
         <source>Unable to import more than one file at once. Please import only one file at a time.</source>
         <translation>Bitte importieren Sie nur eine Datei auf einmal, mehrere zugleich ist nicht möglich.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="1035"/>
+        <location filename="../../../src/qml/main.qml" line="1066"/>
         <source>Connected to internet service providing traffic data.</source>
         <translation>Mit einem Internet-Service verbunden, der Verkehrsdaten liefert.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="1037"/>
+        <location filename="../../../src/qml/main.qml" line="1068"/>
         <source>Connected to traffic receiver.</source>
         <translation>Mit dem Verkehrsdatenempfänger verbunden.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="1039"/>
+        <location filename="../../../src/qml/main.qml" line="1070"/>
         <source>Lost connection to traffic receiver.</source>
         <translation>Verbindung zum Verkehrsdatenempfänger verloren.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="1071"/>
+        <location filename="../../../src/qml/main.qml" line="1102"/>
         <source>Exit…?</source>
         <translation>Beenden…?</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="1072"/>
+        <location filename="../../../src/qml/main.qml" line="1103"/>
         <source>Do you wish to exit &lt;strong&gt;Enroute Flight Navigation&lt;/strong&gt;?</source>
         <translation>&lt;strong&gt;Enroute Flight Navigation&lt;/strong&gt; tatsächlich beenden?</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="901"/>
-        <location filename="../../../src/qml/main.qml" line="915"/>
+        <location filename="../../../src/qml/main.qml" line="932"/>
+        <location filename="../../../src/qml/main.qml" line="946"/>
         <source>What&apos;s new…?</source>
         <translation>Was ist neu…?</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="1120"/>
+        <location filename="../../../src/qml/main.qml" line="1175"/>
         <source>Start Time: %1 UTC</source>
         <translation>Startzeit: %1 UTC</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="1124"/>
+        <location filename="../../../src/qml/main.qml" line="1179"/>
         <source>Landing Time: %1 UTC</source>
         <translation>Landezeit: %1 UTC</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="1130"/>
+        <location filename="../../../src/qml/main.qml" line="1185"/>
         <source>Flight log error</source>
         <translation>Flugbuchfehler</translation>
     </message>
@@ -15474,28 +15474,28 @@ haben, melden Sie sich bitte bei uns über einen neuen GitHub-Issue.&lt;/p&gt;
         <translation type="vanished">Grund: %1</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="1140"/>
+        <location filename="../../../src/qml/main.qml" line="1195"/>
         <source>Background location access</source>
         <translation>Standortzugriff im Hintergrund</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="1176"/>
+        <location filename="../../../src/qml/main.qml" line="1231"/>
         <source>You have chosen to ignore network security errors in the future.</source>
         <translation>Damit ignorieren Sie zukünftig Probleme bei der Netzwerksicherheit.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="1177"/>
+        <location filename="../../../src/qml/main.qml" line="1232"/>
         <source>This poses a security risk.</source>
         <translation>Dies stellt ein Sicherheitsrisiko dar.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="1178"/>
+        <location filename="../../../src/qml/main.qml" line="1233"/>
         <source>Go to the &apos;Settings&apos; page if you wish to restore the original, safe, behavior of this app.</source>
         <translation>In den &lt;strong&gt;&lt;i&gt;Einstellungen&lt;/i&gt;&lt;/strong&gt; können Sie das ursprüngliche sichere Verhalten der App wiederherstellen.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="1016"/>
-        <location filename="../../../src/qml/main.qml" line="1208"/>
+        <location filename="../../../src/qml/main.qml" line="1047"/>
+        <location filename="../../../src/qml/main.qml" line="1263"/>
         <source>Error!</source>
         <translation>Fehler!</translation>
     </message>
@@ -15504,12 +15504,12 @@ haben, melden Sie sich bitte bei uns über einen neuen GitHub-Issue.&lt;/p&gt;
         <translation type="vanished">Was ist neu…?</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="1108"/>
+        <location filename="../../../src/qml/main.qml" line="1163"/>
         <source>Now showing airspaces up to %1.</source>
         <translation>Zeige jetzt Lufträume bis %1 an.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="1110"/>
+        <location filename="../../../src/qml/main.qml" line="1165"/>
         <source>Now showing all airspaces.</source>
         <translation>Zeige jetzt alle Lufträume an.</translation>
     </message>
@@ -15522,17 +15522,17 @@ haben, melden Sie sich bitte bei uns über einen neuen GitHub-Issue.&lt;/p&gt;
         <translation type="vanished">Das Betriebssystem verlangte, die Sprache der App zu ändern. Bitte starten Sie &lt;strong&gt;Enroute Flight Navigation&lt;/strong&gt; dafür neu.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="1223"/>
+        <location filename="../../../src/qml/main.qml" line="1278"/>
         <source>Starting map update</source>
         <translation>Beginne Kartenupdate</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="1163"/>
+        <location filename="../../../src/qml/main.qml" line="1218"/>
         <source>Network security error</source>
         <translation>Netzwerksicherheits-Fehler</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="1175"/>
+        <location filename="../../../src/qml/main.qml" line="1230"/>
         <source>Network security settings</source>
         <translation>Einstellungen zur Netzwerksicherheit</translation>
     </message>

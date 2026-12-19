@@ -320,77 +320,77 @@
     </message>
     <message>
         <location filename="../../../src/qml/pages/AircraftPage.qml" line="348"/>
-        <location filename="../../../src/qml/pages/AircraftPage.qml" line="593"/>
+        <location filename="../../../src/qml/pages/AircraftPage.qml" line="610"/>
         <source>Cruise</source>
         <translation>Cestovní let</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/AircraftPage.qml" line="427"/>
+        <location filename="../../../src/qml/pages/AircraftPage.qml" line="434"/>
         <source>Descent</source>
         <translation>Klesání</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/AircraftPage.qml" line="506"/>
+        <location filename="../../../src/qml/pages/AircraftPage.qml" line="518"/>
         <source>Minimum</source>
         <translation>Minimum</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/AircraftPage.qml" line="585"/>
+        <location filename="../../../src/qml/pages/AircraftPage.qml" line="602"/>
         <source>Fuel Consumption</source>
         <translation>Spotřeba paliva</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/AircraftPage.qml" line="685"/>
+        <location filename="../../../src/qml/pages/AircraftPage.qml" line="707"/>
         <source>Flight Safety Warning!</source>
         <translation>Varování k bezpečnosti letu!</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/AircraftPage.qml" line="687"/>
+        <location filename="../../../src/qml/pages/AircraftPage.qml" line="709"/>
         <source>Know what you are doing!</source>
         <translation>Je nezbytné vědět, co děláte!</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/AircraftPage.qml" line="688"/>
+        <location filename="../../../src/qml/pages/AircraftPage.qml" line="710"/>
         <source>If you enable this option, Enroute Flight Navigation will use the pressure sensor of your mobile device to determine pressure altitude and vertical distances to airspaces.</source>
         <translation>Pokud tuto volbu povolíte, Enroute Flight Navigation použije tlakový senzor vašeho mobilního zařízení k určení tlakové výšky a vertikálních vzdáleností od vzdušných prostorů.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/AircraftPage.qml" line="689"/>
+        <location filename="../../../src/qml/pages/AircraftPage.qml" line="711"/>
         <source>This is safety critical.</source>
         <translation>Toto je kritické z hlediska bezpečnosti.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/AircraftPage.qml" line="692"/>
+        <location filename="../../../src/qml/pages/AircraftPage.qml" line="714"/>
         <source>The pressure sensor of your device is probably not certified for use in aviation.</source>
         <translation>Tlakový senzor vašeho zařízení pravděpodobně není certifikován pro použití v letectví.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/AircraftPage.qml" line="693"/>
+        <location filename="../../../src/qml/pages/AircraftPage.qml" line="715"/>
         <source>In typical GA aircraft, cabin pressure is not equal to static pressure.</source>
         <translation>V typických letadlech všeobecného letectví se tlak v kabině nerovná statickému tlaku.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/AircraftPage.qml" line="694"/>
+        <location filename="../../../src/qml/pages/AircraftPage.qml" line="716"/>
         <source>The precise difference depends on factors such as airspeed and configuration of ventilation and heating.</source>
         <translation>Přesný rozdíl závisí na faktorech, jako je rychlost letu a nastavení ventilace a topení.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/AircraftPage.qml" line="696"/>
+        <location filename="../../../src/qml/pages/AircraftPage.qml" line="718"/>
         <source>Do not enable this option unless you convinced yourself that the data provided by your sensor is good enough for the intended use.</source>
         <translation>Nepovolujte tuto volbu, pokud jste se sami nepřesvědčili, že data poskytovaná vaším senzorem jsou pro zamýšlené použití dostatečně kvalitní.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/AircraftPage.qml" line="697"/>
+        <location filename="../../../src/qml/pages/AircraftPage.qml" line="719"/>
         <source>Do not rely on data shown in this app.</source>
         <translation>Nespoléhejte se na data zobrazená v této aplikaci.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/AircraftPage.qml" line="698"/>
+        <location filename="../../../src/qml/pages/AircraftPage.qml" line="720"/>
         <source>Always use an approved altimeter to judge vertical distance to airspaces.</source>
         <translation>K posouzení vertikální vzdálenosti od vzdušných prostorů vždy používejte schválený výškoměr.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/AircraftPage.qml" line="701"/>
+        <location filename="../../../src/qml/pages/AircraftPage.qml" line="723"/>
         <source>We strongly recommend connecting Enroute Flight Navigation to a proper traffic data receiver, such as a FLARM or ADS-B device, that provides static pressure data.</source>
         <translation>Důrazně doporučujeme připojit Enroute Flight Navigation k řádnému přijímači letového provozu, jako je zařízení FLARM nebo ADS-B, který poskytuje údaje o statickém tlaku.</translation>
     </message>
@@ -726,7 +726,7 @@ mají vždy přednost.&lt;/p&gt;
         <translation>Znovu připojit</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="228"/>
+        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="230"/>
         <source>New Connection</source>
         <translation>Nové propojení</translation>
     </message>
@@ -735,7 +735,7 @@ mají vždy přednost.&lt;/p&gt;
         <translation type="vanished">Bluetooth Classic</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="259"/>
+        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="261"/>
         <source>Bluetooth</source>
         <translation>Bluetooth</translation>
     </message>
@@ -756,93 +756,93 @@ mají vždy přednost.&lt;/p&gt;
         <translation type="vanished">Připojení k OGN glidernet.org</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="240"/>
+        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="242"/>
         <source>Network/TCP</source>
         <translation>Síť/TCP</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="249"/>
+        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="251"/>
         <source>Network/UDP</source>
         <translation>Síť/UDP</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="271"/>
+        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="273"/>
         <source>Serial Port or USB</source>
         <translation>Sériový port nebo USB</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="281"/>
+        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="283"/>
         <source>Open Glider Network</source>
         <translation>Open Glider Network</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="296"/>
+        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="306"/>
         <source>Flight Safety Warning!</source>
         <translation>Varování k bezpečnosti letu!</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="298"/>
+        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="308"/>
         <source>Know what you are doing!</source>
         <translation>Je nezbytné vědět, co děláte!</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="299"/>
-        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="324"/>
+        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="309"/>
+        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="334"/>
         <source>You are about to add an internet connection to the &apos;Open Glider Network&apos; as a traffic data source.</source>
         <translation>Chystáte se nastavit internetové připojení k &apos;Open Glider Network&apos; jako zdroj údajů o leteckém provozu.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="300"/>
+        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="310"/>
         <source>While OGN data can be useful in certain scenarios, we recommend against using traffic data from internet services in real flight.</source>
         <translation>I když OGN údaje mohou být užitečné v některých případech, nedoporučujeme využívat internetové údaje o leteckém provozu za letu.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="303"/>
+        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="313"/>
         <source>Internet connectivity is not reliable in flight. Even when flying over populated areas, expect the internet connection to fail for about half of the time.</source>
         <translation>Internetové připojení není za letu spolehlivé. I v případě, že létáte nad zabydlenými oblastmi, je vhodné očekávat, že internetové spojení selže zhruba v polovině případů.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="304"/>
+        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="314"/>
         <source>Experience shows that data is frequently laggy and often outdated.</source>
         <translation>Zkušenosti ukazují, že údaje jsou často opožděné a neaktuální.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="305"/>
+        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="315"/>
         <source>You will not be visible to others.</source>
         <translation>Vaše poloha nebude viditelná pro ostatní.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="308"/>
+        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="318"/>
         <source>We strongly feel that no responsible pilot should ever fly without a proper traffic data receiver, such as a FLARM or ADS-B device.</source>
         <translation>Jsme pevně přesvědčeni, že žádný zodpovědný pilot by neměl létat bez odpovídajícího zařízení, určeného pro vysílání a příjem leteckého provozu, jako je například FLARM nebo ADS-B.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="322"/>
+        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="332"/>
         <source>Privacy Warning</source>
         <translation>Upozornění o ochraně soukromí</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="325"/>
+        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="335"/>
         <source>When using this service, &lt;strong&gt;Enroute Flight Navigation&lt;/strong&gt; will send your position data to servers of the Open Glider Network at regular intervals.</source>
         <translation>Při používání této služby bude &lt;strong&gt;Enroute Flight Navigation&lt;/strong&gt; v pravidelných intervalech posílat vaši polohu do Open Glider Network.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="326"/>
+        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="336"/>
         <source>We do not control these servers. We do not know what data they collect.</source>
         <translation>Nemáme nad těmito servery kontrolu. Nevíme, jaké údaje sbírají.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="327"/>
+        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="337"/>
         <source>Use these services only if you agree to the data handling practices of the Open Glider Network.</source>
         <translation>Využívejte tyto služby, pouze pokud souhlasíte se zpracováním vašich údajů poskytovateli Open Glider Network.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="340"/>
+        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="350"/>
         <source>Adding OGN Connection</source>
         <translation>Přidávám OGN připojení</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="348"/>
+        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="358"/>
         <source>Error Adding Connection</source>
         <translation>Chyba při přidávání propojení</translation>
     </message>
@@ -863,78 +863,78 @@ mají vždy přednost.&lt;/p&gt;
         <translation type="vanished">Toto je standardní propojení, které nemůže být odstraněno uživatelem.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="356"/>
+        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="366"/>
         <source>Add UDP Connection</source>
         <translation>Přidat UDP spojení</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="366"/>
+        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="376"/>
         <source>Please enter the port used by your traffic data receiver.</source>
         <translation>Zadejte prosím port, používaný vaším přijímačem provozu.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="368"/>
+        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="378"/>
         <source>This is a number between 0 and 65535.</source>
         <translation>Číslo v rozsahu od 0 do 65535.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="375"/>
-        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="447"/>
+        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="385"/>
+        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="457"/>
         <source>Port</source>
         <translation>Port</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="402"/>
+        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="412"/>
         <source>Adding UDP Connection: Port %1</source>
         <translation>Přidávám UDP spojení: Port %1</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="412"/>
+        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="422"/>
         <source>Add TCP Connection</source>
         <translation>Přidat TCP spojení</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="426"/>
+        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="436"/>
         <source>Please enter the host name and port number used by your traffic data receiver.</source>
         <translation>Zadejte prosím hostname a číslo portu vašeho přijímače provozu.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="428"/>
+        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="438"/>
         <source>The host is typically an IPv4 address of the form &apos;192.168.4.1&apos;, but can be any internet address.</source>
         <translation>Hostname je obyčejně IPv4 adresa ve formátu například &apos;192.168.4.1&apos;, ale může to rovněž být jakákoli internetová adresa.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="430"/>
+        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="440"/>
         <source>The port is a number between 0 and 65535.</source>
         <translation>Port je číslo v rozsahu od 0 do 65535.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="437"/>
+        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="447"/>
         <source>Host</source>
         <translation>Host</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="477"/>
+        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="487"/>
         <source>Adding TCP Connection to %1, Port %2</source>
         <translation>Přidávám TCP spojení pro %1, Port %2</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="487"/>
+        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="497"/>
         <source>Add Serial Port Connection</source>
         <translation>Přidat sériové spojení</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="501"/>
+        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="511"/>
         <source>No Device Found</source>
         <translation>Nenalezeno žádné zařízení</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="534"/>
+        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="544"/>
         <source>Adding Connection: %1</source>
         <translation>Přidávám spojení %1</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="543"/>
+        <location filename="../../../src/qml/pages/ConnectionManager.qml" line="553"/>
         <source>Scan for Devices</source>
         <translation>Vyhledat zařízení</translation>
     </message>
@@ -1413,102 +1413,102 @@ mají vždy přednost.&lt;/p&gt;
         <translation>Údaje</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/DataManagerPage.qml" line="484"/>
+        <location filename="../../../src/qml/pages/DataManagerPage.qml" line="486"/>
         <source>&lt;h3&gt;Sorry!&lt;/h3&gt;&lt;p&gt;No maps match your filter.&lt;/p&gt;</source>
         <translation>&lt;h3&gt;Omlouváme se!&lt;/h3&gt;&lt;p&gt;Vašemu filtru neodpovídají žádné mapy.&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/DataManagerPage.qml" line="547"/>
+        <location filename="../../../src/qml/pages/DataManagerPage.qml" line="551"/>
         <source>There are no approach charts installed. The &lt;a href=&apos;x&apos;&gt;manual&lt;/a&gt; explains how to install and use them.</source>
         <translation>Nejsou nainstalovány žádné mapy pro vizuální přiblížení. V &lt;a href=&apos;x&apos;&gt;manuálu&lt;/a&gt; můžete najít návod k jejich instalaci a použití.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/DataManagerPage.qml" line="548"/>
+        <location filename="../../../src/qml/pages/DataManagerPage.qml" line="552"/>
         <source>&lt;h3&gt;Sorry!&lt;/h3&gt;&lt;p&gt;No approach charts match your filter.&lt;/p&gt;</source>
         <translation>&lt;h3&gt;Omlouváme se!&lt;/h3&gt;&lt;p&gt;Vašemu filtru neodpovídají žádné mapy pro vizuální přiblížení.&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/DataManagerPage.qml" line="600"/>
+        <location filename="../../../src/qml/pages/DataManagerPage.qml" line="604"/>
         <source>&lt;h3&gt;Update required!&lt;/h3&gt;</source>
         <translation>&lt;h3&gt;Vyžadována aktualizace!&lt;/h3&gt;</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/DataManagerPage.qml" line="621"/>
+        <location filename="../../../src/qml/pages/DataManagerPage.qml" line="625"/>
         <source>&lt;h3&gt;Sorry!&lt;/h3&gt;&lt;p&gt;The list of available maps has not yet been downloaded from the server. You can restart the download manually using button below.&lt;/p&gt;</source>
         <translation>&lt;h3&gt;Omlouváme se!&lt;/h3&gt;&lt;p&gt;Seznam map nebyl dosud stažen ze vzdáleného serveru. Stahování můžete ručně obnovit skrz tlačítko níže.&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/DataManagerPage.qml" line="652"/>
+        <location filename="../../../src/qml/pages/DataManagerPage.qml" line="656"/>
         <source>&lt;h3&gt;Download in progress…&lt;/h3&gt;&lt;p&gt;Please stand by while we download the list of available maps from the server…&lt;/p&gt;</source>
         <translation>&lt;h3&gt;Probíhá aktualizace …&lt;/h3&gt;&lt;p&gt;Čekejte prosím - stahujeme seznam map ze vzdáleného serveru…&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/DataManagerPage.qml" line="701"/>
+        <location filename="../../../src/qml/pages/DataManagerPage.qml" line="705"/>
         <source>Download list of maps…</source>
         <translation>Stáhnout seznam map...</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/DataManagerPage.qml" line="715"/>
+        <location filename="../../../src/qml/pages/DataManagerPage.qml" line="719"/>
         <source>Update</source>
         <translation>Aktualizace</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/DataManagerPage.qml" line="730"/>
+        <location filename="../../../src/qml/pages/DataManagerPage.qml" line="734"/>
         <source>Download Error</source>
         <translation>Chyba při stahování</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/DataManagerPage.qml" line="731"/>
+        <location filename="../../../src/qml/pages/DataManagerPage.qml" line="735"/>
         <source>&lt;p&gt;Failed to download the list of aviation maps.&lt;/p&gt;&lt;p&gt;Reason: %1.&lt;/p&gt;</source>
         <translation>&lt;p&gt;Chyba při stahování seznamu leteckých map.&lt;/p&gt;&lt;p&gt;Důvod: %1.&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/DataManagerPage.qml" line="740"/>
+        <location filename="../../../src/qml/pages/DataManagerPage.qml" line="744"/>
         <source>Uninstall Selected Maps?</source>
         <translation>Odinstalovat vybrané mapy?</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/DataManagerPage.qml" line="741"/>
+        <location filename="../../../src/qml/pages/DataManagerPage.qml" line="745"/>
         <source>The selected maps will be removed from this device. You can download them again later.</source>
         <translation>Vybrané mapy budou z tohoto zařízení odstraněny. Později je můžete znovu stáhnout.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/DataManagerPage.qml" line="749"/>
+        <location filename="../../../src/qml/pages/DataManagerPage.qml" line="753"/>
         <source>Maps uninstalled</source>
         <translation>Mapy odinstalovány</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/DataManagerPage.qml" line="757"/>
+        <location filename="../../../src/qml/pages/DataManagerPage.qml" line="761"/>
         <source>Uninstall Selected Approach Charts?</source>
         <translation>Odinstalovat vybrané mapy pro vizuální přiblížení?</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/DataManagerPage.qml" line="758"/>
+        <location filename="../../../src/qml/pages/DataManagerPage.qml" line="762"/>
         <source>Once uninstalled, the selected approach charts cannot be restored.</source>
         <translation>Jakmile budou vybrané mapy pro vizuální přiblížení odinstalovány, nelze je již obnovit.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/DataManagerPage.qml" line="766"/>
+        <location filename="../../../src/qml/pages/DataManagerPage.qml" line="770"/>
         <source>Approach charts uninstalled</source>
         <translation>Mapy pro vizuální přiblížení odinstalovány</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/DataManagerPage.qml" line="774"/>
+        <location filename="../../../src/qml/pages/DataManagerPage.qml" line="778"/>
         <source>Clear approach chart Library?</source>
         <translation>Smazat knihovnu map pro vizuální přiblížení?</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/DataManagerPage.qml" line="777"/>
+        <location filename="../../../src/qml/pages/DataManagerPage.qml" line="781"/>
         <source>Once cleared, the approach charts cannot be restored.</source>
         <translation>Po odstranění nebude možný návrat k současným mapám.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/DataManagerPage.qml" line="778"/>
+        <location filename="../../../src/qml/pages/DataManagerPage.qml" line="782"/>
         <source>Charts from downloaded collections are not affected; remove them by deleting the corresponding maps.</source>
         <translation>Mapy ze stažených sbírek nejsou dotčeny; odstraníte je smazáním příslušných map.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/DataManagerPage.qml" line="782"/>
+        <location filename="../../../src/qml/pages/DataManagerPage.qml" line="786"/>
         <source>Approach chart library cleared</source>
         <translation>Knihovna map pro vizuální přiblížení smazána</translation>
     </message>
@@ -2271,7 +2271,7 @@ Zpráva:  Enroute Flight Navigation
     </message>
     <message>
         <location filename="../../../src/qml/pages/FlightLogPage.qml" line="808"/>
-        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="974"/>
+        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="982"/>
         <source>Add Flight</source>
         <translation>Přidat let</translation>
     </message>
@@ -2389,17 +2389,17 @@ Zpráva:  Enroute Flight Navigation
         <translation>Tímto se nastaví čas přistání na aktuální čas UTC. Zápis o letu můžete následně upravit a opravit podrobnosti.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="974"/>
+        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="982"/>
         <source>Edit Flight</source>
         <translation>Upravit let</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="979"/>
+        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="987"/>
         <source>Flight updated</source>
         <translation>Let byl aktualizován</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="979"/>
+        <location filename="../../../src/qml/pages/FlightLogPage.qml" line="987"/>
         <source>Flight added</source>
         <translation>Let byl přidán</translation>
     </message>
@@ -4529,22 +4529,22 @@ Zpráva:  Enroute Flight Navigation
 <context>
     <name>Navigation::Navigator</name>
     <message>
-        <location filename="../../../src/navigation/Navigator.cpp" line="352"/>
+        <location filename="../../../src/navigation/Navigator.cpp" line="358"/>
         <source>Cruise speed not specified.</source>
         <translation>Cestovní rychlost neuvedena.</translation>
     </message>
     <message>
-        <location filename="../../../src/navigation/Navigator.cpp" line="356"/>
+        <location filename="../../../src/navigation/Navigator.cpp" line="362"/>
         <source>Wind speed not specified.</source>
         <translation>Rychlost větru neuvedena.</translation>
     </message>
     <message>
-        <location filename="../../../src/navigation/Navigator.cpp" line="360"/>
+        <location filename="../../../src/navigation/Navigator.cpp" line="366"/>
         <source>Wind direction not specified.</source>
         <translation>Směr větru neuveden.</translation>
     </message>
     <message>
-        <location filename="../../../src/navigation/Navigator.cpp" line="364"/>
+        <location filename="../../../src/navigation/Navigator.cpp" line="370"/>
         <source>Computation incomplete. %1</source>
         <translation>Výpočet nekompletní. %1</translation>
     </message>
@@ -4576,7 +4576,7 @@ Zpráva:  Enroute Flight Navigation
         <translation type="vanished">Filtrovat podle názvu</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/Nearby.qml" line="204"/>
+        <location filename="../../../src/qml/pages/Nearby.qml" line="207"/>
         <source>&lt;h3&gt;Sorry!&lt;/h3&gt;&lt;p&gt;No waypoints match your filter.&lt;/p&gt;</source>
         <translation>&lt;h3&gt;Omlouváme se!&lt;/h3&gt;&lt;p&gt;Žádné navigační body neodpovídají vaším kritériím.&lt;/p&gt;</translation>
     </message>
@@ -8695,7 +8695,7 @@ můžeme získat.&lt;/p&gt;
     </message>
     <message>
         <location filename="../../../src/qml/pages/WaypointLibraryPage.qml" line="542"/>
-        <location filename="../../../src/qml/pages/WaypointLibraryPage.qml" line="629"/>
+        <location filename="../../../src/qml/pages/WaypointLibraryPage.qml" line="637"/>
         <source>Add Waypoint</source>
         <translation>Přidat navigační bod</translation>
     </message>
@@ -8766,7 +8766,7 @@ můžeme získat.&lt;/p&gt;
         <translation>Navigační bod upraven</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/pages/WaypointLibraryPage.qml" line="637"/>
+        <location filename="../../../src/qml/pages/WaypointLibraryPage.qml" line="645"/>
         <source>Waypoint added</source>
         <translation>Navigační bod přidán</translation>
     </message>
@@ -11880,88 +11880,88 @@ můžeme získat.&lt;/p&gt;
 <context>
     <name>main</name>
     <message>
-        <location filename="../../../src/qml/main.qml" line="303"/>
-        <location filename="../../../src/qml/main.qml" line="429"/>
+        <location filename="../../../src/qml/main.qml" line="341"/>
+        <location filename="../../../src/qml/main.qml" line="467"/>
         <source>Aircraft</source>
         <translation>Letadla</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="320"/>
+        <location filename="../../../src/qml/main.qml" line="358"/>
         <source>Route and Wind</source>
         <translation>Trať a vítr</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="338"/>
+        <location filename="../../../src/qml/main.qml" line="376"/>
         <source>Approach Charts</source>
         <translation>Mapy pro vizuální přiblížení</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="357"/>
+        <location filename="../../../src/qml/main.qml" line="395"/>
         <source>Nearby Waypoints</source>
         <translation>Blízké navigační body</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="375"/>
+        <location filename="../../../src/qml/main.qml" line="413"/>
         <source>Weather</source>
         <translation>Počasí</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="393"/>
+        <location filename="../../../src/qml/main.qml" line="431"/>
         <source>Flight Log</source>
         <translation>Letový záznam</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="417"/>
+        <location filename="../../../src/qml/main.qml" line="455"/>
         <source>Library</source>
         <translation>Knihovna</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="442"/>
+        <location filename="../../../src/qml/main.qml" line="480"/>
         <source>Flight Routes</source>
         <translation>Letové tratě</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="455"/>
+        <location filename="../../../src/qml/main.qml" line="493"/>
         <source>Maps and Data</source>
         <translation>Mapy a údaje</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="456"/>
+        <location filename="../../../src/qml/main.qml" line="494"/>
         <source>Updates available</source>
         <translation>Aktualizace k dispozici</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="457"/>
+        <location filename="../../../src/qml/main.qml" line="495"/>
         <source>Item not available in flight</source>
         <translation>Položka není dostupná za letu</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="471"/>
+        <location filename="../../../src/qml/main.qml" line="509"/>
         <source>Waypoints</source>
         <translation>Navigační body</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="492"/>
+        <location filename="../../../src/qml/main.qml" line="530"/>
         <source>Settings</source>
         <translation>Nastavení</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="515"/>
+        <location filename="../../../src/qml/main.qml" line="553"/>
         <source>Information</source>
         <translation>Informace</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="527"/>
+        <location filename="../../../src/qml/main.qml" line="565"/>
         <source>SatNav Positioning</source>
         <translation>GPS poloha</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="529"/>
+        <location filename="../../../src/qml/main.qml" line="567"/>
         <source>Receiving position information.</source>
         <translation>Přijímám polohové údaje.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="529"/>
+        <location filename="../../../src/qml/main.qml" line="567"/>
         <source>Not receiving position information.</source>
         <translation>Nepřijímám polohové údaje.</translation>
     </message>
@@ -11978,154 +11978,154 @@ můžeme získat.&lt;/p&gt;
         <translation type="vanished">Nepřijímám tlakovou výšku.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="550"/>
+        <location filename="../../../src/qml/main.qml" line="588"/>
         <source>Traffic Receiver</source>
         <translation>Přijímač leteckého provozu</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="552"/>
+        <location filename="../../../src/qml/main.qml" line="590"/>
         <source>Receiving heartbeat.</source>
         <translation>Přijímám heartbeat.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="552"/>
+        <location filename="../../../src/qml/main.qml" line="590"/>
         <source>Not receiving heartbeat.</source>
         <translation>Nepřijímám heartbeat.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="576"/>
+        <location filename="../../../src/qml/main.qml" line="614"/>
         <source>Device Sensors</source>
         <translation>Senzory zařízení</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="595"/>
+        <location filename="../../../src/qml/main.qml" line="633"/>
         <source>About Enroute Flight Navigation</source>
         <translation>O Enroute Flight Navigation</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="608"/>
+        <location filename="../../../src/qml/main.qml" line="646"/>
         <source>Privacy Policy</source>
         <translation>Ochrana osobních údajů</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="621"/>
+        <location filename="../../../src/qml/main.qml" line="659"/>
         <source>Participate</source>
         <translation>Podílejte se na vývoji</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="634"/>
+        <location filename="../../../src/qml/main.qml" line="672"/>
         <source>Donate</source>
         <translation>Přispět</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="658"/>
+        <location filename="../../../src/qml/main.qml" line="696"/>
         <source>Manual</source>
         <translation>Návod</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="671"/>
+        <location filename="../../../src/qml/main.qml" line="709"/>
         <source>Read manual</source>
         <translation>Přečíst návod</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="698"/>
+        <location filename="../../../src/qml/main.qml" line="736"/>
         <source>Open in browser</source>
         <translation>Otevřít v prohlížeči</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="716"/>
+        <location filename="../../../src/qml/main.qml" line="70"/>
         <source>In order to show the manual, &lt;strong&gt;Enroute Flight Navigation&lt;/strong&gt; will ask your system to open an external web site hosted by GitHub.</source>
         <translation>Pro zobrazení návodu otevře &lt;strong&gt;Enroute Flight Navigation&lt;/strong&gt; externí webovou stránku na serveru GitHub.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="725"/>
+        <location filename="../../../src/qml/main.qml" line="751"/>
         <source>Download as ebook</source>
         <translation>Stáhnout jako e-knihu</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="743"/>
         <location filename="../../../src/qml/main.qml" line="769"/>
+        <location filename="../../../src/qml/main.qml" line="795"/>
         <source>In order to download the manual, &lt;strong&gt;Enroute Flight Navigation&lt;/strong&gt; will ask your system to open an external web site hosted by GitHub.</source>
         <translation>Pro stažení návodu otevře &lt;strong&gt;Enroute Flight Navigation&lt;/strong&gt; externí webovou stránku na serveru GitHub.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="751"/>
+        <location filename="../../../src/qml/main.qml" line="777"/>
         <source>Download as PDF</source>
         <translation>Stáhnout jako PDF</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="785"/>
+        <location filename="../../../src/qml/main.qml" line="811"/>
         <source>Bug Report</source>
         <translation>Nahlásit chybu</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="810"/>
+        <location filename="../../../src/qml/main.qml" line="836"/>
         <source>Exit</source>
         <translation>Ukončit</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="888"/>
+        <location filename="../../../src/qml/main.qml" line="919"/>
         <source>Update required!</source>
         <translation>Vyžadována aktualizace!</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="901"/>
-        <location filename="../../../src/qml/main.qml" line="915"/>
+        <location filename="../../../src/qml/main.qml" line="932"/>
+        <location filename="../../../src/qml/main.qml" line="946"/>
         <source>What&apos;s new…?</source>
         <translation>Co je nového...?</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="1017"/>
+        <location filename="../../../src/qml/main.qml" line="1048"/>
         <source>Unable to import more than one file at once. Please import only one file at a time.</source>
         <translation>Nelze importovat více souborů najednou. Importujte prosím pouze jeden soubor.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="1035"/>
+        <location filename="../../../src/qml/main.qml" line="1066"/>
         <source>Connected to internet service providing traffic data.</source>
         <translation>Připojeno k internetové službě poskytující údaje o leteckém provozu.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="1037"/>
+        <location filename="../../../src/qml/main.qml" line="1068"/>
         <source>Connected to traffic receiver.</source>
         <translation>Připojeno k přijímači provozu.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="1039"/>
+        <location filename="../../../src/qml/main.qml" line="1070"/>
         <source>Lost connection to traffic receiver.</source>
         <translation>Připojení k přijímači provozu přerušeno.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="1071"/>
+        <location filename="../../../src/qml/main.qml" line="1102"/>
         <source>Exit…?</source>
         <translation>Ukončit…?</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="1072"/>
+        <location filename="../../../src/qml/main.qml" line="1103"/>
         <source>Do you wish to exit &lt;strong&gt;Enroute Flight Navigation&lt;/strong&gt;?</source>
         <translation>Chcete ukončit&lt;strong&gt;Enroute Flight Navigation&lt;/strong&gt;?</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="1108"/>
+        <location filename="../../../src/qml/main.qml" line="1163"/>
         <source>Now showing airspaces up to %1.</source>
         <translation>Zobrazeny vzdušné prostory do %1.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="1110"/>
+        <location filename="../../../src/qml/main.qml" line="1165"/>
         <source>Now showing all airspaces.</source>
         <translation>Zobrazeny všechny vzdušné prostory.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="1120"/>
+        <location filename="../../../src/qml/main.qml" line="1175"/>
         <source>Start Time: %1 UTC</source>
         <translation>Čas startu: %1 UTC</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="1124"/>
+        <location filename="../../../src/qml/main.qml" line="1179"/>
         <source>Landing Time: %1 UTC</source>
         <translation>Čas přistání: %1 UTC</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="1130"/>
+        <location filename="../../../src/qml/main.qml" line="1185"/>
         <source>Flight log error</source>
         <translation>Chyba letového záznamu</translation>
     </message>
@@ -12138,48 +12138,48 @@ můžeme získat.&lt;/p&gt;
         <translation type="vanished">Důvod: %1</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="1140"/>
+        <location filename="../../../src/qml/main.qml" line="1195"/>
         <source>Background location access</source>
         <translation>Přístup k poloze na pozadí</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="1163"/>
+        <location filename="../../../src/qml/main.qml" line="1218"/>
         <source>Network security error</source>
         <translation>Chyba síťového zabezpečení</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="1175"/>
+        <location filename="../../../src/qml/main.qml" line="1230"/>
         <source>Network security settings</source>
         <translation>Nastavení síťového zabezpečení</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="1176"/>
+        <location filename="../../../src/qml/main.qml" line="1231"/>
         <source>You have chosen to ignore network security errors in the future.</source>
         <translation>Zvolili jste do budoucna ignorovat chyby při zabezpečení síťového připojení.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="1177"/>
+        <location filename="../../../src/qml/main.qml" line="1232"/>
         <source>This poses a security risk.</source>
         <translation>Toto představuje bezpečnostní riziko.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="1178"/>
+        <location filename="../../../src/qml/main.qml" line="1233"/>
         <source>Go to the &apos;Settings&apos; page if you wish to restore the original, safe, behavior of this app.</source>
         <translation>Pro obnovení výchozího, zabezpečeného chování aplikace navigujte do sekce &lt;strong&gt;&lt;i&gt;Nastavení&lt;/i&gt;&lt;/strong&gt;.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="1016"/>
-        <location filename="../../../src/qml/main.qml" line="1208"/>
+        <location filename="../../../src/qml/main.qml" line="1047"/>
+        <location filename="../../../src/qml/main.qml" line="1263"/>
         <source>Error!</source>
         <translation>Chyba!</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="179"/>
+        <location filename="../../../src/qml/main.qml" line="207"/>
         <source>Help</source>
         <translation>Nápověda</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/main.qml" line="1223"/>
+        <location filename="../../../src/qml/main.qml" line="1278"/>
         <source>Starting map update</source>
         <translation>Začínám aktualizovat mapy</translation>
     </message>
