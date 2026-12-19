@@ -4577,7 +4577,7 @@ z danymi konta bankowego.
     <message>
         <location filename="../../../src/qml/items/Global.qml" line="103"/>
         <source>Map Mode: Track Up</source>
-        <translation>Tryb mapy: trasa u góry</translation>
+        <translation>Tryb mapy: kierunek lotu u góry</translation>
     </message>
     <message>
         <location filename="../../../src/qml/items/Global.qml" line="105"/>
