@@ -947,28 +947,26 @@ mají vždy přednost.&lt;/p&gt;
         <translation>Nebylo možné rozpoznat formát mapových údajů.</translation>
     </message>
     <message>
-        <location filename="../../../src/dataManagement/DataManager.cpp" line="179"/>
-        <location filename="../../../src/dataManagement/DataManager.cpp" line="233"/>
+        <location filename="../../../src/dataManagement/DataManager.cpp" line="256"/>
         <source>Unable to create directory &apos;%1&apos;.</source>
         <translation>Nebylo možné vytvořit adresář &apos;%1&apos;.</translation>
     </message>
     <message>
-        <location filename="../../../src/dataManagement/DataManager.cpp" line="186"/>
         <source>Unable to copy map file to data directory.</source>
-        <translation>Nebylo možné zkopírovat soubor s mapovýmí údaji do datového adresáře.</translation>
+        <translation type="vanished">Nebylo možné zkopírovat soubor s mapovýmí údaji do datového adresáře.</translation>
     </message>
     <message>
-        <location filename="../../../src/dataManagement/DataManager.cpp" line="221"/>
+        <location filename="../../../src/dataManagement/DataManager.cpp" line="207"/>
         <source>Errors</source>
         <translation>Chyby</translation>
     </message>
     <message>
-        <location filename="../../../src/dataManagement/DataManager.cpp" line="252"/>
+        <location filename="../../../src/dataManagement/DataManager.cpp" line="262"/>
         <source>Error writing file &apos;%1&apos;: %2.</source>
         <translation>Chyba při zapisování souboru &apos;%1&apos;: %2.</translation>
     </message>
     <message>
-        <location filename="../../../src/dataManagement/DataManager.cpp" line="320"/>
+        <location filename="../../../src/dataManagement/DataManager.cpp" line="403"/>
         <source>Manually Imported</source>
         <translation>Ručně importované</translation>
     </message>
@@ -1089,182 +1087,182 @@ mají vždy přednost.&lt;/p&gt;
         <translation>neznámá velikost souboru</translation>
     </message>
     <message>
-        <location filename="../../../src/dataManagement/Downloadable_SingleFile.cpp" line="394"/>
+        <location filename="../../../src/dataManagement/Downloadable_SingleFile.cpp" line="416"/>
         <source>unable to write to the file &apos;%1&apos; (%2)</source>
         <translation>nelze zapisovat do souboru &apos;%1&apos; (%2)</translation>
     </message>
     <message>
-        <location filename="../../../src/dataManagement/Downloadable_SingleFile.cpp" line="507"/>
+        <location filename="../../../src/dataManagement/Downloadable_SingleFile.cpp" line="529"/>
         <source>the remote server refused the connection (the server is not accepting requests)</source>
         <translation>vzdálený server odmítl připojení (server odmítá žádosti)</translation>
     </message>
     <message>
-        <location filename="../../../src/dataManagement/Downloadable_SingleFile.cpp" line="511"/>
+        <location filename="../../../src/dataManagement/Downloadable_SingleFile.cpp" line="533"/>
         <source>the remote server closed the connection prematurely, before the entire reply was received and processed</source>
         <translation>Vzdálený server předčasně ukončil spojení, dříve než mohla být doručena a zpracována odpověď</translation>
     </message>
     <message>
-        <location filename="../../../src/dataManagement/Downloadable_SingleFile.cpp" line="516"/>
+        <location filename="../../../src/dataManagement/Downloadable_SingleFile.cpp" line="538"/>
         <source>the remote host name was not found (invalid hostname)</source>
         <translation>Vzdálený server nenalezen (neznámý hostname)</translation>
     </message>
     <message>
-        <location filename="../../../src/dataManagement/Downloadable_SingleFile.cpp" line="520"/>
+        <location filename="../../../src/dataManagement/Downloadable_SingleFile.cpp" line="542"/>
         <source>the connection to the remote server timed out</source>
         <translation>při připojení ke vzdálenému serveru nastal timeout</translation>
     </message>
     <message>
-        <location filename="../../../src/dataManagement/Downloadable_SingleFile.cpp" line="525"/>
+        <location filename="../../../src/dataManagement/Downloadable_SingleFile.cpp" line="547"/>
         <source>the operation was canceled via calls to abort() or close() before it was finished</source>
         <translation>operace byla zrušena skrz volání abort() nebo close() předtím, než mohla být dokončena</translation>
     </message>
     <message>
-        <location filename="../../../src/dataManagement/Downloadable_SingleFile.cpp" line="529"/>
+        <location filename="../../../src/dataManagement/Downloadable_SingleFile.cpp" line="551"/>
         <source>the SSL/TLS handshake failed and the encrypted channel could not be established.</source>
         <translation>SSL/TLS handshake selhal; zabezpečené spojení nebylo vytvořeno.</translation>
     </message>
     <message>
-        <location filename="../../../src/dataManagement/Downloadable_SingleFile.cpp" line="533"/>
+        <location filename="../../../src/dataManagement/Downloadable_SingleFile.cpp" line="555"/>
         <source>the connection was broken due to disconnection from the network</source>
         <translation>spojení bylo přerušeno kvůli odpojení ze sítě</translation>
     </message>
     <message>
-        <location filename="../../../src/dataManagement/Downloadable_SingleFile.cpp" line="537"/>
+        <location filename="../../../src/dataManagement/Downloadable_SingleFile.cpp" line="559"/>
         <source>the connection was broken due to disconnection from the network or failure to start the network</source>
         <translation>spojení bylo přerušeno kvůli odpojení ze sítě nebo kvůli chybě při navazování spojení</translation>
     </message>
     <message>
-        <location filename="../../../src/dataManagement/Downloadable_SingleFile.cpp" line="542"/>
+        <location filename="../../../src/dataManagement/Downloadable_SingleFile.cpp" line="564"/>
         <source>the background request is not currently allowed due to platform policy</source>
         <translation>požadavek na pozadí v současnosti není povolen kvůli bezpečnostním pravidlům platformy</translation>
     </message>
     <message>
-        <location filename="../../../src/dataManagement/Downloadable_SingleFile.cpp" line="546"/>
+        <location filename="../../../src/dataManagement/Downloadable_SingleFile.cpp" line="568"/>
         <source>while following redirects, the maximum limit was reached</source>
         <translation>došlo k vyčerání limitů při následování přesměrování</translation>
     </message>
     <message>
-        <location filename="../../../src/dataManagement/Downloadable_SingleFile.cpp" line="550"/>
+        <location filename="../../../src/dataManagement/Downloadable_SingleFile.cpp" line="572"/>
         <source>while following redirects, the network access API detected a redirect from an encrypted protocol (https) to an unencrypted one (http)</source>
         <translation>při následování přesměrování detekovalo API pro síťové spojení  přesměrování z šifrovaného protokolu (https) na nešifrovaný (http)</translation>
     </message>
     <message>
-        <location filename="../../../src/dataManagement/Downloadable_SingleFile.cpp" line="555"/>
+        <location filename="../../../src/dataManagement/Downloadable_SingleFile.cpp" line="577"/>
         <source>the connection to the proxy server was refused (the proxy server is not accepting requests)</source>
         <translation>spojení na proxy server bylo zamítnuto (proxy server nepřijímá požadavky)</translation>
     </message>
     <message>
-        <location filename="../../../src/dataManagement/Downloadable_SingleFile.cpp" line="560"/>
+        <location filename="../../../src/dataManagement/Downloadable_SingleFile.cpp" line="582"/>
         <source>the proxy server closed the connection prematurely, before the entire reply was received and processed</source>
         <translation>proxy server předčasně ukončil spojení, dříve než mohla být doručena a zpracována odpověď</translation>
     </message>
     <message>
-        <location filename="../../../src/dataManagement/Downloadable_SingleFile.cpp" line="565"/>
+        <location filename="../../../src/dataManagement/Downloadable_SingleFile.cpp" line="587"/>
         <source>the proxy host name was not found (invalid proxy hostname)</source>
         <translation>Proxy Hostname nenalezeno(nevalidní název)</translation>
     </message>
     <message>
-        <location filename="../../../src/dataManagement/Downloadable_SingleFile.cpp" line="569"/>
+        <location filename="../../../src/dataManagement/Downloadable_SingleFile.cpp" line="591"/>
         <source>the connection to the proxy timed out or the proxy did not reply in time to the request sent</source>
         <translation>při připojení k proxy nastal timeout, případně proxy neodpověděla včas na zaslaný požadavek</translation>
     </message>
     <message>
-        <location filename="../../../src/dataManagement/Downloadable_SingleFile.cpp" line="574"/>
+        <location filename="../../../src/dataManagement/Downloadable_SingleFile.cpp" line="596"/>
         <source>the proxy requires authentication in order to honor the request but did not accept any credentials offered (if any)</source>
         <translation>proxy vyžaduje autentizaci pro zpracování požadavku, ale nepřijala autentizační údaje (pokud byly dodány)</translation>
     </message>
     <message>
-        <location filename="../../../src/dataManagement/Downloadable_SingleFile.cpp" line="579"/>
+        <location filename="../../../src/dataManagement/Downloadable_SingleFile.cpp" line="601"/>
         <source>the access to the remote content was denied (similar to HTTP error 403)</source>
         <translation>přístup ke vzdálenému obsahu byl odepřen (obdoba HTTP chyby 403)</translation>
     </message>
     <message>
-        <location filename="../../../src/dataManagement/Downloadable_SingleFile.cpp" line="583"/>
+        <location filename="../../../src/dataManagement/Downloadable_SingleFile.cpp" line="605"/>
         <source>the operation requested on the remote content is not permitted</source>
         <translation>požadovaná operace není na vzdáleném obsahu povolena</translation>
     </message>
     <message>
-        <location filename="../../../src/dataManagement/Downloadable_SingleFile.cpp" line="587"/>
+        <location filename="../../../src/dataManagement/Downloadable_SingleFile.cpp" line="609"/>
         <source>the remote content was not found at the server (similar to HTTP error 404)</source>
         <translation>vzdálený obsah nebyl na serveru nalezen (obdoba HTTP chyby 404)</translation>
     </message>
     <message>
-        <location filename="../../../src/dataManagement/Downloadable_SingleFile.cpp" line="591"/>
+        <location filename="../../../src/dataManagement/Downloadable_SingleFile.cpp" line="613"/>
         <source>the remote server requires authentication to serve the content but the credentials provided were not accepted (if any)</source>
         <translation>vzdálený server vyžaduje autentizaci pro zpracování požadavku, ale nepřijal autentizační údaje (pokud byly dodány)</translation>
     </message>
     <message>
-        <location filename="../../../src/dataManagement/Downloadable_SingleFile.cpp" line="596"/>
+        <location filename="../../../src/dataManagement/Downloadable_SingleFile.cpp" line="618"/>
         <source>the request needed to be sent again, but this failed for example because the upload data could not be read a second time</source>
         <translation>požadavek bylo nutné zaslat znovu, toto se ale nepodařilo - nebylo například možné načíst údaje ani při druhém pokusu</translation>
     </message>
     <message>
-        <location filename="../../../src/dataManagement/Downloadable_SingleFile.cpp" line="601"/>
+        <location filename="../../../src/dataManagement/Downloadable_SingleFile.cpp" line="623"/>
         <source>the request could not be completed due to a conflict with the current state of the resource</source>
         <translation>požadavek nemohl být splněn kvůli konfliktu se stávajícím stavem zdroje</translation>
     </message>
     <message>
-        <location filename="../../../src/dataManagement/Downloadable_SingleFile.cpp" line="606"/>
+        <location filename="../../../src/dataManagement/Downloadable_SingleFile.cpp" line="628"/>
         <source>the requested resource is no longer available at the server</source>
         <translation>požadovaný zdroj dat již není na serveru k dispozici</translation>
     </message>
     <message>
-        <location filename="../../../src/dataManagement/Downloadable_SingleFile.cpp" line="610"/>
+        <location filename="../../../src/dataManagement/Downloadable_SingleFile.cpp" line="632"/>
         <source>the server encountered an unexpected condition which prevented it from fulfilling the request</source>
         <translation>na serveru nastala neočekávaná chyba, která znemožnila odpovědět na požadavek</translation>
     </message>
     <message>
-        <location filename="../../../src/dataManagement/Downloadable_SingleFile.cpp" line="616"/>
+        <location filename="../../../src/dataManagement/Downloadable_SingleFile.cpp" line="638"/>
         <source>the server does not support the functionality required to fulfill the request</source>
         <translation>server nepodporuje požadovanou funkčnost</translation>
     </message>
     <message>
-        <location filename="../../../src/dataManagement/Downloadable_SingleFile.cpp" line="620"/>
+        <location filename="../../../src/dataManagement/Downloadable_SingleFile.cpp" line="642"/>
         <source>the server is unable to handle the request at this time</source>
         <translation>server není schopen v tuto chvíli zpracovat požadavek</translation>
     </message>
     <message>
-        <location filename="../../../src/dataManagement/Downloadable_SingleFile.cpp" line="625"/>
+        <location filename="../../../src/dataManagement/Downloadable_SingleFile.cpp" line="647"/>
         <source>the Network Access API cannot honor the request because the protocol is not known</source>
         <translation>API pro síťový přístup nedokáže zpracovat požadavek kvůli neznámému protokolu</translation>
     </message>
     <message>
-        <location filename="../../../src/dataManagement/Downloadable_SingleFile.cpp" line="629"/>
+        <location filename="../../../src/dataManagement/Downloadable_SingleFile.cpp" line="651"/>
         <source>the requested operation is invalid for this protocol</source>
         <translation>požadovaná operace není platná pro tento protokol</translation>
     </message>
     <message>
-        <location filename="../../../src/dataManagement/Downloadable_SingleFile.cpp" line="633"/>
+        <location filename="../../../src/dataManagement/Downloadable_SingleFile.cpp" line="655"/>
         <source>an unknown network-related error was detected</source>
         <translation>byla detekována neznámá síťová chyba</translation>
     </message>
     <message>
-        <location filename="../../../src/dataManagement/Downloadable_SingleFile.cpp" line="637"/>
+        <location filename="../../../src/dataManagement/Downloadable_SingleFile.cpp" line="659"/>
         <source>an unknown proxy-related error was detected</source>
         <translation>byla detekována neznámá chyba, související s proxy</translation>
     </message>
     <message>
-        <location filename="../../../src/dataManagement/Downloadable_SingleFile.cpp" line="641"/>
+        <location filename="../../../src/dataManagement/Downloadable_SingleFile.cpp" line="663"/>
         <source>an unknown error related to the remote content was detected</source>
         <translation>byla detekována neznámá chyba, související se vzdáleným obsahem</translation>
     </message>
     <message>
-        <location filename="../../../src/dataManagement/Downloadable_SingleFile.cpp" line="645"/>
+        <location filename="../../../src/dataManagement/Downloadable_SingleFile.cpp" line="667"/>
         <source>a breakdown in protocol was detected (parsing error, invalid or unexpected responses, etc.)</source>
         <translation>byla detekována chyba ve zpracování protokolu (chyba při extrakci údajů, nevalidní nebo neočekávané odpovědí, apod.)</translation>
     </message>
     <message>
-        <location filename="../../../src/dataManagement/Downloadable_SingleFile.cpp" line="650"/>
+        <location filename="../../../src/dataManagement/Downloadable_SingleFile.cpp" line="672"/>
         <source>an unknown error related to the server response was detected</source>
         <translation>byla detekována neznámá chyba, související s odpovědí ze serveru</translation>
     </message>
     <message>
-        <location filename="../../../src/dataManagement/Downloadable_SingleFile.cpp" line="654"/>
+        <location filename="../../../src/dataManagement/Downloadable_SingleFile.cpp" line="676"/>
         <source>unknown</source>
         <translation>neznámo</translation>
     </message>
     <message>
-        <location filename="../../../src/dataManagement/Downloadable_SingleFile.cpp" line="705"/>
+        <location filename="../../../src/dataManagement/Downloadable_SingleFile.cpp" line="717"/>
         <source>unable to replace the file &apos;%1&apos; with the downloaded data (%2)</source>
         <translation>nelze nahradit soubor &apos;%1&apos; staženými daty (%2)</translation>
     </message>
@@ -3458,99 +3456,109 @@ Zpráva:  Enroute Flight Navigation
 <context>
     <name>ImportManager</name>
     <message>
-        <location filename="../../../src/qml/items/ImportManager.qml" line="54"/>
+        <location filename="../../../src/qml/items/ImportManager.qml" line="67"/>
         <source>File saved</source>
         <translation>Soubor uložen</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/items/ImportManager.qml" line="58"/>
+        <location filename="../../../src/qml/items/ImportManager.qml" line="71"/>
         <source>Aborted</source>
         <translation>Zrušeno</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/items/ImportManager.qml" line="63"/>
+        <location filename="../../../src/qml/items/ImportManager.qml" line="76"/>
         <source>Error Saving Data…</source>
         <translation>Chyba při ukládání dat…</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/items/ImportManager.qml" line="102"/>
+        <location filename="../../../src/qml/items/ImportManager.qml" line="117"/>
         <source>The file &lt;strong&gt;%1&lt;/strong&gt; seems to contain an image without georeferencing information.</source>
         <translation>Soubor &lt;strong&gt;%1&lt;/strong&gt; pravděpodobně obsahuje obrázek bez georeferenčních údajů.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/items/ImportManager.qml" line="116"/>
+        <location filename="../../../src/qml/items/ImportManager.qml" line="132"/>
         <source>The file &lt;strong&gt;%1&lt;/strong&gt; seems to contain a zip file without the data required in a tripkit.</source>
         <translation>Soubor &lt;strong&gt;%1&lt;/strong&gt; pravděpodobně obsahuje zip soubor bez požadovaných údajů pro Trip Kit.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/items/ImportManager.qml" line="125"/>
+        <location filename="../../../src/qml/items/ImportManager.qml" line="141"/>
         <source>The file type of the file &lt;strong&gt;%1&lt;/strong&gt; cannot be recognized.</source>
         <translation>Typ souboru &lt;strong&gt;%1&lt;/strong&gt; nebyl rozpoznán.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/items/ImportManager.qml" line="148"/>
+        <location filename="../../../src/qml/items/ImportManager.qml" line="164"/>
         <source>Unable to import text item</source>
         <translation>Nebylo možné načíst položku</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/items/ImportManager.qml" line="149"/>
+        <location filename="../../../src/qml/items/ImportManager.qml" line="165"/>
         <source>The text item could not be interpreted.</source>
         <translation>Nebylo možné interpretovat textovou položku.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/items/ImportManager.qml" line="173"/>
+        <location filename="../../../src/qml/items/ImportManager.qml" line="189"/>
         <source>Import Waypoint Data</source>
         <translation>Načíst navigační body</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/items/ImportManager.qml" line="174"/>
+        <location filename="../../../src/qml/items/ImportManager.qml" line="190"/>
         <source>The file contains a list of waypoints. Import as a flight route or add to the waypoint library?</source>
         <translation>Soubor obsahuje seznam navigačních bodů. Načíst jako trať, nebo přidat do knihovny navigačních bodů?</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/items/ImportManager.qml" line="182"/>
+        <location filename="../../../src/qml/items/ImportManager.qml" line="198"/>
         <source>Route</source>
         <translation>Trať</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/items/ImportManager.qml" line="197"/>
+        <location filename="../../../src/qml/items/ImportManager.qml" line="213"/>
         <source>Library</source>
         <translation>Knihovna</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/items/ImportManager.qml" line="215"/>
+        <location filename="../../../src/qml/items/ImportManager.qml" line="231"/>
         <source>Import Airspace Data</source>
         <translation>Načíst údaje o vzdušných prostorech</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/items/ImportManager.qml" line="225"/>
-        <location filename="../../../src/qml/items/ImportManager.qml" line="340"/>
-        <location filename="../../../src/qml/items/ImportManager.qml" line="390"/>
+        <location filename="../../../src/qml/items/ImportManager.qml" line="241"/>
+        <location filename="../../../src/qml/items/ImportManager.qml" line="343"/>
+        <location filename="../../../src/qml/items/ImportManager.qml" line="382"/>
         <source>Enter a name for this map.</source>
         <translation>Zadejte název pro tuto mapu.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/items/ImportManager.qml" line="269"/>
+        <location filename="../../../src/qml/items/ImportManager.qml" line="418"/>
+        <source>Overwrite Map?</source>
+        <translation>Přepsat mapu?</translation>
+    </message>
+    <message>
+        <location filename="../../../src/qml/items/ImportManager.qml" line="422"/>
+        <source>The map &lt;strong&gt;%1&lt;/strong&gt; already exists in the library. Do you wish to overwrite it?</source>
+        <translation>Mapa &lt;strong&gt;%1&lt;/strong&gt; již v knihovně existuje. Chcete ji přepsat?</translation>
+    </message>
+    <message>
+        <location filename="../../../src/qml/items/ImportManager.qml" line="449"/>
         <source>Airspace data imported</source>
         <translation>Údaje o vzdušných prostorech byly načteny</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/items/ImportManager.qml" line="276"/>
+        <location filename="../../../src/qml/items/ImportManager.qml" line="279"/>
         <source>Import Visual Approach Chart</source>
         <translation>Načíst vizuální přiblížovací mapu</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/items/ImportManager.qml" line="293"/>
+        <location filename="../../../src/qml/items/ImportManager.qml" line="296"/>
         <source>Enter a name for this chart. Existing approach charts with the same name will be overwritten.</source>
         <translation>Zadejte název pro tuto mapu. Stávající mapy pro přiblížení se stejným názvem budou přepsány.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/items/ImportManager.qml" line="323"/>
+        <location filename="../../../src/qml/items/ImportManager.qml" line="326"/>
         <source>Visual approach chart data imported</source>
         <translation>Údaje vizuální přiblížovací mapy byly načteny</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/items/ImportManager.qml" line="330"/>
+        <location filename="../../../src/qml/items/ImportManager.qml" line="333"/>
         <source>Import Raster Map</source>
         <translation>Načíst rasterovou mapu</translation>
     </message>
@@ -3559,77 +3567,76 @@ Zpráva:  Enroute Flight Navigation
         <translation type="vanished">Pro zamezení konfliktů nebudou vektorové mapy zobrazeny, pokud jsou nainstalovány rasterové mapy.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/items/ImportManager.qml" line="373"/>
+        <location filename="../../../src/qml/items/ImportManager.qml" line="443"/>
         <source>Raster map imported</source>
         <translation>Rasterová mapa byla načtena</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/items/ImportManager.qml" line="380"/>
+        <location filename="../../../src/qml/items/ImportManager.qml" line="372"/>
         <source>Import Vector Map</source>
         <translation>Načíst vektorovou mapu</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/items/ImportManager.qml" line="414"/>
         <source>To avoid conflicts between raster and vector maps, all raster maps will be uninstalled.</source>
-        <translation>Pro zamezení konfliktů mezi rasterovými a vektorovými mapami, všechny rasterové mapy budou odinstalovány.</translation>
+        <translation type="vanished">Pro zamezení konfliktů mezi rasterovými a vektorovými mapami, všechny rasterové mapy budou odinstalovány.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/items/ImportManager.qml" line="434"/>
+        <location filename="../../../src/qml/items/ImportManager.qml" line="446"/>
         <source>Vector map imported</source>
         <translation>Vektorová mapa byla načtena</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/items/ImportManager.qml" line="442"/>
+        <location filename="../../../src/qml/items/ImportManager.qml" line="462"/>
         <source>Import Waypoint Library</source>
         <translation>Načíst knihovnu s navigačními body</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/items/ImportManager.qml" line="454"/>
+        <location filename="../../../src/qml/items/ImportManager.qml" line="474"/>
         <source>Skip over waypoints that already exist in the library</source>
         <translation>Přeskočit již existující navigační body</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/items/ImportManager.qml" line="471"/>
+        <location filename="../../../src/qml/items/ImportManager.qml" line="491"/>
         <source>Waypoints imported</source>
         <translation>Navigační body načteny</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/items/ImportManager.qml" line="478"/>
+        <location filename="../../../src/qml/items/ImportManager.qml" line="498"/>
         <source>Import Flight Route?</source>
         <translation>Načíst trať?</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/items/ImportManager.qml" line="482"/>
+        <location filename="../../../src/qml/items/ImportManager.qml" line="502"/>
         <source>This will overwrite the current route. Once overwritten, the current flight route cannot be restored.</source>
         <translation>Tímto se přepíše aktuální trať. Nebude již možné se k aktuální trati vrátit.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/items/ImportManager.qml" line="502"/>
+        <location filename="../../../src/qml/items/ImportManager.qml" line="522"/>
         <source>Flight route imported</source>
         <translation>Trať načtena</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/items/ImportManager.qml" line="512"/>
+        <location filename="../../../src/qml/items/ImportManager.qml" line="532"/>
         <source>Import Trip Kit?</source>
         <translation>Načíst Trip Kit?</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/items/ImportManager.qml" line="516"/>
+        <location filename="../../../src/qml/items/ImportManager.qml" line="536"/>
         <source>This might overwrite some approach charts.</source>
         <translation>Tato operace může přepsat některé přibližovací mapy.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/items/ImportManager.qml" line="527"/>
+        <location filename="../../../src/qml/items/ImportManager.qml" line="547"/>
         <source>Trip kit imported</source>
         <translation>Trip Kit načten</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/items/ImportManager.qml" line="534"/>
+        <location filename="../../../src/qml/items/ImportManager.qml" line="554"/>
         <source>Import Flight Log?</source>
         <translation>Importovat letový záznam?</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/items/ImportManager.qml" line="538"/>
+        <location filename="../../../src/qml/items/ImportManager.qml" line="558"/>
         <source>This will import flight log entries from the file. Flights already present in the log will be skipped.</source>
         <translation>Tímto se ze souboru importují zápisy do letového záznamu. Lety, které jsou již v záznamu obsaženy, budou přeskočeny.</translation>
     </message>
@@ -3642,17 +3649,17 @@ Zpráva:  Enroute Flight Navigation
         <translation type="vanished">Žádné nové lety k importu — již jsou v letovém záznamu</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/items/ImportManager.qml" line="559"/>
+        <location filename="../../../src/qml/items/ImportManager.qml" line="579"/>
         <source>Data Import Error</source>
         <translation>Chyba při načítání dat</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/items/ImportManager.qml" line="573"/>
+        <location filename="../../../src/qml/items/ImportManager.qml" line="593"/>
         <source>Stand by</source>
         <translation>Vyčkejte</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/items/ImportManager.qml" line="585"/>
+        <location filename="../../../src/qml/items/ImportManager.qml" line="605"/>
         <source>Extracting and converting files from the trip kit. Please do not interrupt or close the app.</source>
         <translation>Načítám a konvertuji Trip Kit údaje. Prosím, nepřerušujte a nezavírejte aplikaci.</translation>
     </message>
