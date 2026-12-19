@@ -160,7 +160,7 @@
     <message>
         <location filename="../../../src/qml/pages/AircraftLibrary.qml" line="317"/>
         <source>Once removed, the selected aircraft cannot be restored.</source>
-        <translation>Das ausgewählte Luftfahrzeug kann nach dem Entfernen nicht wiederhergestellt werden.</translation>
+        <translation>Die ausgewählten Luftfahrzeuge können nach dem Entfernen nicht wiederhergestellt werden.</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/AircraftLibrary.qml" line="333"/>
@@ -425,7 +425,7 @@
     <message>
         <location filename="../../../src/qml/pages/AircraftPage.qml" line="696"/>
         <source>Do not enable this option unless you convinced yourself that the data provided by your sensor is good enough for the intended use.</source>
-        <translation>Aktivieren Sie diese Option NUR, wenn Sie ganz sicher sind, dass die von ihrem Sensor gelieferten Daten für den beabsichtigten Zweck taugen.</translation>
+        <translation>Aktivieren Sie diese Option NUR, wenn Sie ganz sicher sind, dass die von Ihrem Sensor gelieferten Daten für den beabsichtigten Zweck taugen.</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/AircraftPage.qml" line="697"/>
@@ -1304,7 +1304,7 @@ anderes dazu sagen können.&lt;/p&gt;
     <message>
         <location filename="../../../src/qml/pages/ConnectionManager.qml" line="366"/>
         <source>Please enter the port used by your traffic data receiver.</source>
-        <translation>Bitte geben Sie den Verbindungsport ihres Verkehrsdatenempfängers ein.</translation>
+        <translation>Bitte geben Sie den Verbindungsport Ihres Verkehrsdatenempfängers ein.</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/ConnectionManager.qml" line="368"/>
@@ -1330,7 +1330,7 @@ anderes dazu sagen können.&lt;/p&gt;
     <message>
         <location filename="../../../src/qml/pages/ConnectionManager.qml" line="426"/>
         <source>Please enter the host name and port number used by your traffic data receiver.</source>
-        <translation>Bitte geben Sie den Hostnamen und die Portnummer ihres Verkehrsdatenempfängers ein.</translation>
+        <translation>Bitte geben Sie den Hostnamen und die Portnummer Ihres Verkehrsdatenempfängers ein.</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/ConnectionManager.qml" line="428"/>
@@ -1788,7 +1788,7 @@ anderes dazu sagen können.&lt;/p&gt;
     <message>
         <location filename="../../../src/dataManagement/Downloadable_SingleFile.cpp" line="547"/>
         <source>the operation was canceled via calls to abort() or close() before it was finished</source>
-        <translation>Die Operation wurde durch Aufrufe oder via abort() oder close() vorzeitig abgebrochen</translation>
+        <translation>Die Operation wurde durch Aufruf von abort() oder close() vorzeitig abgebrochen</translation>
     </message>
     <message>
         <location filename="../../../src/dataManagement/Downloadable_SingleFile.cpp" line="551"/>
@@ -1946,7 +1946,7 @@ anderes dazu sagen können.&lt;/p&gt;
     <message>
         <location filename="../../../src/dataManagement/SSLErrorHandler.cpp" line="57"/>
         <source>Enroute is unable to establish a secure internet connection to one or several servers.</source>
-        <translation>Enroute kann keinerlei sichere Internetverbindung zu irgendeinem Server aufbauen.</translation>
+        <translation>Enroute kann zu einem oder mehreren Servern keine sichere Internetverbindung aufbauen.</translation>
     </message>
     <message>
         <location filename="../../../src/dataManagement/SSLErrorHandler.cpp" line="65"/>
@@ -2313,7 +2313,7 @@ anderes dazu sagen können.&lt;/p&gt;
     <message>
         <location filename="../../../src/qml/pages/DataManagerPage.qml" line="778"/>
         <source>Charts from downloaded collections are not affected; remove them by deleting the corresponding maps.</source>
-        <translation>Karten aus heruntergeladenen Sammlungen  sind nicht betroffen; um sie zu entfernen, löschen Sie die betreffenden Karten.</translation>
+        <translation>Karten aus heruntergeladenen Sammlungen sind nicht betroffen; um sie zu entfernen, löschen Sie die betreffenden Karten.</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/DataManagerPage.qml" line="782"/>
@@ -2381,7 +2381,7 @@ anderes dazu sagen können.&lt;/p&gt;
     <message>
         <location filename="../../../src/qml/pages/DonatePage.qml" line="58"/>
         <source>If you appreciate the app, please consider a donation to Akaflieg Freiburg, a tax-privileged, not-for-profit flight club of public utility in Freiburg, Germany. The club will use your donation to promote aviation as recreational sport.</source>
-        <translation>Wenn Ihnen die App gefällt, können Sie gern der Akaflieg Freiburg eine Spende zukommen lassen. Sie ist ein steuerbegünstigter, öffentlich zugänglicher und nicht gewinnorientierter Luftsportverein in Freiburg im Breisgau. Der Verein nutzt Ihre Spende zur Förderung der Luftfahrt als Freizeitsport.</translation>
+        <translation>Wenn Ihnen die App gefällt, können Sie gern der Akaflieg Freiburg eine Spende zukommen lassen. Sie ist ein steuerbegünstigter, gemeinnütziger und nicht gewinnorientierter Luftsportverein in Freiburg im Breisgau. Der Verein nutzt Ihre Spende zur Förderung der Luftfahrt als Freizeitsport.</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/DonatePage.qml" line="72"/>
@@ -2520,12 +2520,12 @@ Wenn Sie lieber mit einem Schreibtisch-PC arbeiten, können sie sich die Bankver
     <message>
         <location filename="../../../src/qml/dialogs/FirstRunDialog.qml" line="198"/>
         <source>Based on your location, we are downloading the following map for you. Click on &apos;Done&apos; to close this dialog. The download continues in the background.</source>
-        <translation>Passend zu Ihrem Standort laden wir die folgende Karte herunter. Klick auf &quot;Erledigt&quot; schließt diesen Dialog. Der Download läuft im Hintergrund weiter.</translation>
+        <translation>Passend zu Ihrem Standort laden wir die folgende Karte herunter. Klick auf &quot;Fertig&quot; schließt diesen Dialog. Der Download läuft im Hintergrund weiter.</translation>
     </message>
     <message>
         <location filename="../../../src/qml/dialogs/FirstRunDialog.qml" line="200"/>
         <source>Based on your location, we are downloading the following maps for you. Click on &apos;Done&apos; to close this dialog. The download continues in the background.</source>
-        <translation>Passend zu Ihrem Standort laden wir die folgenden Karten herunter. Klick auf &quot;Erledigt&quot; schließt diesen Dialog. Der Download läuft im Hintergrund weiter.</translation>
+        <translation>Passend zu Ihrem Standort laden wir die folgenden Karten herunter. Klick auf &quot;Fertig&quot; schließt diesen Dialog. Der Download läuft im Hintergrund weiter.</translation>
     </message>
     <message>
         <source>Permissions</source>
@@ -2546,7 +2546,7 @@ Wenn Sie lieber mit einem Schreibtisch-PC arbeiten, können sie sich die Bankver
     <message>
         <location filename="../../../src/qml/dialogs/FirstRunDialog.qml" line="202"/>
         <source>Based on your location, we reckon that the following maps might be relevant for you. Click on any map to start the download, then click on &apos;Done&apos; to close this dialog.</source>
-        <translation>Ihrem Standort nach müssten die folgenden Karten für Sie relevant sein. Zum Herunterladen klicken Sie auf jede Karte und dann auf &apos;Fertig&apos;, um diesen Dialog zu schließen.</translation>
+        <translation>Ihrem Standort nach müssten die folgenden Karten für Sie relevant sein. Zum Herunterladen klicken Sie auf die gewünschte Karte und dann auf &apos;Fertig&apos;, um diesen Dialog zu schließen.</translation>
     </message>
     <message>
         <source>Please grant the following permissiona when prompted.</source>
@@ -3070,7 +3070,7 @@ Wenn Sie lieber mit einem Schreibtisch-PC arbeiten, können sie sich die Bankver
     <message>
         <location filename="../../../src/qml/pages/FlightLogPage.qml" line="847"/>
         <source>End Flight</source>
-        <translation>Flugende</translation>
+        <translation>Flug beenden</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/FlightLogPage.qml" line="527"/>
@@ -3340,7 +3340,7 @@ Wenn Sie lieber mit einem Schreibtisch-PC arbeiten, können sie sich die Bankver
     <message>
         <location filename="../../../src/qml/pages/FlightLogPage.qml" line="942"/>
         <source>The selection contains the flight in progress. If you remove it, the recording stops.</source>
-        <translation>Die Aufzeichnung enthält einen laufenden Flug. Wenn Sie ihn löschen, stoppt die Aufzeichnung.</translation>
+        <translation>Die Auswahl enthält den laufenden Flug. Wenn Sie ihn löschen, stoppt die Aufzeichnung.</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/FlightLogPage.qml" line="952"/>
@@ -3653,7 +3653,7 @@ Wenn Sie lieber mit einem Schreibtisch-PC arbeiten, können sie sich die Bankver
     <message>
         <location filename="../../../src/qml/pages/FlightRouteEditor.qml" line="1141"/>
         <source>&lt;h3&gt;Sorry!&lt;/h3&gt;&lt;p&gt;No waypoints available. Please make sure that an aviation map is installed.&lt;/p&gt;</source>
-        <translation>&lt;h3&gt;Sorry!&lt;/h3&gt;&lt;p&gt;Keine Wegpunkte verfügbar. Bitte erst eine Luftfahrtkarte installieren!.&lt;/p&gt;</translation>
+        <translation>&lt;h3&gt;Sorry!&lt;/h3&gt;&lt;p&gt;Keine Wegpunkte verfügbar. Bitte erst eine Luftfahrtkarte installieren!&lt;/p&gt;</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/FlightRouteEditor.qml" line="1142"/>
@@ -4242,7 +4242,7 @@ Wenn Sie lieber mit einem Schreibtisch-PC arbeiten, können sie sich die Bankver
     <message>
         <location filename="../../../src/flightlog/FlightLogBackground.cpp" line="143"/>
         <source>Automatic flight detection is active but no GPS or traffic receiver data is being received. Enable Location Service.</source>
-        <translation>Die automatische Flugerkennung ist aktiv, bekommt aber keine Daten vom GPS oder Flugdatenempfänger. Schalten Sie den Ortungsdienst ein.</translation>
+        <translation>Die automatische Flugerkennung ist aktiv, bekommt aber keine Daten vom GPS oder Verkehrsdatenempfänger. Schalten Sie den Ortungsdienst ein.</translation>
     </message>
     <message>
         <location filename="../../../src/flightlog/FlightLogBackground.cpp" line="307"/>
@@ -4403,7 +4403,7 @@ Wenn Sie lieber mit einem Schreibtisch-PC arbeiten, können sie sich die Bankver
     <message>
         <location filename="../../../src/geomaps/GeoMapProvider.cpp" line="156"/>
         <source>The base maps are generated from &lt;a href=&apos;https://www.openstreetmap.org&apos;&gt;OpenStreetMap&lt;/a&gt; data.</source>
-        <translation>Die Basiskarten werden aus &lt;a href=&apos;https://www.openstreetmap.org&apos;&gt;Open Streetmap&lt;/a&gt; -Daten erzeugt.</translation>
+        <translation>Die Basiskarten werden aus &lt;a href=&apos;https://www.openstreetmap.org&apos;&gt;OpenStreetMap&lt;/a&gt;-Daten erzeugt.</translation>
     </message>
     <message>
         <location filename="../../../src/geomaps/GeoMapProvider.cpp" line="163"/>
@@ -4578,7 +4578,7 @@ Wenn Sie lieber mit einem Schreibtisch-PC arbeiten, können sie sich die Bankver
     <message>
         <location filename="../../../src/qml/items/Global.qml" line="105"/>
         <source>Map Mode: User Defined Direction Up</source>
-        <translation>Kartenmodus: Benutzerdefiniert Flugrichtung oben</translation>
+        <translation>Kartenmodus: Benutzerdefinierte Richtung oben</translation>
     </message>
     <message>
         <source>Map Mode: Autopan</source>
@@ -4959,7 +4959,7 @@ Wenn Sie lieber mit einem Schreibtisch-PC arbeiten, können sie sich die Bankver
 
 &lt;p&gt;Please understand that we program this free app in our spare time, as a service to the community. Sadly, I should point out that sending us impolite demands is not likely to give the result that you desire.&lt;/p&gt;</source>
         <translation>
-&lt;p&gt;Wir erhalten unsere Luftfahrtdaten von &lt;a href=&quot;openaip.net&quot;&gt;openAIP&lt;/a&gt;. Das ist eine nicht gewinnorientierte Organisation, in der Freiwillige die Luftfahrtdaten für viele Länder zusammentragen. Wenn openAIP Ihr Land abdeckt, können wir vermutlich Karten dafür erzeugen. Allerdings müssen wir zunächst einigermaßen sicher sein, dass diese openAIP-Daten genau und vollständig sind. Bitte vergleichen Sie diese &lt;a href=&quot;http://maps.openaip.net&quot;&gt;openAIP-Karten&lt;/a&gt; mit den offiziellen Luftfahrtkarten Ihres Landes. Sind die Flugplätze eingetragen? Stimmen Länge und Ausrichtung der Pisten und die Funkfrequenzen? Werden Navigationshilfen korrekt angezeigt, mit den richtigen Codes und Frequenzen? Und wie sehen die Lufträume aus?&lt;/p&gt;
+&lt;p&gt;Wir erhalten unsere Luftfahrtdaten von &lt;a href=&quot;http://openaip.net&quot;&gt;openAIP&lt;/a&gt;. Das ist eine nicht gewinnorientierte Organisation, in der Freiwillige die Luftfahrtdaten für viele Länder zusammentragen. Wenn openAIP Ihr Land abdeckt, können wir vermutlich Karten dafür erzeugen. Allerdings müssen wir zunächst einigermaßen sicher sein, dass diese openAIP-Daten genau und vollständig sind. Bitte vergleichen Sie diese &lt;a href=&quot;http://maps.openaip.net&quot;&gt;openAIP-Karten&lt;/a&gt; mit den offiziellen Luftfahrtkarten Ihres Landes. Sind die Flugplätze eingetragen? Stimmen Länge und Ausrichtung der Pisten und die Funkfrequenzen? Werden Navigationshilfen korrekt angezeigt, mit den richtigen Codes und Frequenzen? Und wie sehen die Lufträume aus?&lt;/p&gt;
 
 &lt;p&gt;Wenn die Qualität der Daten Sie überzeugt, können Sie die Erweiterung um das betreffende Land anfordern. Bitte eröffnen Sie &lt;a href=&quot;https://github.com/Akaflieg-Freiburg/enrouteServer/issues&quot;&gt;hier&lt;/a&gt; einen &quot;Issue&quot; mit Ihrer Anforderung. Bitte schreiben Sie uns, wer Sie sind, wo Sie fliegen und wie Sie sich von der Datenqualität überzeugt haben. Sind Ihnen die Daten nicht gut genug, sind Sie herzlich eingeladen, dem openAIP-Projekt beizutreten und zur Verbesserung der Daten beizutragen.&lt;/p&gt;
 
@@ -5499,12 +5499,12 @@ Wenn Sie lieber mit einem Schreibtisch-PC arbeiten, können sie sich die Bankver
     <message>
         <location filename="../../../src/Librarian.cpp" line="253"/>
         <source>&lt;strong&gt;Access Data&lt;/strong&gt;: Date and time of access, error codes, and data sent.</source>
-        <translation>&lt;strong&gt;Access Data&lt;/strong&gt;: Datum und Uhrzeit des Zugriffs, Fehlercodes, und gesendete Daten.</translation>
+        <translation>&lt;strong&gt;Zugriffsdaten&lt;/strong&gt;: Datum und Uhrzeit des Zugriffs, Fehlercodes und gesendete Daten.</translation>
     </message>
     <message>
         <location filename="../../../src/Librarian.cpp" line="254"/>
         <source>&lt;strong&gt;Software Information&lt;/strong&gt;: The name of the web browser or software in use if the visitor’s software provides this information to the server.</source>
-        <translation>&lt;strong&gt;Software Information&lt;/strong&gt;: Der Name des Web-Browsers oder der verwendeten Software, falls er von der anfragenden Software übertragen wird.</translation>
+        <translation>&lt;strong&gt;Softwareinformationen&lt;/strong&gt;: Der Name des Web-Browsers oder der verwendeten Software, falls er von der anfragenden Software übertragen wird.</translation>
     </message>
     <message>
         <location filename="../../../src/Librarian.cpp" line="255"/>
@@ -5514,7 +5514,7 @@ Wenn Sie lieber mit einem Schreibtisch-PC arbeiten, können sie sich die Bankver
     <message>
         <location filename="../../../src/Librarian.cpp" line="256"/>
         <source>&lt;strong&gt;Operating System:&lt;/strong&gt; The operating system&apos;s name if the visitor’s software provides this information to the server.</source>
-        <translation>&lt;strong&gt;Operating System:&lt;/strong&gt; Der Name des Betriebssystems, falls er von der anfragenden Software übertragen wird.</translation>
+        <translation>&lt;strong&gt;Betriebssystem:&lt;/strong&gt; Der Name des Betriebssystems, falls er von der anfragenden Software übertragen wird.</translation>
     </message>
     <message>
         <location filename="../../../src/Librarian.cpp" line="257"/>
@@ -6423,7 +6423,7 @@ Choose &lt;strong&gt;Library/Maps and Data&lt;/strong&gt; to open the map manage
     <message>
         <location filename="../../../src/qml/items/MFM.qml" line="529"/>
         <source>No aviation map installed for your present location.</source>
-        <translation>Für ihre gegenwärtige Position ist keine Luftfahrtkarte installiert.</translation>
+        <translation>Für Ihre gegenwärtige Position ist keine Luftfahrtkarte installiert.</translation>
     </message>
     <message>
         <source>Map Mode: Autopan</source>
@@ -6568,7 +6568,7 @@ Choose &lt;strong&gt;Library/Maps and Data&lt;/strong&gt; to open the map manage
     <message>
         <location filename="../../../src/qml/items/NavBar.qml" line="119"/>
         <source>Showing Altitude Above Mean Sea Level</source>
-        <translation>Zeit die Höhe über dem Meeresspiegel</translation>
+        <translation>Zeige Höhe über dem Meeresspiegel an</translation>
     </message>
     <message>
         <source>Showing Altitude Above Main Sea Level</source>
@@ -8080,7 +8080,7 @@ haben, melden Sie sich bitte bei uns über einen neuen GitHub-Issue.&lt;/p&gt;
         <location filename="../../../src/fileFormats/GeoTIFF.cpp" line="302"/>
         <source>No raster size data.</source>
         <comment>FileFormats::GeoTIFF</comment>
-        <translation>Keine Rasterdaten.</translation>
+        <translation>Keine Angaben zur Rastergröße.</translation>
     </message>
     <message>
         <location filename="../../../src/fileFormats/GeoTIFF.cpp" line="308"/>
@@ -8238,7 +8238,7 @@ haben, melden Sie sich bitte bei uns über einen neuen GitHub-Issue.&lt;/p&gt;
         <location filename="../../../src/fileFormats/TIFF.cpp" line="141"/>
         <source>BigTIFF files are not supported.</source>
         <comment>FileFormats::TIFF</comment>
-        <translation>Große TIFF-Dateien werden nicht unterstützt.</translation>
+        <translation>BigTIFF-Dateien werden nicht unterstützt.</translation>
     </message>
     <message>
         <location filename="../../../src/fileFormats/TIFF.cpp" line="145"/>
@@ -8554,7 +8554,7 @@ haben, melden Sie sich bitte bei uns über einen neuen GitHub-Issue.&lt;/p&gt;
         <location filename="../../../src/fileFormats/FPL.cpp" line="196"/>
         <source>Waypoint identifier for point %1 of the flight route does not exist.</source>
         <comment>FileFormats::FPL</comment>
-        <translation>Der Wegpunktname für %1 der Route existiert nicht.</translation>
+        <translation>Der Wegpunktname für Punkt %1 der Route existiert nicht.</translation>
     </message>
     <message>
         <location filename="../../../src/fileFormats/FPL.cpp" line="47"/>
@@ -8782,7 +8782,7 @@ haben, melden Sie sich bitte bei uns über einen neuen GitHub-Issue.&lt;/p&gt;
         <location filename="../../../src/fileFormats/CUB.cpp" line="129"/>
         <source>Attempt to read beyond the end of the file</source>
         <comment>CUB</comment>
-        <translation>Versuche, über das Dateiende hinaus zu lesen</translation>
+        <translation>Versuch, über das Dateiende hinaus zu lesen</translation>
     </message>
     <message>
         <location filename="../../../src/fileFormats/CUB.cpp" line="317"/>
@@ -8806,7 +8806,7 @@ haben, melden Sie sich bitte bei uns über einen neuen GitHub-Issue.&lt;/p&gt;
         <location filename="../../../src/fileFormats/CUB.cpp" line="356"/>
         <source>Not a CUB file, invalid file identifier</source>
         <comment>CUB</comment>
-        <translation>Keine CUB-Datei, ungültige Dateiindentifikation</translation>
+        <translation>Keine CUB-Datei, ungültige Dateiidentifikation</translation>
     </message>
     <message>
         <location filename="../../../src/fileFormats/CUB.cpp" line="360"/>
@@ -8819,7 +8819,7 @@ haben, melden Sie sich bitte bei uns über einen neuen GitHub-Issue.&lt;/p&gt;
         <source>Invalid item or point size specification</source>
         <comment>CUB</comment>
         <translatorcomment>keine Ahnung, was gemeint ist - ggf. bitte selbst anpassen</translatorcomment>
-        <translation>Ungültige Spezifikation für Gegenstand oder Punktgröße</translation>
+        <translation>Ungültige Spezifikation der Element- oder Punktgröße</translation>
     </message>
     <message>
         <location filename="../../../src/fileFormats/CUB.cpp" line="381"/>
@@ -8986,7 +8986,7 @@ haben, melden Sie sich bitte bei uns über einen neuen GitHub-Issue.&lt;/p&gt;
     <message>
         <location filename="../../../src/qml/items/SelectionHeader.qml" line="64"/>
         <source>End Selection</source>
-        <translation>Ende der Auswahl</translation>
+        <translation>Auswahl beenden</translation>
     </message>
     <message>
         <location filename="../../../src/qml/items/SelectionHeader.qml" line="64"/>
@@ -9602,7 +9602,7 @@ haben, melden Sie sich bitte bei uns über einen neuen GitHub-Issue.&lt;/p&gt;
     <message>
         <location filename="../../../src/traffic/ConnectionScanner_Bluetooth.cpp" line="122"/>
         <source>Device discovery is not possible or implemented on the current platform.</source>
-        <translation>Das Gerät kann auf der aktuellen Plattform nicht gefunden werden oder ist nicht implementiert.</translation>
+        <translation>Die Gerätesuche ist auf der aktuellen Plattform nicht möglich oder nicht implementiert.</translation>
     </message>
     <message>
         <location filename="../../../src/traffic/ConnectionScanner_Bluetooth.cpp" line="125"/>
@@ -9848,7 +9848,7 @@ haben, melden Sie sich bitte bei uns über einen neuen GitHub-Issue.&lt;/p&gt;
     <message>
         <location filename="../../../src/traffic/TrafficDataSource_Abstract_FLARM.cpp" line="673"/>
         <source>Flash memory</source>
-        <translation>Flash memory</translation>
+        <translation>Flash-Speicher</translation>
     </message>
     <message>
         <location filename="../../../src/traffic/TrafficDataSource_Abstract_FLARM.cpp" line="677"/>
@@ -9878,7 +9878,7 @@ haben, melden Sie sich bitte bei uns über einen neuen GitHub-Issue.&lt;/p&gt;
     <message>
         <location filename="../../../src/traffic/TrafficDataSource_Abstract_FLARM.cpp" line="697"/>
         <source>Range analyzer</source>
-        <translation>Bereichs-Analysator</translation>
+        <translation>Reichweiten-Analysator</translation>
     </message>
     <message>
         <location filename="../../../src/traffic/TrafficDataSource_Abstract_FLARM.cpp" line="701"/>
@@ -9918,7 +9918,7 @@ haben, melden Sie sich bitte bei uns über einen neuen GitHub-Issue.&lt;/p&gt;
     <message>
         <location filename="../../../src/traffic/TrafficDataSource_Abstract_FLARM.cpp" line="729"/>
         <source>Generic error</source>
-        <translation>Übergeordneter Fehler</translation>
+        <translation>Allgemeiner Fehler</translation>
     </message>
     <message>
         <location filename="../../../src/traffic/TrafficDataSource_Abstract_FLARM.cpp" line="733"/>
@@ -10007,12 +10007,12 @@ haben, melden Sie sich bitte bei uns über einen neuen GitHub-Issue.&lt;/p&gt;
     <message>
         <location filename="../../../src/traffic/TrafficDataSource_AbstractSocket.cpp" line="67"/>
         <source>The address specified to QAbstractSocket::bind() is already in use and was set to be exclusive.</source>
-        <translation>Die Adresse gegenüber QAbstractSocket::bind() ist schon in Gebrauch und als exklusiv gekennzeichnet.</translation>
+        <translation>Die an QAbstractSocket::bind() übergebene Adresse ist schon in Gebrauch und als exklusiv gekennzeichnet.</translation>
     </message>
     <message>
         <location filename="../../../src/traffic/TrafficDataSource_AbstractSocket.cpp" line="70"/>
         <source>The address specified to QAbstractSocket::bind() does not belong to the host.</source>
-        <translation>Die Adresse gegenüber QAbstractSocket::bind() gehört nicht zum Host.</translation>
+        <translation>Die an QAbstractSocket::bind() übergebene Adresse gehört nicht zum Host.</translation>
     </message>
     <message>
         <location filename="../../../src/traffic/TrafficDataSource_AbstractSocket.cpp" line="73"/>
@@ -10047,7 +10047,7 @@ haben, melden Sie sich bitte bei uns über einen neuen GitHub-Issue.&lt;/p&gt;
     <message>
         <location filename="../../../src/traffic/TrafficDataSource_AbstractSocket.cpp" line="91"/>
         <source>The connection to the proxy server timed out or the proxy server stopped responding in the authentication phase.</source>
-        <translation>Die Verbindung zum Proxy-Server dauerte zu lang oder er antwortete in der Autorisierungsphase nicht mehr.</translation>
+        <translation>Die Verbindung zum Proxy-Server dauerte zu lang oder er antwortete in der Authentifizierungsphase nicht mehr.</translation>
     </message>
     <message>
         <location filename="../../../src/traffic/TrafficDataSource_AbstractSocket.cpp" line="94"/>
@@ -10077,7 +10077,7 @@ haben, melden Sie sich bitte bei uns über einen neuen GitHub-Issue.&lt;/p&gt;
     <message>
         <location filename="../../../src/traffic/TrafficDataSource_AbstractSocket.cpp" line="109"/>
         <source>A temporary error occurred (e.g., operation would block and socket is non-blocking).</source>
-        <translation>Vorübergehender Fehler aufgetreten, z.B. wenn die Operation blockt und der Socket ist &apos;non-blocking&apos;.</translation>
+        <translation>Vorübergehender Fehler aufgetreten, z.B. wenn die Operation blockt und der Socket &apos;non-blocking&apos; ist.</translation>
     </message>
     <message>
         <location filename="../../../src/traffic/TrafficDataSource_AbstractSocket.cpp" line="112"/>
@@ -10146,7 +10146,7 @@ haben, melden Sie sich bitte bei uns über einen neuen GitHub-Issue.&lt;/p&gt;
     <message>
         <location filename="../../../src/traffic/TrafficDataSource_BluetoothClassic.cpp" line="107"/>
         <source>Could not find the service UUID on remote host.</source>
-        <translation>Konnte den Dienst UUID auf dem entfernten Host nicht finden.</translation>
+        <translation>Konnte die Dienst-UUID auf dem entfernten Host nicht finden.</translation>
     </message>
     <message>
         <location filename="../../../src/traffic/TrafficDataSource_BluetoothClassic.cpp" line="110"/>
@@ -10249,7 +10249,7 @@ haben, melden Sie sich bitte bei uns über einen neuen GitHub-Issue.&lt;/p&gt;
     <message>
         <location filename="../../../src/traffic/TrafficDataSource_BluetoothLowEnergy.cpp" line="140"/>
         <source>The remote Bluetooth Low Energy device with the address passed to the constructor of this class cannot be found.</source>
-        <translation>Der Klassenkonstruktor kann die Adresse nicht finden, die vom entfernten Bluetooth-Low-Energy-Gerät angegeben wurde.</translation>
+        <translation>Das entfernte Bluetooth-Low-Energy-Gerät mit der Adresse, die dem Konstruktor dieser Klasse übergeben wurde, kann nicht gefunden werden.</translation>
     </message>
     <message>
         <location filename="../../../src/traffic/TrafficDataSource_BluetoothLowEnergy.cpp" line="143"/>
@@ -10259,7 +10259,7 @@ haben, melden Sie sich bitte bei uns über einen neuen GitHub-Issue.&lt;/p&gt;
     <message>
         <location filename="../../../src/traffic/TrafficDataSource_BluetoothLowEnergy.cpp" line="146"/>
         <source>The local Bluetooth device with the address passed to the constructor of this class cannot be found or there is no local Bluetooth device.</source>
-        <translation>Es gibt kein lokales Bluetooth-Gerät, oder seine übermittelte Adresse kann vom Konstruktor dieser Klasse nicht gefunden werden.</translation>
+        <translation>Das lokale Bluetooth-Gerät mit der Adresse, die dem Konstruktor dieser Klasse übergeben wurde, kann nicht gefunden werden, oder es gibt kein lokales Bluetooth-Gerät.</translation>
     </message>
     <message>
         <location filename="../../../src/traffic/TrafficDataSource_BluetoothLowEnergy.cpp" line="149"/>
@@ -10269,7 +10269,7 @@ haben, melden Sie sich bitte bei uns über einen neuen GitHub-Issue.&lt;/p&gt;
     <message>
         <location filename="../../../src/traffic/TrafficDataSource_BluetoothLowEnergy.cpp" line="152"/>
         <source>The attempt to start advertising failed.</source>
-        <translation>Der Versuch, Werbung zu starten, ist fehlgeschlagen.</translation>
+        <translation>Der Versuch, das Bluetooth-Advertising zu starten, ist fehlgeschlagen.</translation>
     </message>
     <message>
         <location filename="../../../src/traffic/TrafficDataSource_BluetoothLowEnergy.cpp" line="155"/>
@@ -10299,7 +10299,7 @@ haben, melden Sie sich bitte bei uns über einen neuen GitHub-Issue.&lt;/p&gt;
     <message>
         <location filename="../../../src/traffic/TrafficDataSource_BluetoothLowEnergy.cpp" line="176"/>
         <source>A hardware error occurred while searching for devices.</source>
-        <translation>Bei der Suche nach Geräten ist ein Fehler aufgetreten.</translation>
+        <translation>Bei der Suche nach Geräten ist ein Hardwarefehler aufgetreten.</translation>
     </message>
     <message>
         <location filename="../../../src/traffic/TrafficDataSource_BluetoothLowEnergy.cpp" line="179"/>
@@ -10335,7 +10335,7 @@ haben, melden Sie sich bitte bei uns über einen neuen GitHub-Issue.&lt;/p&gt;
         <location filename="../../../src/traffic/TrafficDataSource_BluetoothLowEnergy.cpp" line="324"/>
         <source>Unable to find device within range.</source>
         <translatorcomment>weiß nicht recht, was mit Bereich gemeint ist ...</translatorcomment>
-        <translation>Kann im Bereich kein Gerät finden.</translation>
+        <translation>Kann kein Gerät in Reichweite finden.</translation>
     </message>
     <message>
         <source>UART service found. Requesting service characteristics.</source>
@@ -10567,7 +10567,7 @@ haben, melden Sie sich bitte bei uns über einen neuen GitHub-Issue.&lt;/p&gt;
     <message>
         <location filename="../../../src/traffic/TrafficDataSource_SerialPort.cpp" line="224"/>
         <source>Attempting to open an already opened device by another process or a user not having enough permission and credentials to open.</source>
-        <translation>Versuch, ein bereits geöffnetes Gerät durch einen anderen Prozess zu öffnen, oder dem Benutzer fehlen die nötigen Berechtigungen zum Öffnen.</translation>
+        <translation>Versuch, ein bereits durch einen anderen Prozess geöffnetes Gerät zu öffnen, oder dem Benutzer fehlen die nötigen Berechtigungen zum Öffnen.</translation>
     </message>
     <message>
         <location filename="../../../src/traffic/TrafficDataSource_SerialPort.cpp" line="227"/>
@@ -10656,7 +10656,7 @@ haben, melden Sie sich bitte bei uns über einen neuen GitHub-Issue.&lt;/p&gt;
     <message>
         <location filename="../../../src/traffic/TrafficDataSource_Udp.cpp" line="99"/>
         <source>Receiving Data.</source>
-        <translation>Empfangene Daten.</translation>
+        <translation>Empfange Daten.</translation>
     </message>
 </context>
 <context>
@@ -10962,7 +10962,7 @@ haben, melden Sie sich bitte bei uns über einen neuen GitHub-Issue.&lt;/p&gt;
     <message>
         <location filename="../../../src/qml/pages/TrafficReceiver.qml" line="170"/>
         <source>This text field shows whether heartbeat messages are received through any of the configured data channels.</source>
-        <translation>Dieses Textfeld zeigt an, ob heartbeat messages über irgend einen konfigurierten Datenkanal empfangen werden.</translation>
+        <translation>Dieses Textfeld zeigt an, ob heartbeat messages über irgendeinen konfigurierten Datenkanal empfangen werden.</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/TrafficReceiver.qml" line="171"/>
@@ -11082,7 +11082,7 @@ haben, melden Sie sich bitte bei uns über einen neuen GitHub-Issue.&lt;/p&gt;
     <message>
         <location filename="../../../src/qml/pages/TrafficReceiver.qml" line="480"/>
         <source>This is the altitude displayed on the aircraft&apos;s altimeter when set to the standard pressure of 1013.2 hPa. This is also the altitude shown on the transponder.</source>
-        <translation>Dies ist die Höhe in der Höhenmesseranzeige, wenn dieser auf den Standarddruck von 1013,2 hPa eingestellt ist. Sie wird auch vom Transponder angezeigt.</translation>
+        <translation>Dies ist die vom Höhenmesser angezeigte Höhe, wenn dieser auf den Standarddruck von 1013,2 hPa eingestellt ist. Sie wird auch vom Transponder angezeigt.</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/TrafficReceiver.qml" line="506"/>
@@ -11282,7 +11282,7 @@ haben, melden Sie sich bitte bei uns über einen neuen GitHub-Issue.&lt;/p&gt;
         <location filename="../../../src/qml/pages/VAC.qml" line="35"/>
         <location filename="../../../src/qml/pages/VAC.qml" line="176"/>
         <source>Visual Approach Charts</source>
-        <translation>Sichtanflugkarte</translation>
+        <translation>Sichtanflugkarten</translation>
     </message>
     <message>
         <source>Filter by Name</source>
@@ -11374,7 +11374,7 @@ haben, melden Sie sich bitte bei uns über einen neuen GitHub-Issue.&lt;/p&gt;
     <message>
         <location filename="../../../src/qml/dialogs/WaypointDescription.qml" line="446"/>
         <source>In order to show a satellite view, &lt;strong&gt;Enroute Flight Navigation&lt;/strong&gt; will ask your system to open Google Earth or Google Maps in an external web browser or a dedicated app.</source>
-        <translation>Zur Anzeige der Satellitensicht wird &lt;strong&gt;Enroute Flight Navigation&lt;/strong&gt; das Öffnen von Google Earth oder Google Maps in einem externen Browser oder einer speziellen App öffnen.</translation>
+        <translation>Zur Anzeige der Satellitensicht wird &lt;strong&gt;Enroute Flight Navigation&lt;/strong&gt; Ihr System bitten, Google Earth oder Google Maps in einem externen Browser oder einer speziellen App zu öffnen.</translation>
     </message>
     <message>
         <location filename="../../../src/qml/dialogs/WaypointDescription.qml" line="447"/>
@@ -12113,7 +12113,7 @@ haben, melden Sie sich bitte bei uns über einen neuen GitHub-Issue.&lt;/p&gt;
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="2009"/>
         <source>low drifting</source>
-        <translation>schwach treibend</translation>
+        <translation>in Bodennähe treibend</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="2012"/>
@@ -12452,7 +12452,7 @@ haben, melden Sie sich bitte bei uns über einen neuen GitHub-Issue.&lt;/p&gt;
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="718"/>
         <source>Sky obscured</source>
-        <translation>Verdunkelter Himmel</translation>
+        <translation>Himmel nicht erkennbar</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="721"/>
@@ -12528,7 +12528,7 @@ haben, melden Sie sich bitte bei uns über einen neuen GitHub-Issue.&lt;/p&gt;
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="777"/>
         <source>No low layer clouds</source>
-        <translation>Keine niedrigen Schichtwolken</translation>
+        <translation>Keine tiefen Wolken</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="780"/>
@@ -12908,7 +12908,7 @@ haben, melden Sie sich bitte bei uns über einen neuen GitHub-Issue.&lt;/p&gt;
         <location filename="../../../src/weather/Decoder.cpp" line="1183"/>
         <source>damp</source>
         <translatorcomment>Adjektiv oder Substantiv?</translatorcomment>
-        <translation>feucht/Dunst</translation>
+        <translation>feucht</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="1186"/>
@@ -13723,7 +13723,7 @@ haben, melden Sie sich bitte bei uns über einen neuen GitHub-Issue.&lt;/p&gt;
         <location filename="../../../src/weather/Decoder.cpp" line="932"/>
         <location filename="../../../src/weather/Decoder.cpp" line="2086"/>
         <source>mist</source>
-        <translation>Leichter Nebel</translation>
+        <translation>Feuchter Dunst</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="929"/>
@@ -13813,7 +13813,7 @@ haben, melden Sie sich bitte bei uns über einen neuen GitHub-Issue.&lt;/p&gt;
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="2113"/>
         <source>squalls</source>
-        <translation>Böen</translation>
+        <translation>Markante Böen</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="2116"/>
@@ -14081,7 +14081,7 @@ haben, melden Sie sich bitte bei uns über einen neuen GitHub-Issue.&lt;/p&gt;
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="2187"/>
         <source>Ceiling height %1 -- %2 AGL at %3 towards %4</source>
-        <translation>Hauptwolkenuntergrenze %1 -- %2 auf %3 gegen %4</translation>
+        <translation>Hauptwolkenuntergrenze %1 -- %2 AGL auf %3 gegen %4</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="2195"/>
@@ -14151,7 +14151,7 @@ haben, melden Sie sich bitte bei uns über einen neuen GitHub-Issue.&lt;/p&gt;
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="2279"/>
         <source>Amended report</source>
-        <translation>Ergänzung</translation>
+        <translation>Geänderter Bericht</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="2282"/>
@@ -14559,7 +14559,7 @@ haben, melden Sie sich bitte bei uns über einen neuen GitHub-Issue.&lt;/p&gt;
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="2827"/>
         <source>Sea surface temperature: %1, %2</source>
-        <translation>Oberflächentemperatur: %1, %2</translation>
+        <translation>Temperatur der Meeresoberfläche: %1, %2</translation>
     </message>
     <message>
         <source>Temperature %1, Dew point %2, Humidity %3%</source>
@@ -14877,7 +14877,7 @@ haben, melden Sie sich bitte bei uns über einen neuen GitHub-Issue.&lt;/p&gt;
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="3266"/>
         <source>Automated weather identifier INOP</source>
-        <translation>Automatische Wetterstation außer Betrieb</translation>
+        <translation>Automatische Wettererkennung außer Betrieb</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="3269"/>
@@ -14937,7 +14937,7 @@ haben, melden Sie sich bitte bei uns über einen neuen GitHub-Issue.&lt;/p&gt;
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="3344"/>
         <source>Wind direction changed at %1</source>
-        <translation>Windrichtung wechselte auf %1</translation>
+        <translation>Windrichtung wechselte um %1</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="3346"/>
@@ -14947,7 +14947,7 @@ haben, melden Sie sich bitte bei uns über einen neuen GitHub-Issue.&lt;/p&gt;
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="3351"/>
         <source>Wind direction changed at %1 because of weather front passage</source>
-        <translation>Windrichtung wechselte auf %1 wegen Durchzug einer Front</translation>
+        <translation>Windrichtung wechselte um %1 wegen Durchzug einer Front</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="3353"/>
@@ -14957,7 +14957,7 @@ haben, melden Sie sich bitte bei uns über einen neuen GitHub-Issue.&lt;/p&gt;
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="3360"/>
         <source>Peak wind observed at %1, wind direction %2, wind speed %3</source>
-        <translation>Wind: beobachteter Spitzenwert %1, %2 mit %3</translation>
+        <translation>Spitzenwind beobachtet um %1: %2 mit %3</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="3368"/>
@@ -15026,7 +15026,7 @@ haben, melden Sie sich bitte bei uns über einen neuen GitHub-Issue.&lt;/p&gt;
     <message>
         <location filename="../../../src/weather/METAR.cpp" line="271"/>
         <source>low IMC</source>
-        <translation>minimal IMC</translation>
+        <translation>sehr schlechte IMC</translation>
     </message>
     <message>
         <location filename="../../../src/weather/METAR.cpp" line="280"/>
@@ -15134,7 +15134,7 @@ haben, melden Sie sich bitte bei uns über einen neuen GitHub-Issue.&lt;/p&gt;
     <message>
         <location filename="../../../src/weather/METAR.cpp" line="402"/>
         <source>Percentages are rough estimates, comparing performance of typical SEP aircraft at density altitude to standard sea level values. Runway conditions might further degrade performance. Always consult the flight manual for exact values.</source>
-        <translation>Die Werte sind grobe Schätzungen, gehen von einer typischen Kolben-Einmot auf Meereshöhe aus. Der Pistenzustand kann die Leistung zusätzlich verschlechtern. Arbeiten Sie immer mit den genauen Werten des Flughandbuchs.</translation>
+        <translation>Die Prozentwerte sind grobe Schätzungen. Sie vergleichen die Leistung einer typischen Kolben-Einmot bei der angegebenen Dichtehöhe mit den Standardwerten auf Meereshöhe. Der Pistenzustand kann die Leistung zusätzlich verschlechtern. Arbeiten Sie immer mit den genauen Werten des Flughandbuchs.</translation>
     </message>
     <message>
         <location filename="../../../src/weather/METAR.cpp" line="405"/>
@@ -15550,7 +15550,7 @@ entwickelt als Projekt der Akaflieg Freiburg.</translation>
     <message>
         <location filename="../../../src/main.cpp" line="163"/>
         <source>Run simulator and generate screenshots for Google Play</source>
-        <translation>Simulator starten und Screenshot für Google Play erzeugen</translation>
+        <translation>Simulator starten und Screenshots für Google Play erzeugen</translation>
     </message>
     <message>
         <location filename="../../../src/main.cpp" line="168"/>
@@ -15565,13 +15565,13 @@ entwickelt als Projekt der Akaflieg Freiburg.</translation>
     <message>
         <location filename="../../../src/main.cpp" line="177"/>
         <source>Run simulator and generate screenshots for the manual</source>
-        <translation>Simulator starten und Screenshot fürs Handbuch erzeugen</translation>
+        <translation>Simulator starten und Screenshots fürs Handbuch erzeugen</translation>
     </message>
     <message>
         <location filename="../../../src/main.cpp" line="182"/>
         <source>Open every page and dialog once, then quit. The exit code is 1 if the QML engine reported problems. Runs with QStandardPaths test mode, so user data is untouched.</source>
         <translatorcomment>schau mal drauf</translatorcomment>
-        <translation>Öffnen Sie vor dem Verlassen jede Seite und jeden Dialog einmal. Ein Exit-Code von 1 bedeutet ein Problem. Läuft im Test-Modus von QStandardPaths. Benutzerdaten bleiben unberührt.</translation>
+        <translation>Jede Seite und jeden Dialog einmal öffnen, dann beenden. Der Exit-Code ist 1, wenn die QML-Engine Probleme gemeldet hat. Läuft im Test-Modus von QStandardPaths. Benutzerdaten bleiben unberührt.</translation>
     </message>
     <message>
         <location filename="../../../src/main.cpp" line="187"/>
