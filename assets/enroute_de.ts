@@ -3065,7 +3065,7 @@ Wenn Sie lieber mit einem Schreibtisch-PC arbeiten, können sie sich die Bankver
     <message>
         <location filename="../../../src/qml/items/ExportFormatMenu.qml" line="54"/>
         <source>… to IGC file</source>
-        <translation>… zur IGC-Datei</translation>
+        <translation>… in eine IGC-Datei</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/FlightLogPage.qml" line="847"/>
@@ -6884,7 +6884,7 @@ Choose &lt;strong&gt;Library/Maps and Data&lt;/strong&gt; to open the map manage
     <message>
         <location filename="../../../src/notification/Notification.h" line="305"/>
         <source>Dismiss</source>
-        <translation>Ablehnen</translation>
+        <translation>Schließen</translation>
     </message>
 </context>
 <context>
@@ -6959,7 +6959,7 @@ Choose &lt;strong&gt;Library/Maps and Data&lt;/strong&gt; to open the map manage
     <message>
         <location filename="../../../src/notification/Notification_DataUpdateAvailable.cpp" line="35"/>
         <source>Dismiss</source>
-        <translation>Ablehnen</translation>
+        <translation>Schließen</translation>
     </message>
     <message>
         <location filename="../../../src/notification/Notification_DataUpdateAvailable.cpp" line="79"/>
@@ -6982,7 +6982,7 @@ Choose &lt;strong&gt;Library/Maps and Data&lt;/strong&gt; to open the map manage
     <message>
         <location filename="../../../src/notification/Notification_OversizedMap.cpp" line="35"/>
         <source>Dismiss</source>
-        <translation>Ablehnen</translation>
+        <translation>Schließen</translation>
     </message>
     <message>
         <location filename="../../../src/notification/Notification_OversizedMap.cpp" line="69"/>
@@ -9747,7 +9747,7 @@ haben, melden Sie sich bitte bei uns über einen neuen GitHub-Issue.&lt;/p&gt;
     <message>
         <location filename="../../../src/traffic/TrafficDataSource_Abstract_FLARM.cpp" line="589"/>
         <source>Firmware expired</source>
-        <translation>Firmware veraltet</translation>
+        <translation>Firmware abgelaufen</translation>
     </message>
     <message>
         <location filename="../../../src/traffic/TrafficDataSource_Abstract_FLARM.cpp" line="593"/>
@@ -10913,7 +10913,7 @@ haben, melden Sie sich bitte bei uns über einen neuen GitHub-Issue.&lt;/p&gt;
     <message>
         <location filename="../../../src/traffic/Warning.cpp" line="148"/>
         <source>Distance %1 sm</source>
-        <translation>Entfernung %1 mil</translation>
+        <translation>Entfernung %1 mi</translation>
     </message>
     <message>
         <location filename="../../../src/traffic/Warning.cpp" line="162"/>
@@ -11036,7 +11036,7 @@ haben, melden Sie sich bitte bei uns über einen neuen GitHub-Issue.&lt;/p&gt;
     <message>
         <location filename="../../../src/qml/pages/TrafficReceiver.qml" line="402"/>
         <source>This section shows the true altitude reported by the traffic data receiver.</source>
-        <translation>Dieser Abschnitt zeigt die vom Verkehrsdatenempfänger genannte Wahre Höhe an.</translation>
+        <translation>Dieser Abschnitt zeigt die vom Verkehrsdatenempfänger genannte wahre Höhe an.</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/TrafficReceiver.qml" line="404"/>
@@ -13033,7 +13033,7 @@ haben, melden Sie sich bitte bei uns über einen neuen GitHub-Issue.&lt;/p&gt;
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="172"/>
         <source>12 to 35 sm</source>
-        <translation>12 bis 35 mil</translation>
+        <translation>12 bis 35 mi</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="175"/>
@@ -13043,7 +13043,7 @@ haben, melden Sie sich bitte bei uns über einen neuen GitHub-Issue.&lt;/p&gt;
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="187"/>
         <source>6 to 12 sm</source>
-        <translation>6 bis 12 mil</translation>
+        <translation>6 bis 12 mi</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="190"/>
@@ -14111,22 +14111,22 @@ haben, melden Sie sich bitte bei uns über einen neuen GitHub-Issue.&lt;/p&gt;
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="2222"/>
         <source>Ground-based obscuration, %1</source>
-        <translation>Verdunklung am Boden, %1</translation>
+        <translation>Sichtverdeckung am Boden, %1</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="2225"/>
         <source>Ground-based obscuration</source>
-        <translation>Verdunklung am Boden</translation>
+        <translation>Sichtverdeckung am Boden</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="2229"/>
         <source>Aloft obscuration, %1</source>
-        <translation>Verdunklung in der Höhe, %1</translation>
+        <translation>Sichtverdeckung in der Höhe, %1</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="2233"/>
         <source>Aloft obscuration</source>
-        <translation>Verdunklung in der Höhe</translation>
+        <translation>Sichtverdeckung in der Höhe</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="2257"/>
