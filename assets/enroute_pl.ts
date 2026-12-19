@@ -781,7 +781,7 @@ jest na pierwszym miejscu! &lt;/p&gt;
     <message>
         <location filename="../../../src/qml/pages/BugReportPage.qml" line="296"/>
         <source>Send E-Mail</source>
-        <translation>Wysłać email</translation>
+        <translation>Wyślij email</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/BugReportPage.qml" line="305"/>
@@ -3035,7 +3035,7 @@ z danymi konta bankowego.
     <message>
         <location filename="../../../src/qml/pages/FlightLogPage.qml" line="346"/>
         <source>Hide Track from Map</source>
-        <translation>Ukryj trasę z mapy</translation>
+        <translation>Ukryj trasę na mapie</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/FlightLogPage.qml" line="412"/>
@@ -6726,7 +6726,7 @@ Wybierz &lt;strong&gt;Biblioteka/Mapy i dane&lt;/strong&gt; aby otworzyć stron�
     <message>
         <location filename="../../../src/qml/pages/Nearby.qml" line="152"/>
         <source>&lt;h3&gt;Sorry!&lt;/h3&gt;&lt;p&gt;No navaid data available.&lt;/p&gt;</source>
-        <translation>&lt;h3&gt;Przepraszamy!&lt;/h3&gt;&lt;p&gt;Brak dostępnych danych nawigacyjnych.&lt;/p&gt;</translation>
+        <translation>&lt;h3&gt;Przepraszamy!&lt;/h3&gt;&lt;p&gt;Brak dostępnych danych o pomocach nawigacyjnych.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>Filter by Name</source>
@@ -13921,12 +13921,12 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="2229"/>
         <source>Aloft obscuration, %1</source>
-        <translation>Zaciemnienie lotne, %1</translation>
+        <translation>Zaciemnienie powyżej poziomu gruntu, %1</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="2233"/>
         <source>Aloft obscuration</source>
-        <translation>Zaciemnienie lotne</translation>
+        <translation>Zaciemnienie powyżej poziomu gruntu</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="2257"/>
