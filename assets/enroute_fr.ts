@@ -1566,6 +1566,14 @@ de rester patients, car le développement d&apos;un logiciel de qualité demande
     </message>
 </context>
 <context>
+    <name>DemoSerialPort</name>
+    <message>
+        <location filename="../../../src/DemoRunner.cpp" line="154"/>
+        <source>Connected.</source>
+        <translation type="unfinished">Connecté.</translation>
+    </message>
+</context>
+<context>
     <name>DonatePage</name>
     <message>
         <location filename="../../../src/qml/pages/DonatePage.qml" line="30"/>
@@ -3467,32 +3475,57 @@ Message: Enroute Flight Navigation
 <context>
     <name>GeoMaps::WaypointLibrary</name>
     <message>
-        <location filename="../../../src/geomaps/WaypointLibrary.cpp" line="174"/>
+        <location filename="../../../src/geomaps/WaypointLibrary.cpp" line="407"/>
         <source>Cannot open file &apos;%1&apos; for reading.</source>
         <translation>Ouverture du fichier &apos;%1&apos; pour lecture impossible.</translation>
     </message>
     <message>
-        <location filename="../../../src/geomaps/WaypointLibrary.cpp" line="179"/>
+        <location filename="../../../src/geomaps/WaypointLibrary.cpp" line="412"/>
         <source>Cannot read data from file &apos;%1&apos;.</source>
         <translation>Lecture du fichier &apos;%1&apos; impossible.</translation>
     </message>
     <message>
-        <location filename="../../../src/geomaps/WaypointLibrary.cpp" line="187"/>
+        <location filename="../../../src/geomaps/WaypointLibrary.cpp" line="420"/>
         <source>Cannot parse file &apos;%1&apos;. Reason: %2.</source>
         <translation>Analyse du fichier &apos;%1&apos; impossible. Cause: %2.</translation>
     </message>
     <message>
-        <location filename="../../../src/geomaps/WaypointLibrary.cpp" line="197"/>
+        <location filename="../../../src/geomaps/WaypointLibrary.cpp" line="440"/>
         <source>Cannot parse content of file &apos;%1&apos;.</source>
         <translation>Analyse du contenu du fichier &apos;%1&apos; impossible.</translation>
     </message>
     <message>
-        <location filename="../../../src/geomaps/WaypointLibrary.cpp" line="244"/>
+        <location filename="../../../src/geomaps/WaypointLibrary.cpp" line="468"/>
+        <source>The file with your waypoint library could not be read completely, and it was not possible to make a backup copy. In order to protect the file, changes to the waypoint library will not be saved.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../../src/geomaps/WaypointLibrary.cpp" line="476"/>
+        <source>The file with your waypoint library could not be read. The waypoint library is now empty.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../../src/geomaps/WaypointLibrary.cpp" line="480"/>
+        <source>Some entries of your waypoint library could not be read and have been left out.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../../src/geomaps/WaypointLibrary.cpp" line="484"/>
+        <source>A copy of the original file has been kept.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../../src/geomaps/WaypointLibrary.cpp" line="486"/>
+        <source>A copy of the original file has been kept as &apos;%1&apos;.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../../src/geomaps/WaypointLibrary.cpp" line="220"/>
         <source>Error reading waypoints from file &apos;%1&apos;.</source>
         <translation>Erreur lors de la lecture des points cheminement depuis le fichier &apos;%1&apos;.</translation>
     </message>
     <message>
-        <location filename="../../../src/geomaps/WaypointLibrary.cpp" line="389"/>
+        <location filename="../../../src/geomaps/WaypointLibrary.cpp" line="359"/>
         <source>Unable to write to file &apos;%1&apos;: %2</source>
         <translation>Impossible d&apos;écrire dans le fichier &apos;%1&apos; : %2</translation>
     </message>
@@ -4905,47 +4938,52 @@ Message: Enroute Flight Navigation
 <context>
     <name>Notifications::NotificationManager</name>
     <message>
-        <location filename="../../../src/notification/NotificationManager.cpp" line="123"/>
+        <location filename="../../../src/notification/NotificationManager.cpp" line="127"/>
         <source>Test notification</source>
         <translation>Notification de test</translation>
     </message>
     <message>
-        <location filename="../../../src/notification/NotificationManager.cpp" line="131"/>
+        <location filename="../../../src/notification/NotificationManager.cpp" line="135"/>
         <source>This is a test of the speech engine.</source>
         <translation>Il s&apos;agit d&apos;un test du moteur vocal.</translation>
     </message>
     <message>
-        <location filename="../../../src/notification/NotificationManager.cpp" line="299"/>
+        <location filename="../../../src/notification/NotificationManager.cpp" line="303"/>
         <source>Info.</source>
         <translation>Info</translation>
     </message>
     <message>
-        <location filename="../../../src/notification/NotificationManager.cpp" line="303"/>
+        <location filename="../../../src/notification/NotificationManager.cpp" line="307"/>
         <source>Warning.</source>
         <translation>Avertissement</translation>
     </message>
     <message>
-        <location filename="../../../src/notification/NotificationManager.cpp" line="306"/>
+        <location filename="../../../src/notification/NotificationManager.cpp" line="310"/>
         <source>Alert!</source>
         <translation>Alerte</translation>
     </message>
     <message>
-        <location filename="../../../src/notification/NotificationManager.cpp" line="366"/>
+        <location filename="../../../src/notification/NotificationManager.cpp" line="370"/>
         <source>Inconsistent altitude data</source>
         <translation>Données d’altitude incohérentes</translation>
     </message>
     <message>
-        <location filename="../../../src/notification/NotificationManager.cpp" line="367"/>
+        <location filename="../../../src/notification/NotificationManager.cpp" line="371"/>
         <source>Pressure altitude and GNSS altitude differ by an unrealistic amount. This can happen when the device does not measure static pressure, for instance in a pressurized cabin or when a flight simulator is used. Barometric altitude data and vertical airspace boundaries are unreliable.</source>
         <translation>L&apos;altitude-pression et l&apos;altitude GNSS sont différentes. Cela peut se produire lorsque l’appareil ne mesure pas la pression statique, par exemple dans une cabine pressurisée ou lorsqu’un simulateur de vol est utilisé. Les données d’altitude barométrique et les limites verticales de l’espace aérien ne sont pas fiables.</translation>
     </message>
     <message>
-        <location filename="../../../src/notification/NotificationManager.cpp" line="405"/>
+        <location filename="../../../src/notification/NotificationManager.cpp" line="409"/>
+        <source>Waypoint library damaged</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../../src/notification/NotificationManager.cpp" line="421"/>
         <source>Traffic data receiver problem</source>
         <translation>Problème du récepteur de données de trafic</translation>
     </message>
     <message>
-        <location filename="../../../src/notification/NotificationManager.cpp" line="423"/>
+        <location filename="../../../src/notification/NotificationManager.cpp" line="439"/>
         <source>Traffic data receiver self test error</source>
         <translation>Erreur de l&apos;auto-test du récepteur de données de trafic</translation>
     </message>

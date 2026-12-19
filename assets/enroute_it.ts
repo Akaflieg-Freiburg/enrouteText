@@ -2355,6 +2355,14 @@ la nostra App.&lt;/p&gt;
     </message>
 </context>
 <context>
+    <name>DemoSerialPort</name>
+    <message>
+        <location filename="../../../src/DemoRunner.cpp" line="154"/>
+        <source>Connected.</source>
+        <translation type="unfinished">Connesso.</translation>
+    </message>
+</context>
+<context>
     <name>DonatePage</name>
     <message>
         <location filename="../../../src/qml/pages/DonatePage.qml" line="30"/>
@@ -4497,32 +4505,57 @@ con i dati del conto bancario.
 <context>
     <name>GeoMaps::WaypointLibrary</name>
     <message>
-        <location filename="../../../src/geomaps/WaypointLibrary.cpp" line="174"/>
+        <location filename="../../../src/geomaps/WaypointLibrary.cpp" line="407"/>
         <source>Cannot open file &apos;%1&apos; for reading.</source>
         <translation>Impossibile aprire il file &apos;%1&apos; in lettura.</translation>
     </message>
     <message>
-        <location filename="../../../src/geomaps/WaypointLibrary.cpp" line="179"/>
+        <location filename="../../../src/geomaps/WaypointLibrary.cpp" line="412"/>
         <source>Cannot read data from file &apos;%1&apos;.</source>
         <translation>Impossibile leggere il file &apos;%1&apos;.</translation>
     </message>
     <message>
-        <location filename="../../../src/geomaps/WaypointLibrary.cpp" line="187"/>
+        <location filename="../../../src/geomaps/WaypointLibrary.cpp" line="420"/>
         <source>Cannot parse file &apos;%1&apos;. Reason: %2.</source>
         <translation>Impossibile analizzare il file &apos;%1&apos;. Motivo: %2.</translation>
     </message>
     <message>
-        <location filename="../../../src/geomaps/WaypointLibrary.cpp" line="197"/>
+        <location filename="../../../src/geomaps/WaypointLibrary.cpp" line="440"/>
         <source>Cannot parse content of file &apos;%1&apos;.</source>
         <translation>Impossibile analizzare il contenuto del file &apos;%1&apos;.</translation>
     </message>
     <message>
-        <location filename="../../../src/geomaps/WaypointLibrary.cpp" line="244"/>
+        <location filename="../../../src/geomaps/WaypointLibrary.cpp" line="468"/>
+        <source>The file with your waypoint library could not be read completely, and it was not possible to make a backup copy. In order to protect the file, changes to the waypoint library will not be saved.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../../src/geomaps/WaypointLibrary.cpp" line="476"/>
+        <source>The file with your waypoint library could not be read. The waypoint library is now empty.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../../src/geomaps/WaypointLibrary.cpp" line="480"/>
+        <source>Some entries of your waypoint library could not be read and have been left out.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../../src/geomaps/WaypointLibrary.cpp" line="484"/>
+        <source>A copy of the original file has been kept.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../../src/geomaps/WaypointLibrary.cpp" line="486"/>
+        <source>A copy of the original file has been kept as &apos;%1&apos;.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../../src/geomaps/WaypointLibrary.cpp" line="220"/>
         <source>Error reading waypoints from file &apos;%1&apos;.</source>
         <translation>Errore di lettura waypoint dal file &apos;%1&apos;.</translation>
     </message>
     <message>
-        <location filename="../../../src/geomaps/WaypointLibrary.cpp" line="389"/>
+        <location filename="../../../src/geomaps/WaypointLibrary.cpp" line="359"/>
         <source>Unable to write to file &apos;%1&apos;: %2</source>
         <translation>Impossibile scrivere nel file &apos;%1&apos;: %2</translation>
     </message>
@@ -6783,51 +6816,56 @@ Seleziona &lt;strong&gt;Archivio/Mappe e Dati&lt;/strong&gt; per aprire la pagin
 <context>
     <name>Notifications::NotificationManager</name>
     <message>
-        <location filename="../../../src/notification/NotificationManager.cpp" line="123"/>
+        <location filename="../../../src/notification/NotificationManager.cpp" line="127"/>
         <source>Test notification</source>
         <translation>Prova di notifica</translation>
     </message>
     <message>
-        <location filename="../../../src/notification/NotificationManager.cpp" line="131"/>
+        <location filename="../../../src/notification/NotificationManager.cpp" line="135"/>
         <source>This is a test of the speech engine.</source>
         <translation>Questa è una prova del sintetizzatore vocale.</translation>
     </message>
     <message>
-        <location filename="../../../src/notification/NotificationManager.cpp" line="299"/>
+        <location filename="../../../src/notification/NotificationManager.cpp" line="303"/>
         <source>Info.</source>
         <translation>Info.</translation>
     </message>
     <message>
-        <location filename="../../../src/notification/NotificationManager.cpp" line="303"/>
+        <location filename="../../../src/notification/NotificationManager.cpp" line="307"/>
         <source>Warning.</source>
         <translation>Pericolo.</translation>
     </message>
     <message>
-        <location filename="../../../src/notification/NotificationManager.cpp" line="306"/>
+        <location filename="../../../src/notification/NotificationManager.cpp" line="310"/>
         <source>Alert!</source>
         <translation>Attenzione!</translation>
     </message>
     <message>
-        <location filename="../../../src/notification/NotificationManager.cpp" line="366"/>
+        <location filename="../../../src/notification/NotificationManager.cpp" line="370"/>
         <source>Inconsistent altitude data</source>
         <translation>Dati di quota inconsistenti</translation>
     </message>
     <message>
-        <location filename="../../../src/notification/NotificationManager.cpp" line="367"/>
+        <location filename="../../../src/notification/NotificationManager.cpp" line="371"/>
         <source>Pressure altitude and GNSS altitude differ by an unrealistic amount. This can happen when the device does not measure static pressure, for instance in a pressurized cabin or when a flight simulator is used. Barometric altitude data and vertical airspace boundaries are unreliable.</source>
         <translation>L&apos;altitudine di pressione e l&apos;altitudine GNSS differiscono di una quantità non realistica. Questo succede quando il dispositivo non misula la pressione statica, per esempio in una cabina pressurizzata o quando si usa un simulatore di volo. La quota barometrica e i limiti verticali degli spazi aerei non sono affidabili.</translation>
+    </message>
+    <message>
+        <location filename="../../../src/notification/NotificationManager.cpp" line="409"/>
+        <source>Waypoint library damaged</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <source>Downloading map and data…</source>
         <translation type="vanished">Download mappa e dati...</translation>
     </message>
     <message>
-        <location filename="../../../src/notification/NotificationManager.cpp" line="405"/>
+        <location filename="../../../src/notification/NotificationManager.cpp" line="421"/>
         <source>Traffic data receiver problem</source>
         <translation>Problema con il ricevitore di traffico</translation>
     </message>
     <message>
-        <location filename="../../../src/notification/NotificationManager.cpp" line="423"/>
+        <location filename="../../../src/notification/NotificationManager.cpp" line="439"/>
         <source>Traffic data receiver self test error</source>
         <translation>Errore nell&apos;auto test del ricevitore di traffico</translation>
     </message>
