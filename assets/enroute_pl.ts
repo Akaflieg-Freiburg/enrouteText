@@ -69,7 +69,7 @@
     <message>
         <location filename="../../../src/qml/pages/AircraftLibrary.qml" line="231"/>
         <source>&lt;h3&gt;Sorry!&lt;/h3&gt;&lt;p&gt;No aircraft match your filter criteria.&lt;/p&gt;</source>
-        <translation>&lt;h3&gt;Przepraszamy!&lt;/h3&gt;&lt;p&gt;Nie znaleziono samolotu odpowiadającemu twojemu kryterium filtra.&lt;/p&gt;</translation>
+        <translation>&lt;h3&gt;Przepraszamy!&lt;/h3&gt;&lt;p&gt;Nie znaleziono samolotu odpowiadającego twojemu kryterium filtra.&lt;/p&gt;</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/AircraftLibrary.qml" line="248"/>
@@ -276,7 +276,7 @@
     <message>
         <location filename="../../../src/qml/pages/AircraftPage.qml" line="165"/>
         <source>Callsign</source>
-        <translation>Wywołanie</translation>
+        <translation>Znak wywoławczy</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/AircraftPage.qml" line="176"/>
@@ -370,7 +370,7 @@
         <location filename="../../../src/qml/pages/AircraftPage.qml" line="348"/>
         <location filename="../../../src/qml/pages/AircraftPage.qml" line="593"/>
         <source>Cruise</source>
-        <translation>Kursowy</translation>
+        <translation>Przelot</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/AircraftPage.qml" line="427"/>
@@ -691,7 +691,7 @@ internetowej &lt;a href=&apos;https://github.com&apos;&gt; GitHub &lt;/a&gt; do
 koordynacji własnej pracy. Prosimy o używanie GitHub do
 przesłania swojego raportu. Gwarantuje to, że Twój raport będzie
 dostarczony do właściwych osób, oraz że Twój raport nie będzie
-zapomniany i że zostaniesz o powiadomiony o ich
+zapomniany i że zostaniesz powiadomiony o ich
 postępie. &lt;/p&gt;
 
 &lt;p&gt; Użyj poniższego przycisku, aby przejść do naszej strony zgłoszeń na GitHub
@@ -737,16 +737,16 @@ comes first!&lt;/p&gt;
 </source>
         <translation>
 &lt;p&gt;Jeśli masz problemy z GitHubem, możesz skontaktować się z 
-&lt;a href= &apos;mailto: ms@squawk-vfr.de? subject = Enroute Flight
-Navigation, zgłoszenie problemu&apos;&gt;Markus Sachs&lt;/a&gt; przez e-mail.
-Markus uprzejmie zgłosił się do pomocy naszym użytkownikom w jego
+&lt;a href=&apos;mailto:ms@squawk-vfr.de?subject=Enroute Flight
+Navigation, zgłoszenie problemu&apos;&gt;Markusem Sachsem&lt;/a&gt; przez e-mail.
+Markus uprzejmie zgłosił się do pomocy naszym użytkownikom w swoim
 wolnym czasie. Zna język angielski i niemiecki. &lt;/p&gt;
 
 &lt;p&gt; Zwróć uwagę, że &lt;strong&gt; Enroute Flight
  Navigation &lt;/strong&gt; tworzy bardzo mała grupa
-entuzjaści lotów w swoim wolnym czasie, jako wsparcie
+entuzjastów lotów w swoim wolnym czasie, jako wsparcie
 społeczności. Tworzenie wysokiej jakości oprogramowania wymaga czasu,
-i prosimy o zrozumienie, że tak nie jesteśmy 
+i prosimy o zrozumienie, że nie jesteśmy 
 w stanie zaimplementować wszystkich żądanych funkcji. Naprawianie błędów zawsze
 jest na pierwszym miejscu! &lt;/p&gt;
 
@@ -1172,7 +1172,7 @@ nie mamy lepszych wiadomości. &lt;/p&gt;
     <message>
         <location filename="../../../src/qml/pages/ConnectionManager.qml" line="228"/>
         <source>New Connection</source>
-        <translation>Now połączenie</translation>
+        <translation>Nowe połączenie</translation>
     </message>
     <message>
         <source>Bluetooth Classic</source>
@@ -1242,7 +1242,7 @@ nie mamy lepszych wiadomości. &lt;/p&gt;
     <message>
         <location filename="../../../src/qml/pages/ConnectionManager.qml" line="300"/>
         <source>While OGN data can be useful in certain scenarios, we recommend against using traffic data from internet services in real flight.</source>
-        <translation>Choć dane OGN mogą być przydatne w pewnych scenariuszach, nie zalecamy korzystania z danych o ruchu z usług internetowych w czasie rzeczywistym.</translation>
+        <translation>Choć dane OGN mogą być przydatne w pewnych scenariuszach, nie zalecamy korzystania z danych o ruchu z usług internetowych podczas rzeczywistego lotu.</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/ConnectionManager.qml" line="303"/>
@@ -1655,7 +1655,7 @@ nie mamy lepszych wiadomości. &lt;/p&gt;
         <location filename="../../../src/dataManagement/Downloadable_MultiFile.cpp" line="65"/>
         <location filename="../../../src/dataManagement/Downloadable_MultiFile.cpp" line="130"/>
         <source>Visual Approach Chart</source>
-        <translation>Wykres podejścia wizualnego</translation>
+        <translation>Mapa podejścia z widocznością</translation>
     </message>
     <message>
         <location filename="../../../src/dataManagement/Downloadable_MultiFile.cpp" line="68"/>
@@ -1697,7 +1697,7 @@ nie mamy lepszych wiadomości. &lt;/p&gt;
         <location filename="../../../src/dataManagement/Downloadable_MultiFile.cpp" line="86"/>
         <location filename="../../../src/dataManagement/Downloadable_MultiFile.cpp" line="133"/>
         <source>Approach Charts</source>
-        <translation>Wykresy podejścia</translation>
+        <translation>Mapy podejścia</translation>
     </message>
     <message>
         <source>Visual Approach ChartTerrain Map</source>
@@ -1814,7 +1814,7 @@ nie mamy lepszych wiadomości. &lt;/p&gt;
     <message>
         <location filename="../../../src/dataManagement/Downloadable_SingleFile.cpp" line="572"/>
         <source>while following redirects, the network access API detected a redirect from an encrypted protocol (https) to an unencrypted one (http)</source>
-        <translation>w trakcie podążania za przekierowaniami, punkt dostępu sieciowego API wykrył przekierowanie z zaszyfrowanego protokołu (https) do niezaszyfrowanego (http)</translation>
+        <translation>w trakcie podążania za przekierowaniami, interfejs API dostępu do sieci wykrył przekierowanie z zaszyfrowanego protokołu (https) do niezaszyfrowanego (http)</translation>
     </message>
     <message>
         <location filename="../../../src/dataManagement/Downloadable_SingleFile.cpp" line="577"/>
@@ -1834,7 +1834,7 @@ nie mamy lepszych wiadomości. &lt;/p&gt;
     <message>
         <location filename="../../../src/dataManagement/Downloadable_SingleFile.cpp" line="591"/>
         <source>the connection to the proxy timed out or the proxy did not reply in time to the request sent</source>
-        <translation>zapytanie do proxy wygasło lub nie odpowiedziano na czas wysłanemu zapytaniu</translation>
+        <translation>zapytanie do proxy wygasło lub proxy nie odpowiedziało na czas na wysłane zapytanie</translation>
     </message>
     <message>
         <location filename="../../../src/dataManagement/Downloadable_SingleFile.cpp" line="596"/>
@@ -1854,7 +1854,7 @@ nie mamy lepszych wiadomości. &lt;/p&gt;
     <message>
         <location filename="../../../src/dataManagement/Downloadable_SingleFile.cpp" line="609"/>
         <source>the remote content was not found at the server (similar to HTTP error 404)</source>
-        <translation>zdalna zawartość nie można zostać znaleziona na serwerze (to samo błąd HTTP 404)</translation>
+        <translation>zdalna zawartość nie została znaleziona na serwerze (podobnie jak błąd HTTP 404)</translation>
     </message>
     <message>
         <location filename="../../../src/dataManagement/Downloadable_SingleFile.cpp" line="613"/>
@@ -1869,7 +1869,7 @@ nie mamy lepszych wiadomości. &lt;/p&gt;
     <message>
         <location filename="../../../src/dataManagement/Downloadable_SingleFile.cpp" line="623"/>
         <source>the request could not be completed due to a conflict with the current state of the resource</source>
-        <translation>zapytanie nie może zostać ukończone z powodu konliktu stanów tego zasobu</translation>
+        <translation>zapytanie nie może zostać ukończone z powodu konfliktu stanów tego zasobu</translation>
     </message>
     <message>
         <location filename="../../../src/dataManagement/Downloadable_SingleFile.cpp" line="628"/>
@@ -1934,7 +1934,7 @@ nie mamy lepszych wiadomości. &lt;/p&gt;
     <message>
         <location filename="../../../src/dataManagement/Downloadable_SingleFile.cpp" line="717"/>
         <source>unable to replace the file &apos;%1&apos; with the downloaded data (%2)</source>
-        <translation>brak możliwości zastąpienia pliku &apos;%1&apos; z pobranymi danymi (%2)</translation>
+        <translation>brak możliwości zastąpienia pliku &apos;%1&apos; pobranymi danymi (%2)</translation>
     </message>
 </context>
 <context>
@@ -1947,7 +1947,7 @@ nie mamy lepszych wiadomości. &lt;/p&gt;
     <message>
         <location filename="../../../src/dataManagement/SSLErrorHandler.cpp" line="65"/>
         <source>You can choose to ignore this warning in the future and to connect anyway. This will however leave the data transfer open to tampering and manipulation.</source>
-        <translation>Możesz wybrać aby zignorować to ostrzeżenie w przyszłości i połączyć się pomimo tego. To niemniej, zostawi transfer danych otwarty na manipulacje i podsłuch.</translation>
+        <translation>Możesz wybrać, aby zignorować to ostrzeżenie w przyszłości i połączyć się pomimo tego. Pozostawi to jednak transfer danych otwarty na ingerencję i manipulacje.</translation>
     </message>
     <message>
         <location filename="../../../src/dataManagement/SSLErrorHandler.cpp" line="69"/>
@@ -2174,7 +2174,7 @@ nie mamy lepszych wiadomości. &lt;/p&gt;
     <message>
         <location filename="../../../src/qml/pages/DataManagerPage.qml" line="290"/>
         <source>CUB Airspace Data (*.cub)</source>
-        <translation>Dane CUB Airspace(*.cub)</translation>
+        <translation>Dane przestrzeni powietrznej CUB (*.cub)</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/DataManagerPage.qml" line="291"/>
@@ -2189,7 +2189,7 @@ nie mamy lepszych wiadomości. &lt;/p&gt;
     <message>
         <location filename="../../../src/qml/pages/DataManagerPage.qml" line="293"/>
         <source>Visual Approach Charts (*.tif *.tiff)</source>
-        <translation>Wykresy podejścia wizualnego (*.tif *.tiff)</translation>
+        <translation>Mapy podejścia z widocznością (*.tif *.tiff)</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/DataManagerPage.qml" line="310"/>
@@ -2229,7 +2229,7 @@ nie mamy lepszych wiadomości. &lt;/p&gt;
     <message>
         <location filename="../../../src/qml/pages/DataManagerPage.qml" line="547"/>
         <source>There are no approach charts installed. The &lt;a href=&apos;x&apos;&gt;manual&lt;/a&gt; explains how to install and use them.</source>
-        <translation>Nie ma zainstalowanych map podejścia. &lt;a href=&apos;x&apos;&gt;podręcznik&lt;/a&gt; wyjaśnia, jak je zainstalować i używać.</translation>
+        <translation>Nie ma zainstalowanych map podejścia. &lt;a href=&apos;x&apos;&gt;Podręcznik&lt;/a&gt; wyjaśnia, jak je zainstalować i jak ich używać.</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/DataManagerPage.qml" line="548"/>
@@ -2304,7 +2304,7 @@ nie mamy lepszych wiadomości. &lt;/p&gt;
     <message>
         <location filename="../../../src/qml/pages/DataManagerPage.qml" line="777"/>
         <source>Once cleared, the approach charts cannot be restored.</source>
-        <translation>Po wyczyszczeniu wykresy podejścia nie mogą zostać odtworzone.</translation>
+        <translation>Po wyczyszczeniu mapy podejścia nie mogą zostać odtworzone.</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/DataManagerPage.qml" line="778"/>
@@ -2314,7 +2314,7 @@ nie mamy lepszych wiadomości. &lt;/p&gt;
     <message>
         <location filename="../../../src/qml/pages/DataManagerPage.qml" line="782"/>
         <source>Approach chart library cleared</source>
-        <translation>Bilioteka map podejścia została wyczyszczona</translation>
+        <translation>Biblioteka map podejścia została wyczyszczona</translation>
     </message>
 </context>
 <context>
@@ -2407,7 +2407,7 @@ Treść przelewu: Enroute Flight Navigation
     <message>
         <location filename="../../../src/qml/pages/DonatePage.qml" line="119"/>
         <source>Donations to Akaflieg Freiburg are tax-deductible in Germany. Contact &lt;a href=&apos;mailto:info@akaflieg-freiburg.de&apos;&gt;info@akaflieg-freiburg.de&lt;/a&gt; for a tax statement.</source>
-        <translation>Darowizny na rzecz Akaflieg Freiburg można odliczyć od podatku w Niemczech. Skontaktuj się z &lt;a href=&apos;mailto:info@akaflieg-freiburg.de&apos;&gt;info@akaflieg-freiburg.de&lt;/a&gt;, aby uzyskać deklarację podatkową.</translation>
+        <translation>Darowizny na rzecz Akaflieg Freiburg można odliczyć od podatku w Niemczech. Skontaktuj się z &lt;a href=&apos;mailto:info@akaflieg-freiburg.de&apos;&gt;info@akaflieg-freiburg.de&lt;/a&gt;, aby uzyskać zaświadczenie podatkowe.</translation>
     </message>
     <message>
         <source>
@@ -2612,7 +2612,7 @@ z danymi konta bankowego.
     <message>
         <location filename="../../../src/qml/dialogs/FirstRunDialog.qml" line="366"/>
         <source>Done</source>
-        <translation>Ukończone</translation>
+        <translation>Gotowe</translation>
     </message>
     <message>
         <location filename="../../../src/qml/dialogs/FirstRunDialog.qml" line="367"/>
@@ -2839,7 +2839,7 @@ z danymi konta bankowego.
     <message>
         <location filename="../../../src/qml/dialogs/FlightLogEntryEditor.qml" line="438"/>
         <source>Callsign</source>
-        <translation>Wywołanie</translation>
+        <translation>Znak wywoławczy</translation>
     </message>
     <message>
         <location filename="../../../src/qml/dialogs/FlightLogEntryEditor.qml" line="444"/>
@@ -2933,7 +2933,7 @@ z danymi konta bankowego.
     <message>
         <location filename="../../../src/qml/pages/FlightLogPage.qml" line="245"/>
         <source>Automatic flight detection</source>
-        <translation>Automatyczne wykrycie lotu</translation>
+        <translation>Automatyczne wykrywanie lotów</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/FlightLogPage.qml" line="255"/>
@@ -3619,7 +3619,7 @@ z danymi konta bankowego.
     <message>
         <location filename="../../../src/qml/pages/FlightRouteEditor.qml" line="178"/>
         <source>Export…</source>
-        <translation>Export ...</translation>
+        <translation>Eksportuj ...</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/FlightRouteEditor.qml" line="200"/>
@@ -3639,7 +3639,7 @@ z danymi konta bankowego.
         <location filename="../../../src/qml/pages/FlightRouteEditor.qml" line="251"/>
         <location filename="../../../src/qml/pages/FlightRouteEditor.qml" line="310"/>
         <source>… to MSFS PLN file</source>
-        <translation>... to pliku MSFS PLN</translation>
+        <translation>... do pliku MSFS PLN</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/FlightRouteEditor.qml" line="276"/>
@@ -3836,7 +3836,7 @@ z danymi konta bankowego.
     <message>
         <location filename="../../../src/qml/pages/FlightRouteLibrary.qml" line="271"/>
         <source>Export…</source>
-        <translation>Export...</translation>
+        <translation>Eksportuj...</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/FlightRouteLibrary.qml" line="291"/>
@@ -4120,7 +4120,7 @@ z danymi konta bankowego.
     <message>
         <location filename="../../../src/flightlog/Flight.cpp" line="83"/>
         <source>Block: %1</source>
-        <translation>Blokada: %1</translation>
+        <translation>Czas blokowy: %1</translation>
     </message>
     <message>
         <location filename="../../../src/flightlog/Flight.cpp" line="87"/>
@@ -4448,12 +4448,12 @@ z danymi konta bankowego.
     <message>
         <location filename="../../../src/geomaps/VACLibrary.cpp" line="210"/>
         <source>Error reading TripKit: No charts imported.</source>
-        <translation>Błąd podczas odczytu TripKit: Nie zaimportowano żadnych diagramów.</translation>
+        <translation>Błąd podczas odczytu TripKit: Nie zaimportowano żadnych map.</translation>
     </message>
     <message>
         <location filename="../../../src/geomaps/VACLibrary.cpp" line="214"/>
         <source>Error reading TripKit: Some charts could not be imported. Charts imported: %1 of %2.</source>
-        <translation>Błąd podczas odczytu TripKit: Niektórych wykresów nie udało się zaimportować. Zaimportowano diagramy: %1 z %2.</translation>
+        <translation>Błąd podczas odczytu TripKit: Niektórych map nie udało się zaimportować. Zaimportowano mapy: %1 z %2.</translation>
     </message>
     <message>
         <location filename="../../../src/geomaps/VACLibrary.cpp" line="229"/>
@@ -4463,7 +4463,7 @@ z danymi konta bankowego.
     <message>
         <location filename="../../../src/geomaps/VACLibrary.cpp" line="233"/>
         <source>Input file &lt;strong&gt;%1&lt;/strong&gt; does not contain a valid chart.</source>
-        <translation>Plik wejściowy &lt;strong&gt;%1&lt;/strong&gt; nie zawiera prawidłowego wykresu.</translation>
+        <translation>Plik wejściowy &lt;strong&gt;%1&lt;/strong&gt; nie zawiera prawidłowej mapy.</translation>
     </message>
     <message>
         <location filename="../../../src/geomaps/VACLibrary.cpp" line="238"/>
@@ -4607,7 +4607,7 @@ z danymi konta bankowego.
     <message>
         <location filename="../../../src/qml/items/ImportManager.qml" line="132"/>
         <source>The file &lt;strong&gt;%1&lt;/strong&gt; seems to contain a zip file without the data required in a tripkit.</source>
-        <translation>Plik &lt;strong&gt;%1&lt;strong&gt; wydaje się zawierać archiwum zip bez danych wymaganych w tripkit.</translation>
+        <translation>Plik &lt;strong&gt;%1&lt;/strong&gt; wydaje się zawierać archiwum zip bez danych wymaganych w tripkit.</translation>
     </message>
     <message>
         <location filename="../../../src/qml/items/ImportManager.qml" line="141"/>
@@ -4726,12 +4726,12 @@ z danymi konta bankowego.
     <message>
         <location filename="../../../src/qml/items/ImportManager.qml" line="279"/>
         <source>Import Visual Approach Chart</source>
-        <translation>Importuj wykres podejścia wizualnego</translation>
+        <translation>Importuj mapę podejścia z widocznością</translation>
     </message>
     <message>
         <location filename="../../../src/qml/items/ImportManager.qml" line="296"/>
         <source>Enter a name for this chart. Existing approach charts with the same name will be overwritten.</source>
-        <translation>Wprowadź nazwę tego wykresu. Istniejące mapy podejścia o tej samej nazwie zostaną nadpisane.</translation>
+        <translation>Wprowadź nazwę tej mapy. Istniejące mapy podejścia o tej samej nazwie zostaną nadpisane.</translation>
     </message>
     <message>
         <location filename="../../../src/qml/items/ImportManager.qml" line="326"/>
@@ -4774,7 +4774,7 @@ z danymi konta bankowego.
     <message>
         <location filename="../../../src/qml/items/ImportManager.qml" line="605"/>
         <source>Extracting and converting files from the trip kit. Please do not interrupt or close the app.</source>
-        <translation>Rozpakowywanie i konwersja plikóœ z pakietu trasy. Prosimy nie przerywać lub zamykać aplikacji.</translation>
+        <translation>Rozpakowywanie i konwersja plików z pakietu trasy. Prosimy nie przerywać ani nie zamykać aplikacji.</translation>
     </message>
     <message>
         <source>Extracting and converting files from the trip kit.</source>
@@ -4808,7 +4808,7 @@ z danymi konta bankowego.
     <message>
         <location filename="../../../src/qml/items/ImportManager.qml" line="536"/>
         <source>This might overwrite some approach charts.</source>
-        <translation>Może to nadpisać niektóre wykresy podejścia.</translation>
+        <translation>Może to nadpisać niektóre mapy podejścia.</translation>
     </message>
     <message>
         <location filename="../../../src/qml/items/ImportManager.qml" line="547"/>
@@ -4929,7 +4929,7 @@ z danymi konta bankowego.
     <message>
         <location filename="../../../src/qml/pages/InfoPage.qml" line="230"/>
         <source>System Info Exported</source>
-        <translation>Informacja o systemie weksportowana</translation>
+        <translation>Informacja o systemie wyeksportowana</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/InfoPage.qml" line="238"/>
@@ -5055,7 +5055,7 @@ z danymi konta bankowego.
     <message>
         <location filename="../../../src/Librarian.cpp" line="79"/>
         <source>&lt;p&gt;This version of &lt;strong&gt;Enroute Flight Navigation&lt;/strong&gt; is outdated and will no longer receive map updates. &lt;strong&gt;Please update this app at your earliest convenience.&lt;/strong&gt;&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Ta wersja &lt;strong&gt;Enroute Flight Navigation&lt;/strong&gt; jest nieaktualna i nie będzie otrzymywała aktualizacji map. &lt;strong&gt;Proszę zaktualizować tą aplikację przy najbliższej okazji.&lt;/strong&gt;&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Ta wersja &lt;strong&gt;Enroute Flight Navigation&lt;/strong&gt; jest nieaktualna i nie będzie otrzymywała aktualizacji map. &lt;strong&gt;Proszę zaktualizować tę aplikację przy najbliższej okazji.&lt;/strong&gt;&lt;/p&gt;</translation>
     </message>
     <message>
         <source>Authors</source>
@@ -5155,12 +5155,12 @@ z danymi konta bankowego.
     <message>
         <location filename="../../../src/Librarian.cpp" line="99"/>
         <source>Tom Linz completed height density calculation. He received his PPL license in late 2024. Tom works as a development engineer for safety systems.</source>
-        <translation>Tom Linz ukończył obliczenia gęstości wg. wysokości. Otrzymał licencję PPL pod koniec 2024 r. Tom pracuje jako inżynier ds. rozwoju systemów bezpieczeństwa.</translation>
+        <translation>Tom Linz ukończył obliczanie wysokości gęstościowej. Otrzymał licencję PPL pod koniec 2024 r. Tom pracuje jako inżynier ds. rozwoju systemów bezpieczeństwa.</translation>
     </message>
     <message>
         <location filename="../../../src/Librarian.cpp" line="102"/>
         <source>Markus Marks helped to implement the side view. Based in southern Germany, Markus is an enthusiastic glider pilot software developer working in embedded systems.</source>
-        <translation>Markus Marks pomógł w realizacji widoku z boku. Mieszkający w południowych Niemczech Markus jest entuzjastycznym pilotem szybowcowym oraz progrmistą pracującym w systemach wbudowanych.</translation>
+        <translation>Markus Marks pomógł w realizacji widoku z boku. Mieszkający w południowych Niemczech Markus jest entuzjastycznym pilotem szybowcowym oraz programistą pracującym w systemach wbudowanych.</translation>
     </message>
     <message>
         <location filename="../../../src/Librarian.cpp" line="110"/>
@@ -5177,7 +5177,7 @@ z danymi konta bankowego.
 &lt;li&gt;&lt;strong&gt;German:&lt;/strong&gt; Markus Sachs. Markus flies trikes and is an enthusiastic &apos;Co&apos; on everything else that flies.&lt;/li&gt;
 </source>
         <translation>
-&lt;li&gt;&lt;strong&gt;Niemiecki:&lt;/strong&gt; Markus Sachs. Markus Markus lata trójkołowcami i jest entuzjastycznym „współpracownikiem” na każdym innym, co lata. &lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Niemiecki:&lt;/strong&gt; Markus Sachs. Markus lata motolotniami i jest entuzjastycznym „drugim pilotem” na wszystkim innym, co lata. &lt;/li&gt;
 </translation>
     </message>
     <message>
@@ -5199,7 +5199,7 @@ z danymi konta bankowego.
     <message>
         <location filename="../../../src/Librarian.cpp" line="96"/>
         <source>Christian Engelhardt implemented the OGN network connection, flight plan export and started the implementation of height density calculation. Christian is a PPL pilot in southern Germany, studied electrical engineering and works as an embedded software engineer.</source>
-        <translation>Christian Engelhardt zaimplementował połączenie sieciowe OGN, eksport planów lotu i rozpoczął implementację obliczeń gęstości wysokości. Christian jest pilotem z licencją PPL w południowych Niemczech, studiował elektrotechnikę i pracuje jako inżynier oprogramowania wbudowanego.</translation>
+        <translation>Christian Engelhardt zaimplementował połączenie sieciowe OGN, eksport planów lotu i rozpoczął implementację obliczeń wysokości gęstościowej. Christian jest pilotem z licencją PPL w południowych Niemczech, studiował elektrotechnikę i pracuje jako inżynier oprogramowania wbudowanego.</translation>
     </message>
     <message>
         <source>Markus Marks helped to implement the side view.</source>
@@ -5382,7 +5382,7 @@ z danymi konta bankowego.
     <message>
         <location filename="../../../src/Librarian.cpp" line="221"/>
         <source>The following sections list the servers that &lt;strong&gt;Enroute Flight Navigation&lt;/strong&gt; communicates with and explain the communication purposes.</source>
-        <translation>W poniższych sekcjach wymieniono serwery, z którymi komunikuje się &lt;strong&gt;Enroute Flight Nawigacja&lt;/strong&gt;, i wyjaśniono cele komunikacji.</translation>
+        <translation>W poniższych sekcjach wymieniono serwery, z którymi komunikuje się &lt;strong&gt;Enroute Flight Navigation&lt;/strong&gt;, i wyjaśniono cele komunikacji.</translation>
     </message>
     <message>
         <location filename="../../../src/Librarian.cpp" line="225"/>
@@ -5402,7 +5402,7 @@ z danymi konta bankowego.
     <message>
         <location filename="../../../src/Librarian.cpp" line="234"/>
         <source>&lt;strong&gt;Enroute Flight Navigation&lt;/strong&gt; regularly communicates with the server &lt;strong&gt;enroute-data.akaflieg-freiburg.de&lt;/strong&gt; (referred to as &lt;strong&gt;enroute-data&lt;/strong&gt;), operated by Hetzner Online GmbH on behalf of Akaflieg Freiburg.</source>
-        <translation>&lt;strong&gt;Enroute Flight Nawigacja&lt;/strong&gt; regularnie komunikuje się z serwerem &lt;strong&gt;enroute-data.akaflieg-freiburg.de&lt;/strong&gt; (określanym jako &lt;strong&gt;enroute-data&lt;/strong&gt;), obsługiwanym przez firmę Hetzner Online GmbH w imieniu Akaflieg Freiburg.</translation>
+        <translation>&lt;strong&gt;Enroute Flight Navigation&lt;/strong&gt; regularnie komunikuje się z serwerem &lt;strong&gt;enroute-data.akaflieg-freiburg.de&lt;/strong&gt; (określanym jako &lt;strong&gt;enroute-data&lt;/strong&gt;), obsługiwanym przez firmę Hetzner Online GmbH w imieniu Akaflieg Freiburg.</translation>
     </message>
     <message>
         <location filename="../../../src/Librarian.cpp" line="235"/>
@@ -5432,7 +5432,7 @@ z danymi konta bankowego.
     <message>
         <location filename="../../../src/Librarian.cpp" line="252"/>
         <source>&lt;strong&gt;Pseudonymized IP Address&lt;/strong&gt;: The last byte of your IP address is replaced with a random number, ensuring it cannot identify you.</source>
-        <translation>&lt;strong&gt;Pseudonimizowany adres IP&lt;/strong&gt;: ostatni bajt adresu IP jest zastępowany losową liczbą, dzięki czemu nie można go zidentyfikować.</translation>
+        <translation>&lt;strong&gt;Pseudonimizowany adres IP&lt;/strong&gt;: ostatni bajt adresu IP jest zastępowany losową liczbą, dzięki czemu nie może on posłużyć do zidentyfikowania Ciebie.</translation>
     </message>
     <message>
         <location filename="../../../src/Librarian.cpp" line="253"/>
@@ -5492,7 +5492,7 @@ z danymi konta bankowego.
     <message>
         <location filename="../../../src/Librarian.cpp" line="276"/>
         <source>To provide this functionality, requests are transmitted to the server &lt;strong&gt;enroute-data&lt;/strong&gt; at regular intervals and whenever new data is requested.</source>
-        <translation>Aby zapewnić tę funkcjonalność, żądania są przesyłane do serwera &lt;strong&gt;dane-enroute-data&lt;/strong&gt; w regularnych odstępach czasu oraz za każdym razem, gdy wymagane są nowe dane.</translation>
+        <translation>Aby zapewnić tę funkcjonalność, żądania są przesyłane do serwera &lt;strong&gt;enroute-data&lt;/strong&gt; w regularnych odstępach czasu oraz za każdym razem, gdy wymagane są nowe dane.</translation>
     </message>
     <message>
         <location filename="../../../src/Librarian.cpp" line="277"/>
@@ -5647,7 +5647,7 @@ z danymi konta bankowego.
     <message>
         <location filename="../../../src/Librarian.cpp" line="303"/>
         <source>Users expect web browsers to follow hyperlinks immediately but may not expect the same behavior elsewhere in the app.</source>
-        <translation>Użytkownicy oczekują, że przeglądarki internetowe będą natychmiast podążać za hiperłączami, ale nie mogą spodziewać się takiego samego zachowania w innych miejscach aplikacji.</translation>
+        <translation>Użytkownicy oczekują, że przeglądarki internetowe będą natychmiast podążać za hiperłączami, ale mogą nie spodziewać się takiego samego zachowania w innych miejscach aplikacji.</translation>
     </message>
     <message>
         <location filename="../../../src/Librarian.cpp" line="304"/>
@@ -6145,7 +6145,7 @@ z danymi konta bankowego.
   Program &lt;strong&gt;Enroute Flight Navigation&lt;/strong&gt;
   jest licencjonowany zgodnie z &lt;a
   href=&quot;https://www.gnu.org/licenses/gpl-3.0-standalone.html&quot;&gt;GNU
-  General Public License V3&lt;/a&gt; lub, zgodnie z twoium wyborem, każdą kolejną
+  General Public License V3&lt;/a&gt; lub, zgodnie z twoim wyborem, każdą kolejną
   wersją tej licencji.
 &lt;/p&gt;
 </translation>
@@ -6304,7 +6304,7 @@ Wybierz &lt;strong&gt;Biblioteka/Mapy i dane&lt;/strong&gt; aby otworzyć stron�
     <message>
         <location filename="../../../src/qml/items/MFM.qml" line="533"/>
         <source>Choose &lt;a href=&apos;xx&apos;&gt;Library/Maps and Data&lt;/a&gt; to open the map management page.</source>
-        <translation>Wybierz &lt;a href=&apos;xx&apos;&gt;Library/Maps and Data&lt;/a&gt; aby otworzyć stronę zarządzania mapami.</translation>
+        <translation>Wybierz &lt;a href=&apos;xx&apos;&gt;Biblioteka/Mapy i dane&lt;/a&gt;, aby otworzyć stronę zarządzania mapami.</translation>
     </message>
     <message>
         <location filename="../../../src/qml/items/MFM.qml" line="720"/>
@@ -6365,12 +6365,12 @@ Wybierz &lt;strong&gt;Biblioteka/Mapy i dane&lt;/strong&gt; aby otworzyć stron�
     <message>
         <location filename="../../../src/qml/pages/MapPage.qml" line="30"/>
         <source>Moving Map</source>
-        <translation>Mapa mobilna</translation>
+        <translation>Ruchoma mapa</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/MapPage.qml" line="63"/>
         <source>Approach Chart</source>
-        <translation>Wykres podejścia</translation>
+        <translation>Mapa podejścia</translation>
     </message>
 </context>
 <context>
@@ -6452,12 +6452,12 @@ Wybierz &lt;strong&gt;Biblioteka/Mapy i dane&lt;/strong&gt; aby otworzyć stron�
     <message>
         <location filename="../../../src/notam/NOTAMProvider.cpp" line="542"/>
         <source>NOTAMs not current around own position, requesting update</source>
-        <translation>Punkty NOTAM nie są aktualne w odniesieniu do własnej pozycji, zażądano aktualizacji</translation>
+        <translation>Komunikaty NOTAM nie są aktualne w odniesieniu do własnej pozycji, zażądano aktualizacji</translation>
     </message>
     <message>
         <location filename="../../../src/notam/NOTAMProvider.cpp" line="549"/>
         <source>NOTAMs not current around waypoint, requesting update</source>
-        <translation>Punkty NOTAM nie są aktualne w odniesieniu do punktu nawigacji, zażądano aktualizacji</translation>
+        <translation>Komunikaty NOTAM nie są aktualne w odniesieniu do punktu nawigacji, zażądano aktualizacji</translation>
     </message>
 </context>
 <context>
@@ -6541,7 +6541,7 @@ Wybierz &lt;strong&gt;Biblioteka/Mapy i dane&lt;/strong&gt; aby otworzyć stron�
         <location filename="../../../src/navigation/Clock.cpp" line="89"/>
         <location filename="../../../src/navigation/Clock.cpp" line="134"/>
         <source>in %1</source>
-        <translation>w %1</translation>
+        <translation>za %1</translation>
     </message>
     <message>
         <location filename="../../../src/navigation/Clock.cpp" line="152"/>
@@ -6626,7 +6626,7 @@ Wybierz &lt;strong&gt;Biblioteka/Mapy i dane&lt;/strong&gt; aby otworzyć stron�
     <message>
         <location filename="../../../src/navigation/FlightRoute.cpp" line="170"/>
         <source>&lt;p&gt;&lt;font color=&apos;red&apos;&gt;Computation incomplete. %1&lt;/font&gt;&lt;/p&gt;</source>
-        <translation>&lt;p&gt;&lt;font color=&apos;red&apos;&gt;Obliczenia skończone. %1&lt;/font&gt;&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;&lt;font color=&apos;red&apos;&gt;Obliczenia niekompletne. %1&lt;/font&gt;&lt;/p&gt;</translation>
     </message>
     <message>
         <location filename="../../../src/navigation/FlightRoute.cpp" line="548"/>
@@ -6930,9 +6930,9 @@ can get.&lt;/p&gt;
 &lt;h3&gt; Weź udział w rozwoju &lt;/h3&gt;
 
 &lt;p&gt; Mamy wielkie plany dla &lt;strong&gt; Enroute Flight
-Navigation &lt;/strong&gt;, sprawdź nasz
-projekt &lt;a href=&apos;https://github.com/Akaflieg-Freiburg/enroute/projects&apos;&gt;
-na GitHub &lt;/a&gt;, aby zobaczyć, co się dzieje. &lt;/p&gt;
+Navigation &lt;/strong&gt;, sprawdź naszą
+listę projektów &lt;a href=&apos;https://github.com/Akaflieg-Freiburg/enroute/projects&apos;&gt;
+na GitHub &lt;/a&gt;, aby zobaczyć, co planujemy. &lt;/p&gt;
 
 &lt;h3&gt; Przetłumacz &lt;/h3&gt;
 
@@ -6944,10 +6944,9 @@ wymagana. &lt;/p&gt;
 
 &lt;h3&gt; Dołącz do rozwoju &lt;/h3&gt;
 
-&lt;p&gt; Jeśli biegle posługujesz się językiem C ++ i chcesz pomóc
+&lt;p&gt; Jeśli biegle posługujesz się językiem C++ i chcesz pomóc
 z programowaniem, skontaktuj się z nami przez
-otwarcie zgłoszenia na GitHub. My też walczymy z zarządzaniem 
-energią na Androidzie i bylibyśmy wdzięczni za każdą pomoc,
+otwarcie zgłoszenia na GitHub. Jesteśmy wdzięczni za każdą pomoc,
 którą możemy otrzymać. &lt;/p&gt;
 </translation>
     </message>
@@ -7021,7 +7020,7 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
     <message>
         <location filename="../../../src/qml/dialogs/PasswordDialog.qml" line="42"/>
         <source>Enter the password for the traffic data receiver in the WiFi network &lt;strong&gt;%1&lt;/strong&gt;.</source>
-        <translation>Wprowadź hasło dla odbiornika ruchu lotniczego w sieci WiFI &lt;strong&gt;%1&lt;/strong&gt;.</translation>
+        <translation>Wprowadź hasło dla odbiornika ruchu lotniczego w sieci WiFi &lt;strong&gt;%1&lt;/strong&gt;.</translation>
     </message>
     <message>
         <location filename="../../../src/qml/dialogs/PasswordDialog.qml" line="34"/>
@@ -7044,7 +7043,7 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
     <message>
         <location filename="../../../src/qml/dialogs/PasswordStorageDialog.qml" line="38"/>
         <source>&lt;p&gt;&lt;strong&gt;Enroute Flight Navigation&lt;/strong&gt; is now connected to the traffic data receiver in the WiFi network &lt;strong&gt;%1&lt;/strong&gt;.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;&lt;strong&gt;Enroute Flight Navigation&lt;/strong&gt; jest teraz połączony do odbiornika ruchu lotniczego w sieci WiFi &lt;strong&gt;%1&lt;/strong&gt;.&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;&lt;strong&gt;Enroute Flight Navigation&lt;/strong&gt; jest teraz połączony z odbiornikiem ruchu lotniczego w sieci WiFi &lt;strong&gt;%1&lt;/strong&gt;.&lt;/p&gt;</translation>
     </message>
     <message>
         <location filename="../../../src/qml/dialogs/PasswordStorageDialog.qml" line="39"/>
@@ -7082,7 +7081,7 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
     <message>
         <location filename="../../../src/platform/FileExchange_Android.cpp" line="134"/>
         <source>Unable to open the system file dialog.</source>
-        <translation>Nie można otworzyć okna dialogowego plików systemowych.</translation>
+        <translation>Nie można otworzyć systemowego okna dialogowego plików.</translation>
     </message>
     <message>
         <location filename="../../../src/platform/FileExchange_Linux.cpp" line="45"/>
@@ -7319,7 +7318,7 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
     <message>
         <location filename="../../../src/qml/pages/Positioning.qml" line="198"/>
         <source>Magnetic Variation</source>
-        <translation>Wariacja magnetyczna</translation>
+        <translation>Deklinacja magnetyczna</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/Positioning.qml" line="135"/>
@@ -7371,7 +7370,7 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
     <message>
         <location filename="../../../src/qml/pages/Positioning.qml" line="169"/>
         <source>&lt;strong&gt;Warning:&lt;/strong&gt; Vertical airspace limits are defined in terms of barometric altitude. Depending on weather, true altitude and barometric altitude may differ substantially. &lt;strong&gt;Never use true altitude to judge the vertical distance from your aircraft to an airspace boundary.&lt;/strong&gt;</source>
-        <translation>&lt;strong&gt;Ostrzeżenie:&lt;/strong&gt; Pionowe limty przestrzeni powietrznej są zdefiniowanie względem wysokości barometrycznej. Zależnie od pogody, prawdziwa wysokość i wysokość barometryczna mogą się znacznie różnić. &lt;strong&gt;Nigdy nie używaj prawdziwej wysokości do oceny pionowej odległości twojego samolotu do granicy przestrzeni powietrznej.&lt;/strong&gt;</translation>
+        <translation>&lt;strong&gt;Ostrzeżenie:&lt;/strong&gt; Pionowe limity przestrzeni powietrznej są zdefiniowane względem wysokości barometrycznej. Zależnie od pogody, prawdziwa wysokość i wysokość barometryczna mogą się znacznie różnić. &lt;strong&gt;Nigdy nie używaj prawdziwej wysokości do oceny pionowej odległości twojego samolotu od granicy przestrzeni powietrznej.&lt;/strong&gt;</translation>
     </message>
     <message>
         <source>Absolute Altitude</source>
@@ -7402,7 +7401,7 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
     <message>
         <location filename="../../../src/positioning/PositionInfoSource_Satellite.cpp" line="36"/>
         <source>Built-in receiver/%1</source>
-        <translation>Wybudowany odbiornik/%1</translation>
+        <translation>Wbudowany odbiornik/%1</translation>
     </message>
     <message>
         <location filename="../../../src/positioning/PositionInfoSource_Satellite.cpp" line="42"/>
@@ -7459,7 +7458,7 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
         <location filename="../../../src/positioning/PositionProvider.cpp" line="248"/>
         <location filename="../../../src/positioning/PositionProvider.cpp" line="250"/>
         <source>Not receiving position information</source>
-        <translation>Nie odbieranie informacji o pozycji</translation>
+        <translation>Brak odbioru informacji o pozycji</translation>
     </message>
     <message>
         <location filename="../../../src/positioning/PositionProvider.cpp" line="250"/>
@@ -7860,7 +7859,7 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
         <location filename="../../../src/fileFormats/TripKit.cpp" line="173"/>
         <source>The trip kit does not contain any charts.</source>
         <comment>FileFormats::TripKit</comment>
-        <translation>Pakiet trasy nie zawiera żadnych diagramów.</translation>
+        <translation>Pakiet trasy nie zawiera żadnych map.</translation>
     </message>
     <message>
         <location filename="../../../src/fileFormats/TripKit.cpp" line="203"/>
@@ -8131,13 +8130,13 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
         <location filename="../../../src/fileFormats/TIFF.cpp" line="133"/>
         <source>Found invalid TIFF file data.</source>
         <comment>FileFormats::TIFF</comment>
-        <translation>Znaleziono nipoprawne dane pliku TIFF.</translation>
+        <translation>Znaleziono niepoprawne dane pliku TIFF.</translation>
     </message>
     <message>
         <location filename="../../../src/fileFormats/TIFF.cpp" line="141"/>
         <source>BigTIFF files are not supported.</source>
         <comment>FileFormats::TIFF</comment>
-        <translation>Duże pliki TIFF nie są wspierane.</translation>
+        <translation>Pliki BigTIFF nie są wspierane.</translation>
     </message>
     <message>
         <location filename="../../../src/fileFormats/TIFF.cpp" line="145"/>
@@ -8341,7 +8340,7 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
         <location filename="../../../src/traffic/ConnectionInfo.cpp" line="164"/>
         <source>Open Glider Network Connection</source>
         <comment>Traffic::ConnectionInfo</comment>
-        <translation>Otwórz połączenie do Glider Network</translation>
+        <translation>Połączenie z Open Glider Network</translation>
     </message>
     <message>
         <source>OGN glidernet.org APRS-IS connection</source>
@@ -8756,12 +8755,12 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
     <message>
         <location filename="../../../src/qml/dialogs/RenameVACDialog.qml" line="33"/>
         <source>Rename Approach Chart</source>
-        <translation>Zmień nazwę wykresu podejścia</translation>
+        <translation>Zmień nazwę mapy podejścia</translation>
     </message>
     <message>
         <location filename="../../../src/qml/dialogs/RenameVACDialog.qml" line="43"/>
         <source>Enter new name for the approach chart &lt;strong&gt;%1&lt;/strong&gt;.</source>
-        <translation>Wprowadź nową nazwę dla wykresu podejścia &lt;strong&gt;%1&lt;/strong&gt;.</translation>
+        <translation>Wprowadź nową nazwę dla mapy podejścia &lt;strong&gt;%1&lt;/strong&gt;.</translation>
     </message>
     <message>
         <location filename="../../../src/qml/dialogs/RenameVACDialog.qml" line="69"/>
@@ -8885,7 +8884,7 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
     <message>
         <location filename="../../../src/qml/pages/SettingsPage.qml" line="110"/>
         <source>Moving Map</source>
-        <translation>Mapa mobilna</translation>
+        <translation>Ruchoma mapa</translation>
     </message>
     <message>
         <source>Hide Airspaces ≥ FL100</source>
@@ -9027,7 +9026,7 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
     <message>
         <location filename="../../../src/qml/pages/SettingsPage.qml" line="239"/>
         <source>&lt;strong&gt;Enroute Flight Navigation&lt;/strong&gt; is therefore able to read notification texts in addition to showing them on the screen.</source>
-        <translation>&lt;strong&gt;Enroute Flight Navigation&lt;/strong&gt; w takim przypadku umożiwia odczytanie powiadomień tekstowych dodatkowo do pokazywania ich na ekranie.</translation>
+        <translation>&lt;strong&gt;Enroute Flight Navigation&lt;/strong&gt; w takim przypadku umożliwia odczytanie powiadomień tekstowych dodatkowo do pokazywania ich na ekranie.</translation>
     </message>
     <message>
         <source>Since we expect that not everybody likes this feature, his button allows switching voice notification on and off.</source>
@@ -9065,7 +9064,7 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
     <message>
         <location filename="../../../src/qml/pages/SettingsPage.qml" line="395"/>
         <source>Connect to a traffic receiver…</source>
-        <translation>Połącz do odbiornika ruchu lotniczego...</translation>
+        <translation>Połącz z odbiornikiem ruchu lotniczego...</translation>
     </message>
     <message>
         <source>Connect to the SafeSky app…</source>
@@ -9074,12 +9073,12 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
     <message>
         <location filename="../../../src/qml/pages/SettingsPage.qml" line="406"/>
         <source>Connect to a flight simulator…</source>
-        <translation>Połącz do symulatora lotu...</translation>
+        <translation>Połącz z symulatorem lotu...</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/SettingsPage.qml" line="432"/>
         <source>Clear Password Storage?</source>
-        <translation>Czy wyczyść magazyn haseł?</translation>
+        <translation>Wyczyścić magazyn haseł?</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/SettingsPage.qml" line="453"/>
@@ -9159,7 +9158,7 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
     <message>
         <location filename="../../../src/qml/pages/SettingsPage.qml" line="708"/>
         <source>Warning • Navigation</source>
-        <translation>Otrzeżenia • Nawigacja</translation>
+        <translation>Ostrzeżenia • Nawigacja</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/SettingsPage.qml" line="714"/>
@@ -9265,7 +9264,7 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
     <message>
         <location filename="../../../src/qml/pages/SettingsPage.qml" line="309"/>
         <source>Enroute Flight Navigation can either use the built-in satnav receiver of your device or a connected traffic receiver as a primary position data source. This setting is essential if your device has reception problems or if you use Enroute Flight Navigation together with a flight simulator.</source>
-        <translation>Enroute Flight Navigation może używać wbudowanego odbiornika satelitarnego urządzenia lub podłączonego odbiornika komunikatów lotu jako głównego źródła danych o położeniu. To ustawienie jest istotne, jeśli Twoje urządzenie ma problemy z odbiorem lub jeśli używasz Enroute Flight Navigation razem z symulatorem lotu.</translation>
+        <translation>Enroute Flight Navigation może używać wbudowanego odbiornika satelitarnego urządzenia lub podłączonego odbiornika ruchu lotniczego jako głównego źródła danych o położeniu. To ustawienie jest istotne, jeśli Twoje urządzenie ma problemy z odbiorem lub jeśli używasz Enroute Flight Navigation razem z symulatorem lotu.</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/SettingsPage.qml" line="310"/>
@@ -9275,7 +9274,7 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
     <message>
         <location filename="../../../src/qml/pages/SettingsPage.qml" line="311"/>
         <source>If you use Enroute Flight Navigation together with a flight simulator, you must choose the traffic receiver as a primary position data source. Flight simulators broadcast position information of simulated aircraft via Wi-Fi, using the same protocol that a traffic data receiver would use in a real plane. As long as the built-in satnav receiver is selected, all position information provided by your flight simulator is ignored.</source>
-        <translation>Jeśli używasz Enroute Flight Navigation wraz z symulatorem lotu, musisz wybrać odbiornik danych o ruchu drogowym jako podstawowe źródło danych o pozycji. Symulatory lotu przesyłają informacje o pozycji symulowanego samolotu przez Wi-Fi, używając tego samego protokołu, którego używałby odbiornik danych o ruchu lotniczym w prawdziwym samolocie. Dopóki wybrany jest wbudowany odbiornik nawigacji satelitarnej, wszystkie informacje o położeniu dostarczane przez symulator lotu są ignorowane.</translation>
+        <translation>Jeśli używasz Enroute Flight Navigation wraz z symulatorem lotu, musisz wybrać odbiornik danych o ruchu lotniczym jako podstawowe źródło danych o pozycji. Symulatory lotu przesyłają informacje o pozycji symulowanego samolotu przez Wi-Fi, używając tego samego protokołu, którego używałby odbiornik danych o ruchu lotniczym w prawdziwym samolocie. Dopóki wybrany jest wbudowany odbiornik nawigacji satelitarnej, wszystkie informacje o położeniu dostarczane przez symulator lotu są ignorowane.</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/SettingsPage.qml" line="218"/>
@@ -9513,7 +9512,7 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
     <message>
         <location filename="../../../src/traffic/TrafficDataProvider.cpp" line="701"/>
         <source>Receiving heartbeat.</source>
-        <translation>Odbieranie odświeżenia.</translation>
+        <translation>Odbieranie sygnału pulsu.</translation>
     </message>
     <message>
         <location filename="../../../src/traffic/TrafficDataProvider.cpp" line="705"/>
@@ -9640,7 +9639,7 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
     <message>
         <location filename="../../../src/traffic/TrafficDataSource_Abstract_FLARM.cpp" line="633"/>
         <source>Transponder receiver Mode-C/S/ADS-B unserviceable</source>
-        <translation>Niedostępny tryb odbioru transpondera C/S/ADS-B</translation>
+        <translation>Odbiornik transpondera Mode-C/S/ADS-B niesprawny</translation>
     </message>
     <message>
         <location filename="../../../src/traffic/TrafficDataSource_Abstract_FLARM.cpp" line="641"/>
@@ -9655,7 +9654,7 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
     <message>
         <location filename="../../../src/traffic/TrafficDataSource_Abstract_FLARM.cpp" line="649"/>
         <source>Configuration of GPS module</source>
-        <translation>Kofiguracja modułu GPS</translation>
+        <translation>Konfiguracja modułu GPS</translation>
     </message>
     <message>
         <location filename="../../../src/traffic/TrafficDataSource_Abstract_FLARM.cpp" line="653"/>
@@ -9720,7 +9719,7 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
     <message>
         <location filename="../../../src/traffic/TrafficDataSource_Abstract_FLARM.cpp" line="701"/>
         <source>Configuration error, e.g. while reading flarmcfg.txt from SD/USB.</source>
-        <translation>Błąd konfiguracji, np. podczas odczytu pliku flarm.cfg z SD/USB.</translation>
+        <translation>Błąd konfiguracji, np. podczas odczytu pliku flarmcfg.txt z SD/USB.</translation>
     </message>
     <message>
         <location filename="../../../src/traffic/TrafficDataSource_Abstract_FLARM.cpp" line="705"/>
@@ -9730,27 +9729,27 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
     <message>
         <location filename="../../../src/traffic/TrafficDataSource_Abstract_FLARM.cpp" line="709"/>
         <source>Invalid IGC feature license</source>
-        <translation>Nieprawidłowa licencja własności IGC</translation>
+        <translation>Nieprawidłowa licencja funkcji IGC</translation>
     </message>
     <message>
         <location filename="../../../src/traffic/TrafficDataSource_Abstract_FLARM.cpp" line="713"/>
         <source>Invalid AUD feature license</source>
-        <translation>Nieprawidłowa licencja własności AUD</translation>
+        <translation>Nieprawidłowa licencja funkcji AUD</translation>
     </message>
     <message>
         <location filename="../../../src/traffic/TrafficDataSource_Abstract_FLARM.cpp" line="717"/>
         <source>Invalid ENL feature license</source>
-        <translation>Nieprawidłowa licencja własności ENL</translation>
+        <translation>Nieprawidłowa licencja funkcji ENL</translation>
     </message>
     <message>
         <location filename="../../../src/traffic/TrafficDataSource_Abstract_FLARM.cpp" line="721"/>
         <source>Invalid RFB feature license</source>
-        <translation>Nieprawidłowa licencja własności RFB</translation>
+        <translation>Nieprawidłowa licencja funkcji RFB</translation>
     </message>
     <message>
         <location filename="../../../src/traffic/TrafficDataSource_Abstract_FLARM.cpp" line="725"/>
         <source>Invalid TIS feature license</source>
-        <translation>Nieprawidłowa licencja własności TIS</translation>
+        <translation>Nieprawidłowa licencja funkcji TIS</translation>
     </message>
     <message>
         <location filename="../../../src/traffic/TrafficDataSource_Abstract_FLARM.cpp" line="729"/>
@@ -9786,7 +9785,7 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
     <message>
         <location filename="../../../src/traffic/TrafficDataSource_Abstract_FLARM.cpp" line="792"/>
         <source>Under- or Overvoltage</source>
-        <translation>Zubt małe lub duże napięcie</translation>
+        <translation>Zbyt małe lub duże napięcie</translation>
     </message>
     <message>
         <location filename="../../../src/traffic/TrafficDataSource_Abstract_GDL90.cpp" line="281"/>
@@ -9839,7 +9838,7 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
     <message>
         <location filename="../../../src/traffic/TrafficDataSource_AbstractSocket.cpp" line="64"/>
         <source>An error occurred with the network.</source>
-        <translation>Wstąpił błąd sieci.</translation>
+        <translation>Wystąpił błąd sieci.</translation>
     </message>
     <message>
         <location filename="../../../src/traffic/TrafficDataSource_AbstractSocket.cpp" line="67"/>
@@ -9874,7 +9873,7 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
     <message>
         <location filename="../../../src/traffic/TrafficDataSource_AbstractSocket.cpp" line="85"/>
         <source>Could not contact the proxy server because the connection to that server was denied.</source>
-        <translation>Nie można połączyć się do serwera proxy, gdyż połączenie zostało odrzucone.</translation>
+        <translation>Nie można połączyć się z serwerem proxy, gdyż połączenie zostało odrzucone.</translation>
     </message>
     <message>
         <location filename="../../../src/traffic/TrafficDataSource_AbstractSocket.cpp" line="88"/>
@@ -9889,7 +9888,7 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
     <message>
         <location filename="../../../src/traffic/TrafficDataSource_AbstractSocket.cpp" line="94"/>
         <source>The proxy address set with setProxy() (or the application proxy) was not found.</source>
-        <translation>Adres proxy ustawiony przez setProxy() (lub przez proxy aplikacj) nie został znaleziony.</translation>
+        <translation>Adres proxy ustawiony przez setProxy() (lub przez proxy aplikacji) nie został znaleziony.</translation>
     </message>
     <message>
         <location filename="../../../src/traffic/TrafficDataSource_AbstractSocket.cpp" line="97"/>
@@ -9899,7 +9898,7 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
     <message>
         <location filename="../../../src/traffic/TrafficDataSource_AbstractSocket.cpp" line="100"/>
         <source>An operation was attempted while the socket was in a state that did not permit it.</source>
-        <translation>Próbowano wykonać operację podczas gdy socket był w stanie, w którym nie pozwalał na to.</translation>
+        <translation>Próbowano wykonać operację podczas gdy socket był w stanie, który na to nie pozwalał.</translation>
     </message>
     <message>
         <location filename="../../../src/traffic/TrafficDataSource_AbstractSocket.cpp" line="103"/>
@@ -9973,7 +9972,7 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
     <message>
         <location filename="../../../src/traffic/TrafficDataSource_BluetoothClassic.cpp" line="101"/>
         <source>No error.</source>
-        <translation>Żaden błąd.</translation>
+        <translation>Brak błędu.</translation>
     </message>
     <message>
         <location filename="../../../src/traffic/TrafficDataSource_BluetoothClassic.cpp" line="104"/>
@@ -9998,7 +9997,7 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
     <message>
         <location filename="../../../src/traffic/TrafficDataSource_BluetoothClassic.cpp" line="116"/>
         <source>An operation was attempted while the socket was in a state that did not permit it.</source>
-        <translation>Próbowano wykonać operację podczas gdy socket był w stanie, w którym nie pozwalał na to.</translation>
+        <translation>Próbowano wykonać operację podczas gdy socket był w stanie, który na to nie pozwalał.</translation>
     </message>
     <message>
         <location filename="../../../src/traffic/TrafficDataSource_BluetoothClassic.cpp" line="119"/>
@@ -10332,7 +10331,7 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
     <message>
         <location filename="../../../src/traffic/TrafficDataSource_File.cpp" line="201"/>
         <source>The position in the file could not be changed.</source>
-        <translation>Położenie pliku nie może być zmienione.</translation>
+        <translation>Pozycja w pliku nie może być zmieniona.</translation>
     </message>
     <message>
         <location filename="../../../src/traffic/TrafficDataSource_File.cpp" line="204"/>
@@ -10364,7 +10363,7 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
     <message>
         <location filename="../../../src/traffic/TrafficDataSource_Ogn.h" line="118"/>
         <source>Open Glider Network-Connection</source>
-        <translation>Otwórz połączenie Glider Network</translation>
+        <translation>Połączenie z Open Glider Network</translation>
     </message>
 </context>
 <context>
@@ -10433,7 +10432,7 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
     <message>
         <location filename="../../../src/traffic/TrafficDataSource_SerialPort.cpp" line="242"/>
         <source>Device operation unsupported or prohibited by the operating system.</source>
-        <translation>Działanie urządzenia nie jest obsługiwane lub zabronione przez system operacyjny.</translation>
+        <translation>Działanie urządzenia nie jest obsługiwane lub jest zabronione przez system operacyjny.</translation>
     </message>
     <message>
         <location filename="../../../src/traffic/TrafficDataSource_SerialPort.cpp" line="245"/>
@@ -10505,7 +10504,7 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
     <message>
         <location filename="../../../src/traffic/TrafficFactor_Abstract.cpp" line="90"/>
         <source>Airship</source>
-        <translation>Statek powietrzny</translation>
+        <translation>Sterowiec</translation>
     </message>
     <message>
         <location filename="../../../src/traffic/TrafficFactor_Abstract.cpp" line="92"/>
@@ -10588,7 +10587,7 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
     <message>
         <location filename="../../../src/traffic/TrafficFactor_DistanceOnly.cpp" line="48"/>
         <source>Airship</source>
-        <translation>Statek powietrzny</translation>
+        <translation>Sterowiec</translation>
     </message>
     <message>
         <location filename="../../../src/traffic/TrafficFactor_DistanceOnly.cpp" line="51"/>
@@ -10660,7 +10659,7 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
     <message>
         <location filename="../../../src/traffic/TrafficFactor_WithPosition.cpp" line="151"/>
         <source>Airship</source>
-        <translation>Statek powietrzny</translation>
+        <translation>Sterowiec</translation>
     </message>
     <message>
         <source>Balloon</source>
@@ -10729,12 +10728,12 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
     <message>
         <location filename="../../../src/traffic/Warning.cpp" line="125"/>
         <source>Traffic advisory</source>
-        <translation>Zalecenie ruchu lotniczego</translation>
+        <translation>Informacja o ruchu lotniczym</translation>
     </message>
     <message>
         <location filename="../../../src/traffic/Warning.cpp" line="132"/>
         <source>%1 position</source>
-        <translation>%1 pozycja</translation>
+        <translation>pozycja %1</translation>
     </message>
     <message>
         <location filename="../../../src/traffic/Warning.cpp" line="142"/>
@@ -10809,7 +10808,7 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
         <location filename="../../../src/qml/pages/TrafficReceiver.qml" line="216"/>
         <location filename="../../../src/qml/pages/TrafficReceiver.qml" line="225"/>
         <source>Traffic Data Receiver Status</source>
-        <translation>Status odbiornika danych lotniczych</translation>
+        <translation>Status odbiornika danych o ruchu lotniczym</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/TrafficReceiver.qml" line="227"/>
@@ -10886,7 +10885,7 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
     <message>
         <location filename="../../../src/qml/pages/TrafficReceiver.qml" line="406"/>
         <source>&lt;strong&gt;Warning:&lt;/strong&gt; Vertical airspace limits are defined in terms of barometric altitude. Depending on weather, true altitude and barometric altitude may differ substantially. &lt;strong&gt;Never use true altitude to judge the vertical distance from your aircraft to an airspace boundary.&lt;/strong&gt;</source>
-        <translation>&lt;strong&gt;Ostrzeżenie:&lt;/strong&gt; Pionowe limty przestrzeni powietrznej są zdefiniowanie względem wysokości barometrycznej. Zależnie od pogody, prawdziwa wysokość i wysokość barometryczna mogą się znacznie różnić. &lt;strong&gt;Nigdy nie używaj prawdziwej wysokości do oceny pionowej odległości twojego samolotu do granicy przestrzeni powietrznej.&lt;/strong&gt;</translation>
+        <translation>&lt;strong&gt;Ostrzeżenie:&lt;/strong&gt; Pionowe limity przestrzeni powietrznej są zdefiniowane względem wysokości barometrycznej. Zależnie od pogody, prawdziwa wysokość i wysokość barometryczna mogą się znacznie różnić. &lt;strong&gt;Nigdy nie używaj prawdziwej wysokości do oceny pionowej odległości twojego samolotu od granicy przestrzeni powietrznej.&lt;/strong&gt;</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/TrafficReceiver.qml" line="437"/>
@@ -10908,7 +10907,7 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
     <message>
         <location filename="../../../src/qml/pages/TrafficReceiver.qml" line="477"/>
         <source>This section shows the pressure altitude reported by the traffic data receiver.</source>
-        <translation>W tej sekcji wyświetlana jest wysokość ciśnieniowa podawana przez odbiornik danych o ruchu drogowym.</translation>
+        <translation>W tej sekcji wyświetlana jest wysokość ciśnieniowa podawana przez odbiornik danych o ruchu lotniczym.</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/TrafficReceiver.qml" line="479"/>
@@ -10934,7 +10933,7 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
     <message>
         <location filename="../../../src/qml/pages/TrafficReceiver.qml" line="520"/>
         <source>Traffic opponents are classified as &apos;Relevant Traffic&apos; and &apos;Irrelevant Traffic&apos;.</source>
-        <translation>Konkurenci w ruchu dzielą się na „Ruch istotny” i „Ruch nieistotny”.</translation>
+        <translation>Inne statki powietrzne dzielą się na „Istotny ruch” i „Nieistotny ruch”.</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/TrafficReceiver.qml" line="521"/>
@@ -10968,7 +10967,7 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
     <message>
         <location filename="../../../src/qml/pages/TrafficReceiver.qml" line="640"/>
         <source>Configure Data Connections</source>
-        <translation>Skonfiguruj dane połączeń</translation>
+        <translation>Skonfiguruj połączenia danych</translation>
     </message>
     <message>
         <source>Connect</source>
@@ -10982,7 +10981,7 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
     <message>
         <location filename="../../../src/qml/pages/TrafficReceiver.qml" line="579"/>
         <source>Connect to a traffic receiver…</source>
-        <translation>Połącz do odbiornika ruchu lotniczego...</translation>
+        <translation>Połącz z odbiornikiem ruchu lotniczego...</translation>
     </message>
     <message>
         <source>Connect to the SafeSky app…</source>
@@ -10991,7 +10990,7 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
     <message>
         <location filename="../../../src/qml/pages/TrafficReceiver.qml" line="591"/>
         <source>Connect to a flight simulator…</source>
-        <translation>Połącz do symulatora lotu...</translation>
+        <translation>Połącz z symulatorem lotu...</translation>
     </message>
     <message>
         <source>How to connect your traffic receiver…</source>
@@ -11086,7 +11085,7 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
     <message>
         <location filename="../../../src/units/Angle.cpp" line="39"/>
         <source>%1 o&apos;clock</source>
-        <translation>%1 zgodnie z zegarem</translation>
+        <translation>godzina %1</translation>
     </message>
 </context>
 <context>
@@ -11114,7 +11113,7 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
         <location filename="../../../src/qml/pages/VAC.qml" line="35"/>
         <location filename="../../../src/qml/pages/VAC.qml" line="176"/>
         <source>Visual Approach Charts</source>
-        <translation>Wykresy podejścia wizualnego</translation>
+        <translation>Mapy podejścia z widocznością</translation>
     </message>
     <message>
         <source>Filter by Name</source>
@@ -11128,12 +11127,12 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
     <message>
         <location filename="../../../src/qml/pages/VAC.qml" line="164"/>
         <source>There are no approach charts installed. The &lt;a href=&apos;x&apos;&gt;manual&lt;/a&gt; explains how to install and use them.</source>
-        <translation>Nie ma zainstalowanych map podejścia. &lt;a href=&apos;x&apos;&gt;podręcznik&lt;/a&gt; wyjaśnia, jak je zainstalować i używać.</translation>
+        <translation>Nie ma zainstalowanych map podejścia. &lt;a href=&apos;x&apos;&gt;Podręcznik&lt;/a&gt; wyjaśnia, jak je zainstalować i jak ich używać.</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/VAC.qml" line="165"/>
         <source>&lt;h3&gt;Sorry!&lt;/h3&gt;&lt;p&gt;No approach charts match your filter.&lt;/p&gt;</source>
-        <translation>&lt;h3&gt;Przepraszamy!&lt;/h3&gt;&lt;p&gt;Brak wykresów podejścia odpowiadających kryteriom.&lt;/p&gt;</translation>
+        <translation>&lt;h3&gt;Przepraszamy!&lt;/h3&gt;&lt;p&gt;Brak map podejścia odpowiadających kryteriom.&lt;/p&gt;</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/VAC.qml" line="177"/>
@@ -11408,7 +11407,7 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
     <message>
         <location filename="../../../src/qml/dialogs/WaypointEditor.qml" line="332"/>
         <source>Elevation</source>
-        <translation>Wznoszenie</translation>
+        <translation>Wysokość n.p.m.</translation>
     </message>
     <message>
         <location filename="../../../src/qml/dialogs/WaypointEditor.qml" line="369"/>
@@ -11424,7 +11423,7 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
         <location filename="../../../src/qml/dialogs/WaypointEditor.qml" line="268"/>
         <location filename="../../../src/qml/dialogs/WaypointEditor.qml" line="281"/>
         <source>Elevation Unit</source>
-        <translation>Jednostka wznoszenia</translation>
+        <translation>Jednostka wysokości</translation>
     </message>
     <message>
         <location filename="../../../src/qml/dialogs/WaypointEditor.qml" line="347"/>
@@ -11436,7 +11435,7 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
         <location filename="../../../src/qml/dialogs/WaypointEditor.qml" line="304"/>
         <location filename="../../../src/qml/dialogs/WaypointEditor.qml" line="357"/>
         <source>Feet</source>
-        <translation>StopyStopy</translation>
+        <translation>Stopy</translation>
     </message>
     <message>
         <location filename="../../../src/qml/dialogs/WaypointEditor.qml" line="266"/>
@@ -11719,7 +11718,7 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
         <location filename="../../../src/qml/pages/WaypointLibraryPage.qml" line="178"/>
         <location filename="../../../src/qml/pages/WaypointLibraryPage.qml" line="201"/>
         <source>Waypoint library shared</source>
-        <translation>Biblioteka punktów podzielona</translation>
+        <translation>Biblioteka punktów udostępniona</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/WaypointLibraryPage.qml" line="180"/>
@@ -11963,7 +11962,7 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="2015"/>
         <source>showers</source>
-        <translation>lekki deszcz</translation>
+        <translation>przelotne opady</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="535"/>
@@ -11994,7 +11993,7 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="2021"/>
         <source>freezing</source>
-        <translation>mroźnie</translation>
+        <translation>marznący</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="2040"/>
@@ -12034,7 +12033,7 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="2068"/>
         <source>snow grains</source>
-        <translation>krupy śniegu</translation>
+        <translation>śnieg ziarnisty</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="911"/>
@@ -12100,7 +12099,7 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="76"/>
         <source>Cloud cover %1/8, %2, base height %3</source>
-        <translation>Pokrywa chmur %1/8, %2, wysokość bazowa %3</translation>
+        <translation>Pokrywa chmur %1/8, %2, wysokość podstawy %3</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="81"/>
@@ -12125,7 +12124,7 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="118"/>
         <source>overhead</source>
-        <translation>napowietrzny</translation>
+        <translation>nad stacją</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="121"/>
@@ -12205,7 +12204,7 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="530"/>
         <source>shower</source>
-        <translation>przelotny deszcz</translation>
+        <translation>przelotny opad</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="544"/>
@@ -12285,7 +12284,7 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="668"/>
         <source>true east</source>
-        <translation>rzeczywista wschód</translation>
+        <translation>rzeczywisty wschód</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="671"/>
@@ -12325,12 +12324,12 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="712"/>
         <source>Broken clouds</source>
-        <translation>Rozerwane chmury</translation>
+        <translation>Duże zachmurzenie</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="715"/>
         <source>Overcast clouds</source>
-        <translation>Zachmurzone</translation>
+        <translation>Całkowite zachmurzenie</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="718"/>
@@ -12345,12 +12344,12 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="724"/>
         <source>Scattered -- broken clouds</source>
-        <translation>Rozproszone - przerwane chmury</translation>
+        <translation>Rozproszone chmury -- duże zachmurzenie</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="727"/>
         <source>Broken -- overcast clouds</source>
-        <translation>Przerwane - zachmurzenie</translation>
+        <translation>Duże -- całkowite zachmurzenie</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="860"/>
@@ -12469,7 +12468,7 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
         <location filename="../../../src/weather/Decoder.cpp" line="935"/>
         <location filename="../../../src/weather/Decoder.cpp" line="2104"/>
         <source>haze</source>
-        <translation>mgła</translation>
+        <translation>zmętnienie</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="1390"/>
@@ -12479,37 +12478,37 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="1765"/>
         <source>low drifting snow</source>
-        <translation>nisko sypiący śnieg</translation>
+        <translation>niska zamieć śnieżna</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="1768"/>
         <source>low drifting snow in the vicinity</source>
-        <translation>nisko sypiący śnieg w pobliżu</translation>
+        <translation>niska zamieć śnieżna w pobliżu</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="1771"/>
         <source>light low drifting snow</source>
-        <translation>lekki, słaby śnieg,</translation>
+        <translation>lekka niska zamieć śnieżna</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="1774"/>
         <source>moderate low drifting snow</source>
-        <translation>umiarkowanie słaby niski śnieg</translation>
+        <translation>umiarkowana niska zamieć śnieżna</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="1777"/>
         <source>heavy low drifting snow</source>
-        <translation>ciężki, lekko przenaszalny śnieg</translation>
+        <translation>silna niska zamieć śnieżna</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="1780"/>
         <source>recent low drifting snow</source>
-        <translation>niedawne niskie opady śniegu</translation>
+        <translation>niedawna niska zamieć śnieżna</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="1819"/>
         <source>snow showers</source>
-        <translation>opady śniegu</translation>
+        <translation>przelotne opady śniegu</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="1822"/>
@@ -12519,7 +12518,7 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="2107"/>
         <source>spray</source>
-        <translation>spray</translation>
+        <translation>pył wodny</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="2110"/>
@@ -12640,7 +12639,7 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="1591"/>
         <source>recent rain showers</source>
-        <translation>ostatnie ulewy</translation>
+        <translation>niedawne przelotne opady deszczu</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="1690"/>
@@ -12661,7 +12660,7 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
         <location filename="../../../src/weather/Decoder.cpp" line="902"/>
         <location filename="../../../src/weather/Decoder.cpp" line="1711"/>
         <source>blowing snow</source>
-        <translation>śnieżyca</translation>
+        <translation>zamieć śnieżna</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="169"/>
@@ -12712,7 +12711,7 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="442"/>
         <source>braking action %1</source>
-        <translation>działanie hamowania %1</translation>
+        <translation>skuteczność hamowania %1</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="445"/>
@@ -12727,22 +12726,22 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="613"/>
         <source>medium/poor (friction coefficient 0.26 to 0.29)</source>
-        <translation>średni / słaby (współczynnik tarcia 0,26 do 0,29)</translation>
+        <translation>średnia / słaba (współczynnik tarcia 0,26 do 0,29)</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="616"/>
         <source>medium (friction coefficient 0.30 to 0.35)</source>
-        <translation>średni (współczynnik tarcia 0,30 do 0,35)</translation>
+        <translation>średnia (współczynnik tarcia 0,30 do 0,35)</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="619"/>
         <source>medium/good (friction coefficient 0.36 to 0.40)</source>
-        <translation>średni / dobry (współczynnik tarcia 0,36 do 0,40)</translation>
+        <translation>średnia / dobra (współczynnik tarcia 0,36 do 0,40)</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="622"/>
         <source>good (friction coefficient 0.40 to 1.00)</source>
-        <translation>dobry (współczynnik tarcia 0,40 do 1,00)</translation>
+        <translation>dobra (współczynnik tarcia 0,40 do 1,00)</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="737"/>
@@ -12787,7 +12786,7 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="761"/>
         <source>Cirrostratus that is not invading the sky and that does not completely cover the whole sky</source>
-        <translation>Cirrostratus, który nie pokrywa nieba i nie pokrywa całego nieba</translation>
+        <translation>Cirrostratus, który nie rozprzestrzenia się po niebie i nie pokrywa go całkowicie</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="764"/>
@@ -12913,7 +12912,7 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="1026"/>
         <source>Light mixed icing</source>
-        <translation>Oblodzenie z przebłyskami światła</translation>
+        <translation>Lekkie oblodzenie mieszane</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="1029"/>
@@ -12923,7 +12922,7 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="1032"/>
         <source>Light clear icing in precipitation</source>
-        <translation>Lekkie, wyraźne oblodzenie podczas opadów</translation>
+        <translation>Lekkie oblodzenie szkliste podczas opadów</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="1035"/>
@@ -12938,7 +12937,7 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="1041"/>
         <source>Moderate clear icing in precipitation</source>
-        <translation>Umiarkowane czyste oblodzenie w opadach</translation>
+        <translation>Umiarkowane oblodzenie szkliste w opadach</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="1044"/>
@@ -12948,12 +12947,12 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="1047"/>
         <source>Severe rime icing in cloud</source>
-        <translation>Poważne oblodzenie szronu w chmurze</translation>
+        <translation>Silne oblodzenie/szadź w chmurze</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="1050"/>
         <source>Severe clear icing in precipitation</source>
-        <translation>Silne wyraźne oblodzenie w opadach</translation>
+        <translation>Silne oblodzenie szkliste w opadach</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="1053"/>
@@ -13113,7 +13112,7 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="1189"/>
         <source>rime and frost covered</source>
-        <translation>szron i pokryte szronem</translation>
+        <translation>pokryte szadzią i szronem</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="1192"/>
@@ -13163,32 +13162,32 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="1468"/>
         <source>showers with undetermined precipitation</source>
-        <translation>przelotne deszcze z nieokreślonymi opadami</translation>
+        <translation>przelotne nieokreślone opady</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="1471"/>
         <source>recent showers with undetermined precipitation</source>
-        <translation>niedawne przelotne deszcze z nieokreślonymi opadami</translation>
+        <translation>niedawne przelotne nieokreślone opady</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="1474"/>
         <source>showers in the vicinity with undetermined precipitation</source>
-        <translation>przelotne deszcze w pobliżu z nieokreślonymi opadami</translation>
+        <translation>przelotne nieokreślone opady w pobliżu</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="1477"/>
         <source>light showers with undetermined precipitation</source>
-        <translation>lekkie deszcze z nieokreślonymi opadami</translation>
+        <translation>lekkie przelotne nieokreślone opady</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="1480"/>
         <source>moderate showers with undetermined precipitation</source>
-        <translation>średnie przelotne deszcze z nieokreślonymi opadami</translation>
+        <translation>średnie przelotne nieokreślone opady</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="1483"/>
         <source>heavy showers with undetermined precipitation</source>
-        <translation>ciężkie przelotne deszcze z nieokreślonymi opadami</translation>
+        <translation>ciężkie przelotne nieokreślone opady</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="1495"/>
@@ -13248,7 +13247,7 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="857"/>
         <source>unknown cloud type</source>
-        <translation>niezany typ chmur</translation>
+        <translation>nieznany typ chmur</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="1093"/>
@@ -13328,7 +13327,7 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="1360"/>
         <source>hail showers</source>
-        <translation>gradobicie, przelotne opady deszczu</translation>
+        <translation>przelotne opady gradu</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="1363"/>
@@ -13383,12 +13382,12 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="1414"/>
         <source>ice pellet precipitation</source>
-        <translation>wytrącanie się granulek lodu</translation>
+        <translation>opady granulek lodu</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="1417"/>
         <source>ice pellet precipitation in the vicinity</source>
-        <translation>wytrącanie się grudek lodu w pobliżu</translation>
+        <translation>opady granulek lodu w pobliżu</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="1420"/>
@@ -13408,7 +13407,7 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="1429"/>
         <source>recent ice pellet precipitation</source>
-        <translation>niedawne wytrącanie się grudek lodu</translation>
+        <translation>niedawne opady granulek lodu</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="1525"/>
@@ -13463,22 +13462,22 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="1603"/>
         <source>thunderstorm with rain</source>
-        <translation>burza z piorunami i deszcz</translation>
+        <translation>burza z piorunami i deszczem</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="1606"/>
         <source>thunderstorm with rain in the vicinity</source>
-        <translation>burza z piorunami i deszcz w pobliżu</translation>
+        <translation>burza z piorunami i deszczem w pobliżu</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="1609"/>
         <source>light thunderstorm with rain</source>
-        <translation>lekka burza z piorunami i deszcz</translation>
+        <translation>lekka burza z piorunami i deszczem</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="1612"/>
         <source>moderate thunderstorm with rain</source>
-        <translation>umiarkowana burza z piorunami i deszcz</translation>
+        <translation>umiarkowana burza z piorunami i deszczem</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="1615"/>
@@ -13488,7 +13487,7 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="1618"/>
         <source>recent thunderstorm with rain</source>
-        <translation>niedawna burza z piorunami i deszcz</translation>
+        <translation>niedawna burza z piorunami i deszczem</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="1633"/>
@@ -13648,22 +13647,22 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="1825"/>
         <source>light snow showers</source>
-        <translation>lekkie opady śniegu</translation>
+        <translation>lekkie przelotne opady śniegu</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="1828"/>
         <source>moderate snow showers</source>
-        <translation>umiarkowane opady śniegu</translation>
+        <translation>umiarkowane przelotne opady śniegu</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="1831"/>
         <source>heavy snow showers</source>
-        <translation>ciężkie opady śniegu</translation>
+        <translation>ciężkie przelotne opady śniegu</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="1834"/>
         <source>recent snow showers</source>
-        <translation>niedawne opady śniegu</translation>
+        <translation>niedawne przelotne opady śniegu</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="1846"/>
@@ -13698,32 +13697,32 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="1873"/>
         <source>shower with small hail</source>
-        <translation>opady deszczu z małym gradem</translation>
+        <translation>przelotne opady małego gradu</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="1876"/>
         <source>shower with small hail in the vicinity</source>
-        <translation>opady deszczu z małym gradem w pobliżu</translation>
+        <translation>przelotne opady małego gradu w pobliżu</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="1879"/>
         <source>light shower with small hail</source>
-        <translation>lekkie opady deszczu z małym gradem</translation>
+        <translation>lekkie przelotne opady małego gradu</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="1882"/>
         <source>moderate shower with small hail</source>
-        <translation>umiarkowane opady deszczu z małym gradem</translation>
+        <translation>umiarkowane przelotne opady małego gradu</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="1885"/>
         <source>heavy shower with small hail</source>
-        <translation>ciężkie opady deszczu z małym gradem</translation>
+        <translation>ciężkie przelotne opady małego gradu</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="1888"/>
         <source>recent shower with small hail</source>
-        <translation>niedawne opady deszczu z małym gradem</translation>
+        <translation>niedawne przelotne opady małego gradu</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="1900"/>
@@ -13763,7 +13762,7 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="1938"/>
         <source>calm (rippled), wave height &lt;0.1 meters</source>
-        <translation>spokojnie (krople), wysokość fal &lt;0,1 metra</translation>
+        <translation>spokojnie (zmarszczki), wysokość fal &lt;0,1 metra</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="1941"/>
@@ -13783,12 +13782,12 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="1950"/>
         <source>rough, wave height 2.5 to 4 meters</source>
-        <translation>burzliwo, wysokość fali 2,5 do 4 metrów</translation>
+        <translation>wzburzone, wysokość fali 2,5 do 4 metrów</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="1953"/>
         <source>very rough, wave height 4 to 6 meters</source>
-        <translation>bardzo burzliwo, wysokość fali od 4 do 6 metrów</translation>
+        <translation>bardzo wzburzone, wysokość fali od 4 do 6 metrów</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="1956"/>
@@ -13852,7 +13851,7 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="2148"/>
         <source>%1 (%2) in %3 AGL</source>
-        <translation>%1 (%2) w %3 AGL</translation>
+        <translation>%1 (%2) na %3 AGL</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="2153"/>
@@ -13862,42 +13861,42 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="2164"/>
         <source>Ceiling height %1 AGL at %2 towards %3</source>
-        <translation>Wysokość sklepienia %1 AGL przy %2 w kierunku %3</translation>
+        <translation>Pułap chmur %1 AGL przy %2 w kierunku %3</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="2171"/>
         <source>Ceiling height %1 AGL at %2</source>
-        <translation>Wysokość sklepienia %1 AGL na %2</translation>
+        <translation>Pułap chmur %1 AGL na %2</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="2177"/>
         <source>Ceiling height %1 AGL towards %2</source>
-        <translation>Wysokość sklepienia %1 AGL w kierunku %2</translation>
+        <translation>Pułap chmur %1 AGL w kierunku %2</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="2181"/>
         <source>Ceiling height %1</source>
-        <translation>Wysokość sklepienia %1</translation>
+        <translation>Pułap chmur %1</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="2187"/>
         <source>Ceiling height %1 -- %2 AGL at %3 towards %4</source>
-        <translation>Wysokość sklepienia %1 -- %2 AGL na %3 w kierunku %4</translation>
+        <translation>Pułap chmur %1 -- %2 AGL na %3 w kierunku %4</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="2195"/>
         <source>Ceiling height %1 -- %2 AGL at %3</source>
-        <translation>Wysokość sklepienia %1 -- %2 AGL na %3</translation>
+        <translation>Pułap chmur %1 -- %2 AGL na %3</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="2202"/>
         <source>Ceiling height %1 -- %2 AGL towards %3</source>
-        <translation>Wysokosć sklepienia %1 -- %2 AGL na %3</translation>
+        <translation>Pułap chmur %1 -- %2 AGL w kierunku %3</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="2207"/>
         <source>Ceiling height %1 -- %2 AGL</source>
-        <translation>Wysokość sklepienia %1 -- %2 AGL</translation>
+        <translation>Pułap chmur %1 -- %2 AGL</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="2212"/>
@@ -13932,7 +13931,7 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="2257"/>
         <source>Cloud layers: %1</source>
-        <translation>Warstwa chmur: %1</translation>
+        <translation>Warstwy chmur: %1</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="2270"/>
@@ -14098,12 +14097,12 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="2459"/>
         <source>Minimum forecast temperature: %1, expected at %2.</source>
-        <translation>Minimalna przewidywana temperatura: %1, oczekiwana w %2.</translation>
+        <translation>Minimalna przewidywana temperatura: %1, oczekiwana o %2.</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="2464"/>
         <source>Maximum forecast temperature: %1, expected at %2.</source>
-        <translation>Maksymalna przewidywana temperatura: %1, oczekiwana w %2.</translation>
+        <translation>Maksymalna przewidywana temperatura: %1, oczekiwana o %2.</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="2480"/>
@@ -14260,12 +14259,12 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="2695"/>
         <source>Tipping bucket rain gauge INOP.</source>
-        <translation>Wskaźnik opadu przelany INOP.</translation>
+        <translation>Deszczomierz korytkowy INOP.</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="2698"/>
         <source>Freezing rain sensor INOP.</source>
-        <translation>Zamarznięty czujnik desczu INOP.</translation>
+        <translation>Czujnik marznącego deszczu INOP.</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="2701"/>
@@ -14310,7 +14309,7 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="2754"/>
         <source>3-hour pressure tendency is not reported. Absolute pressure change is %1.</source>
-        <translation>Nie odnotowano tendencji 3-godzinnego ciśnienia. Bezwzględna zmiana ciśnienia wynosi %1.</translation>
+        <translation>Nie podano 3-godzinnej tendencji ciśnienia. Bezwzględna zmiana ciśnienia wynosi %1.</translation>
     </message>
     <message>
         <source>Atmospheric pressure is %1</source>
@@ -14324,17 +14323,17 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="2778"/>
         <source>Issued at %1</source>
-        <translation>Wydane na %1</translation>
+        <translation>Wydane o %1</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="2788"/>
         <source>State of %1:</source>
-        <translation>Stan na %1:</translation>
+        <translation>Stan – %1:</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="2796"/>
         <source>%1 of deposits, %2 of runway contaminated</source>
-        <translation>%1 osadów, %2 zanieczyszczonej drogi startowej</translation>
+        <translation>%1 osadów, zanieczyszczone %2 drogi startowej</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="2803"/>
@@ -14396,7 +14395,7 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
         <location filename="../../../src/weather/Decoder.cpp" line="2884"/>
         <location filename="../../../src/weather/Decoder.cpp" line="2901"/>
         <source>at %1</source>
-        <translation>na %1</translation>
+        <translation>o %1</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="2890"/>
@@ -14456,7 +14455,7 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="2998"/>
         <source>Towering cumulus cloud(s)</source>
-        <translation>Wysokie chmury cumulusów</translation>
+        <translation>Wypiętrzone cumulusy</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="3002"/>
@@ -14481,7 +14480,7 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="3018"/>
         <source>Rotor cloud(s)</source>
-        <translation>Chmura (-y) wirujące</translation>
+        <translation>Chmura (-y) rotorowa (-e)</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="3022"/>
@@ -14501,7 +14500,7 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="3034"/>
         <source>Shallow fog</source>
-        <translation>Lekka mgła</translation>
+        <translation>Płytka mgła</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="3038"/>
@@ -14511,7 +14510,7 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="3042"/>
         <source>Haze</source>
-        <translation>Mgła</translation>
+        <translation>Zmętnienie</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="3046"/>
@@ -14547,7 +14546,7 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
         <location filename="../../../src/weather/Decoder.cpp" line="3077"/>
         <source>Moving towards %1.</source>
         <extracomment>%1 is string like &apos;west&apos;</extracomment>
-        <translation>Kierunek %1.</translation>
+        <translation>Przemieszcza się w kierunku %1.</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="3094"/>
@@ -14757,7 +14756,7 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="3360"/>
         <source>Peak wind observed at %1, wind direction %2, wind speed %3</source>
-        <translation>Szczytowy wiatr obserwowany przy %1, kierunek wiatru %2, prędkość wiatru %3</translation>
+        <translation>Szczytowy wiatr obserwowany o %1, kierunek wiatru %2, prędkość wiatru %3</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="3368"/>
@@ -14944,7 +14943,7 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
         <location filename="../../../src/weather/METAR.cpp" line="367"/>
         <location filename="../../../src/weather/METAR.cpp" line="374"/>
         <source>Performance</source>
-        <translation>Wydajność</translation>
+        <translation>Osiągi</translation>
     </message>
     <message>
         <location filename="../../../src/weather/METAR.cpp" line="358"/>
@@ -14969,7 +14968,7 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
     <message>
         <location filename="../../../src/weather/METAR.cpp" line="402"/>
         <source>Percentages are rough estimates, comparing performance of typical SEP aircraft at density altitude to standard sea level values. Runway conditions might further degrade performance. Always consult the flight manual for exact values.</source>
-        <translation>Procenty są szacunkami przybliżonymi, porównującymi wydajność typowych samolotów SEP na wysokości gęstościowej do standardowych wartości na poziomie morza. Warunki na pasie startowym mogą dodatkowo pogorszyć wydajność. Zawsze konsultuj się z instrukcją lotu, aby uzyskać dokładne wartości.</translation>
+        <translation>Procenty są szacunkami przybliżonymi, porównującymi osiągi typowych samolotów SEP na wysokości gęstościowej do standardowych wartości na poziomie morza. Warunki na pasie startowym mogą dodatkowo pogorszyć osiągi. Zawsze konsultuj się z instrukcją lotu, aby uzyskać dokładne wartości.</translation>
     </message>
     <message>
         <location filename="../../../src/weather/METAR.cpp" line="405"/>
@@ -14979,7 +14978,7 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
     <message>
         <location filename="../../../src/weather/METAR.cpp" line="410"/>
         <source>Hide performance warnings.</source>
-        <translation>Ukryj ostrzeżenia dotyczące wydajności.</translation>
+        <translation>Ukryj ostrzeżenia dotyczące osiągów.</translation>
     </message>
 </context>
 <context>
@@ -15134,7 +15133,7 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
     <message>
         <location filename="../../../src/qml/main.qml" line="529"/>
         <source>Not receiving position information.</source>
-        <translation>Nie odbieranie informacji o pozycji.</translation>
+        <translation>Brak odbioru informacji o pozycji.</translation>
     </message>
     <message>
         <location filename="../../../src/qml/main.qml" line="303"/>
@@ -15150,7 +15149,7 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
     <message>
         <location filename="../../../src/qml/main.qml" line="338"/>
         <source>Approach Charts</source>
-        <translation>Wykresy podejścia</translation>
+        <translation>Mapy podejścia</translation>
     </message>
     <message>
         <location filename="../../../src/qml/main.qml" line="471"/>
@@ -15268,7 +15267,7 @@ skontaktuj się z nami, otwierając zgłoszenie na GitHub. &lt;/p&gt;
     <message>
         <location filename="../../../src/qml/main.qml" line="1072"/>
         <source>Do you wish to exit &lt;strong&gt;Enroute Flight Navigation&lt;/strong&gt;?</source>
-        <translation>Czy chesz wyjść z &lt;strong&gt;Enroute Flight Navigation&lt;/strong&gt;?</translation>
+        <translation>Czy chcesz wyjść z &lt;strong&gt;Enroute Flight Navigation&lt;/strong&gt;?</translation>
     </message>
     <message>
         <location filename="../../../src/qml/main.qml" line="901"/>
