@@ -1274,7 +1274,7 @@ la nostra App.&lt;/p&gt;
     <message>
         <location filename="../../../src/qml/pages/ConnectionManager.qml" line="336"/>
         <source>If no recent position is available, the app sends the center of the map shown in the app instead.</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Se non è disponibile una posizione recente, l&apos;app invia al suo posto il centro della mappa mostrata nell&apos;app.</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/ConnectionManager.qml" line="337"/>
@@ -5444,37 +5444,37 @@ con i dati del conto bancario.
     <message>
         <location filename="../../../src/Librarian.cpp" line="294"/>
         <source>2. Open Glider Network</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">2. Rete Open Glider</translation>
     </message>
     <message>
         <location filename="../../../src/Librarian.cpp" line="298"/>
         <source>This section applies only if you add a connection to the Open Glider Network. The app never sets up this connection by itself.</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Questa sezione si applica solo se aggiungi una connessione alla rete Open Glider. L&apos;app non configura mai questa connessione da sola.</translation>
     </message>
     <message>
         <location filename="../../../src/Librarian.cpp" line="299"/>
         <source>As long as the connection is configured, the app communicates with the server &lt;strong&gt;aprs.glidernet.org&lt;/strong&gt; to receive traffic data.</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Finché la connessione è configurata, l&apos;app comunica con il server &lt;strong&gt;aprs.glidernet.org&lt;/strong&gt; per ricevere dati di traffico.</translation>
     </message>
     <message>
         <location filename="../../../src/Librarian.cpp" line="308"/>
         <source>The center of the map shown in the app, if no recent position is available</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Il centro della mappa mostrata nell&apos;app, se non è disponibile una posizione recente</translation>
     </message>
     <message>
         <location filename="../../../src/Librarian.cpp" line="309"/>
         <source>The version number of the app and a random identifier</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Il numero di versione dell&apos;app e un identificatore casuale</translation>
     </message>
     <message>
         <location filename="../../../src/Librarian.cpp" line="313"/>
         <source>The server needs a location in order to send traffic data for the surrounding area.</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Il server ha bisogno di una posizione per poter inviare i dati di traffico dell&apos;area circostante.</translation>
     </message>
     <message>
         <location filename="../../../src/Librarian.cpp" line="315"/>
         <source>Detailed information can be found at &lt;strong&gt;www.glidernet.org&lt;/strong&gt;.</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Informazioni più dettagliate possono essere trovate su &lt;strong&gt;www.glidernet.org&lt;/strong&gt;.</translation>
     </message>
     <message>
         <location filename="../../../src/Librarian.cpp" line="349"/>
@@ -7670,22 +7670,22 @@ mettiti in contatto con noi aprendo un problema di GitHub.&lt;/p&gt;
     <message>
         <location filename="../../../src/qml/dialogs/PrivacyWarning.qml" line="61"/>
         <source>&lt;strong&gt;Enroute Flight Navigation&lt;/strong&gt; will ask your system to open an external e-mail app.</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">&lt;strong&gt;Enroute Flight Navigation&lt;/strong&gt; chiederà al sistema di aprire un&apos;app di posta elettronica esterna.</translation>
     </message>
     <message>
         <location filename="../../../src/qml/dialogs/PrivacyWarning.qml" line="62"/>
         <source>The authors of &lt;strong&gt;Enroute Flight Navigation&lt;/strong&gt; do not control that app, and do not know what data it collects or how that data is processed.</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Gli autori di &lt;strong&gt;Enroute Flight Navigation&lt;/strong&gt; non controllano tale app e non sanno quali dati raccolga né come questi dati vengano trattati.</translation>
     </message>
     <message>
         <location filename="../../../src/qml/dialogs/PrivacyWarning.qml" line="65"/>
         <source>With the click on OK, you consent to opening the e-mail app on your device.</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Cliccando su OK, acconsenti all&apos;apertura dell&apos;app di posta elettronica sul tuo dispositivo.</translation>
     </message>
     <message>
         <location filename="../../../src/qml/dialogs/PrivacyWarning.qml" line="68"/>
         <source>&lt;strong&gt;Enroute Flight Navigation&lt;/strong&gt; will ask your system to open an external web site at &lt;strong&gt;%1&lt;/strong&gt;.</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">&lt;strong&gt;Enroute Flight Navigation&lt;/strong&gt; chiederà al sistema di aprire un sito esterno all&apos;indirizzo &lt;strong&gt;%1&lt;/strong&gt;.</translation>
     </message>
     <message>
         <location filename="../../../src/qml/dialogs/PrivacyWarning.qml" line="69"/>
@@ -7710,7 +7710,7 @@ mettiti in contatto con noi aprendo un problema di GitHub.&lt;/p&gt;
     <message>
         <location filename="../../../src/qml/dialogs/PrivacyWarning.qml" line="92"/>
         <source>Always open external web sites and apps, do not ask again</source>
-        <translation type="unfinished">Apri sempre app esterne, non chiedere di nuovo</translation>
+        <translation type="unfinished">Apri sempre siti e app esterni, non chiedere di nuovo</translation>
     </message>
     <message>
         <source>Always open external web sites, do not ask again</source>
@@ -9505,7 +9505,7 @@ mettiti in contatto con noi aprendo un problema di GitHub.&lt;/p&gt;
     <message>
         <location filename="../../../src/qml/pages/SettingsPage.qml" line="311"/>
         <source>If you use Enroute Flight Navigation together with a flight simulator, you must choose the traffic receiver as a primary position data source. Flight simulators broadcast position information of simulated aircraft via Wi-Fi, using the same protocol that a traffic data receiver would use in a real plane. As long as the built-in satnav receiver is selected and provides a position, all position information provided by your flight simulator is ignored.</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Se usi Enroute Flight Navigation con un simulatore di volo, devi scegliere il ricevitore di traffico come fonte primaria di dati di posizione. I simulatori di volo trasmettono le informazioni di posizione dei velivoli simulati tramite Wi-Fi, usando lo stesso protocollo che un ricevitore di traffico userebbe su un aereo reale. Finché il ricevitore satellitare integrato è selezionato e fornisce una posizione, tutte le informazioni di posizione fornite dal simulatore di volo vengono ignorate.</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/SettingsPage.qml" line="319"/>
