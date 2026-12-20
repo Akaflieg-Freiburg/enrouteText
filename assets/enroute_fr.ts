@@ -1368,8 +1368,8 @@ de rester patients, car le développement d&apos;un logiciel de qualité demande
     </message>
     <message>
         <location filename="../../../src/qml/pages/DataManagerPage.qml" line="269"/>
-        <source>Locate your file in the browser, then select &apos;Open with&apos; from the share menu, and choose Enroute</source>
-        <translation>Localisez votre fichier dans le navigateur, puis sélectionnez «Ouvrir avec» dans le menu de partage et choisissez Enroute.</translation>
+        <source>Locate your file in the app &apos;Files&apos;, open the share menu and choose Enroute.</source>
+        <translation>Localisez votre fichier dans l&apos;app &apos;Fichiers&apos;, ouvrez le menu de partage et choisissez Enroute.</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/DataManagerPage.qml" line="282"/>
@@ -2133,8 +2133,8 @@ Message: Enroute Flight Navigation
     </message>
     <message>
         <location filename="../../../src/qml/pages/FlightLogPage.qml" line="311"/>
-        <source>Locate your file in the browser, then select &apos;Open with&apos; from the share menu, and choose Enroute</source>
-        <translation>Localisez votre fichier dans le navigateur, sélectionnez &apos;Ouvrir avec&apos; dans le menu de partage, puis choisissez Enroute</translation>
+        <source>Locate your file in the app &apos;Files&apos;, open the share menu and choose Enroute.</source>
+        <translation>Localisez votre fichier dans l&apos;app &apos;Fichiers&apos;, ouvrez le menu de partage et choisissez Enroute.</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/FlightLogPage.qml" line="324"/>
@@ -2637,8 +2637,8 @@ Message: Enroute Flight Navigation
     </message>
     <message>
         <location filename="../../../src/qml/pages/FlightRouteEditor.qml" line="140"/>
-        <source>Locate your file in the browser, then select &apos;Open with&apos; from the share menu, and choose Enroute</source>
-        <translation>Localisez votre fichier dans le navigateur, puis sélectionnez «Ouvrir avec» dans le menu et choisissez Enroute</translation>
+        <source>Locate your file in the app &apos;Files&apos;, open the share menu and choose Enroute.</source>
+        <translation>Localisez votre fichier dans l&apos;app &apos;Fichiers&apos;, ouvrez le menu de partage et choisissez Enroute.</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/FlightRouteEditor.qml" line="152"/>
@@ -2855,8 +2855,8 @@ Message: Enroute Flight Navigation
     </message>
     <message>
         <location filename="../../../src/qml/pages/FlightRouteLibrary.qml" line="89"/>
-        <source>Locate your file in the browser, then select &apos;Open with&apos; from the share menu, and choose Enroute</source>
-        <translation>Localisez votre fichier dans le navigateur, puis sélectionnez « Ouvrir avec » dans le menu de partage et choisissez Enroute</translation>
+        <source>Locate your file in the app &apos;Files&apos;, open the share menu and choose Enroute.</source>
+        <translation>Localisez votre fichier dans l&apos;app &apos;Fichiers&apos;, ouvrez le menu de partage et choisissez Enroute.</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/FlightRouteLibrary.qml" line="102"/>
@@ -9123,8 +9123,8 @@ en programmation C++/Qt et avec les sytèmes Apple, contactez-nous via GitHub.&l
     </message>
     <message>
         <location filename="../../../src/qml/pages/WaypointLibraryPage.qml" line="121"/>
-        <source>Locate your file in the browser, then select &apos;Open with&apos; from the share menu, and choose Enroute</source>
-        <translation>Localisez votre fichier dans le navigateur, puis sélectionnez «Ouvrir avec» dans le menu de partage et choisissez Enroute.</translation>
+        <source>Locate your file in the app &apos;Files&apos;, open the share menu and choose Enroute.</source>
+        <translation>Localisez votre fichier dans l&apos;app &apos;Fichiers&apos;, ouvrez le menu de partage et choisissez Enroute.</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/WaypointLibraryPage.qml" line="134"/>

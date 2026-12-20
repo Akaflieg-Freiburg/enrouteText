@@ -1844,8 +1844,8 @@ tipo de información que podríamos usar en nuestra aplicación.&lt;/p&gt;
     </message>
     <message>
         <location filename="../../../src/qml/pages/DataManagerPage.qml" line="269"/>
-        <source>Locate your file in the browser, then select &apos;Open with&apos; from the share menu, and choose Enroute</source>
-        <translation>Localice su archivo en el navegador, luego seleccione &quot;Abrir con&quot; en el menú para compartir y elija Enroute.</translation>
+        <source>Locate your file in the app &apos;Files&apos;, open the share menu and choose Enroute.</source>
+        <translation>Localice su archivo en la aplicación &apos;Archivos&apos;, abra el menú de compartir y elija Enroute.</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/DataManagerPage.qml" line="282"/>
@@ -2692,8 +2692,8 @@ con los datos de la cuenta bancaria.</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/FlightLogPage.qml" line="311"/>
-        <source>Locate your file in the browser, then select &apos;Open with&apos; from the share menu, and choose Enroute</source>
-        <translation>Localice su archivo en el navegador, luego seleccione &apos;Abrir con&apos; en el menú de compartir y elija Enroute</translation>
+        <source>Locate your file in the app &apos;Files&apos;, open the share menu and choose Enroute.</source>
+        <translation>Localice su archivo en la aplicación &apos;Archivos&apos;, abra el menú de compartir y elija Enroute.</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/FlightLogPage.qml" line="324"/>
@@ -3143,8 +3143,8 @@ con los datos de la cuenta bancaria.</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/FlightRouteEditor.qml" line="140"/>
-        <source>Locate your file in the browser, then select &apos;Open with&apos; from the share menu, and choose Enroute</source>
-        <translation>Localice su archivo en el navegador, luego seleccione &quot;Abrir con&quot; en el menú para compartir y elija Enroute.</translation>
+        <source>Locate your file in the app &apos;Files&apos;, open the share menu and choose Enroute.</source>
+        <translation>Localice su archivo en la aplicación &apos;Archivos&apos;, abra el menú de compartir y elija Enroute.</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/FlightRouteEditor.qml" line="152"/>
@@ -3429,8 +3429,8 @@ con los datos de la cuenta bancaria.</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/FlightRouteLibrary.qml" line="89"/>
-        <source>Locate your file in the browser, then select &apos;Open with&apos; from the share menu, and choose Enroute</source>
-        <translation>Localice su archivo en el navegador, luego seleccione &quot;Abrir con&quot; en el menú para compartir y elija Enroute.</translation>
+        <source>Locate your file in the app &apos;Files&apos;, open the share menu and choose Enroute.</source>
+        <translation>Localice su archivo en la aplicación &apos;Archivos&apos;, abra el menú de compartir y elija Enroute.</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/FlightRouteLibrary.qml" line="102"/>
@@ -10820,8 +10820,8 @@ por favor, póngase en contacto con nosotros abriendo una solicitud GitHub.&lt;/
     </message>
     <message>
         <location filename="../../../src/qml/pages/WaypointLibraryPage.qml" line="121"/>
-        <source>Locate your file in the browser, then select &apos;Open with&apos; from the share menu, and choose Enroute</source>
-        <translation>Localice su archivo en el navegador, luego seleccione &quot;Abrir con&quot; en el menú para compartir y elija Enroute.</translation>
+        <source>Locate your file in the app &apos;Files&apos;, open the share menu and choose Enroute.</source>
+        <translation>Localice su archivo en la aplicación &apos;Archivos&apos;, abra el menú de compartir y elija Enroute.</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/WaypointLibraryPage.qml" line="134"/>

@@ -2150,8 +2150,8 @@ la nostra App.&lt;/p&gt;
     </message>
     <message>
         <location filename="../../../src/qml/pages/DataManagerPage.qml" line="269"/>
-        <source>Locate your file in the browser, then select &apos;Open with&apos; from the share menu, and choose Enroute</source>
-        <translation>Trova il tuo file nel browser, scegli &apos;Apri con&apos; dal menù Condividi, quindi scegli Enroute</translation>
+        <source>Locate your file in the app &apos;Files&apos;, open the share menu and choose Enroute.</source>
+        <translation>Trova il tuo file nell&apos;app &apos;File&apos;, apri il menù Condividi e scegli Enroute.</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/DataManagerPage.qml" line="282"/>
@@ -3004,8 +3004,8 @@ con i dati del conto bancario.
     </message>
     <message>
         <location filename="../../../src/qml/pages/FlightLogPage.qml" line="311"/>
-        <source>Locate your file in the browser, then select &apos;Open with&apos; from the share menu, and choose Enroute</source>
-        <translation>Trova il tuo file nel browser, scegli &apos;Apri con&apos; dal menù Condividi, quindi scegli Enroute</translation>
+        <source>Locate your file in the app &apos;Files&apos;, open the share menu and choose Enroute.</source>
+        <translation>Trova il tuo file nell&apos;app &apos;File&apos;, apri il menù Condividi e scegli Enroute.</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/FlightLogPage.qml" line="324"/>
@@ -3532,8 +3532,8 @@ con i dati del conto bancario.
     </message>
     <message>
         <location filename="../../../src/qml/pages/FlightRouteEditor.qml" line="140"/>
-        <source>Locate your file in the browser, then select &apos;Open with&apos; from the share menu, and choose Enroute</source>
-        <translation>Trova il tuo file nel browser, scegli &apos;Apri con&apos; dal menù Condividi, quindi scegli Enroute</translation>
+        <source>Locate your file in the app &apos;Files&apos;, open the share menu and choose Enroute.</source>
+        <translation>Trova il tuo file nell&apos;app &apos;File&apos;, apri il menù Condividi e scegli Enroute.</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/FlightRouteEditor.qml" line="152"/>
@@ -3976,8 +3976,8 @@ con i dati del conto bancario.
     </message>
     <message>
         <location filename="../../../src/qml/pages/FlightRouteLibrary.qml" line="89"/>
-        <source>Locate your file in the browser, then select &apos;Open with&apos; from the share menu, and choose Enroute</source>
-        <translation>Trova il tuo file nel browser, scegli &apos;Apri con&apos; dal menù Condividi, quindi scegli Enroute</translation>
+        <source>Locate your file in the app &apos;Files&apos;, open the share menu and choose Enroute.</source>
+        <translation>Trova il tuo file nell&apos;app &apos;File&apos;, apri il menù Condividi e scegli Enroute.</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/FlightRouteLibrary.qml" line="102"/>
@@ -11752,8 +11752,8 @@ mettiti in contatto con noi aprendo un problema di GitHub.&lt;/p&gt;
     </message>
     <message>
         <location filename="../../../src/qml/pages/WaypointLibraryPage.qml" line="121"/>
-        <source>Locate your file in the browser, then select &apos;Open with&apos; from the share menu, and choose Enroute</source>
-        <translation>Trova il tuo file nel browser, scegli &apos;Apri con&apos; dal menù Condividi, quindi scegli Enroute</translation>
+        <source>Locate your file in the app &apos;Files&apos;, open the share menu and choose Enroute.</source>
+        <translation>Trova il tuo file nell&apos;app &apos;File&apos;, apri il menù Condividi e scegli Enroute.</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/WaypointLibraryPage.qml" line="134"/>

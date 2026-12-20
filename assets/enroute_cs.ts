@@ -1344,8 +1344,8 @@ mají vždy přednost.&lt;/p&gt;
     </message>
     <message>
         <location filename="../../../src/qml/pages/DataManagerPage.qml" line="269"/>
-        <source>Locate your file in the browser, then select &apos;Open with&apos; from the share menu, and choose Enroute</source>
-        <translation>Vyhledejte soubor ve vašem prohlížeči, následně vyberte &apos;Otevřít v&apos; v menu pro sdílení a zvolte Enroute</translation>
+        <source>Locate your file in the app &apos;Files&apos;, open the share menu and choose Enroute.</source>
+        <translation>Vyhledejte svůj soubor v aplikaci &apos;Soubory&apos;, otevřete nabídku sdílení a zvolte Enroute.</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/DataManagerPage.qml" line="282"/>
@@ -2038,8 +2038,8 @@ Zpráva:  Enroute Flight Navigation
     </message>
     <message>
         <location filename="../../../src/qml/pages/FlightLogPage.qml" line="311"/>
-        <source>Locate your file in the browser, then select &apos;Open with&apos; from the share menu, and choose Enroute</source>
-        <translation>Vyhledejte svůj soubor v prohlížeči, poté v nabídce sdílení vyberte &apos;Otevřít pomocí&apos; a zvolte Enroute</translation>
+        <source>Locate your file in the app &apos;Files&apos;, open the share menu and choose Enroute.</source>
+        <translation>Vyhledejte svůj soubor v aplikaci &apos;Soubory&apos;, otevřete nabídku sdílení a zvolte Enroute.</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/FlightLogPage.qml" line="324"/>
@@ -2458,8 +2458,8 @@ Zpráva:  Enroute Flight Navigation
     </message>
     <message>
         <location filename="../../../src/qml/pages/FlightRouteEditor.qml" line="140"/>
-        <source>Locate your file in the browser, then select &apos;Open with&apos; from the share menu, and choose Enroute</source>
-        <translation>Vyhledejte soubor ve vašem prohlížeči, následně vyberte &apos;Otevřít v&apos; v menu pro sdílení a zvolte Enroute</translation>
+        <source>Locate your file in the app &apos;Files&apos;, open the share menu and choose Enroute.</source>
+        <translation>Vyhledejte svůj soubor v aplikaci &apos;Soubory&apos;, otevřete nabídku sdílení a zvolte Enroute.</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/FlightRouteEditor.qml" line="152"/>
@@ -2733,8 +2733,8 @@ Zpráva:  Enroute Flight Navigation
     </message>
     <message>
         <location filename="../../../src/qml/pages/FlightRouteLibrary.qml" line="89"/>
-        <source>Locate your file in the browser, then select &apos;Open with&apos; from the share menu, and choose Enroute</source>
-        <translation>Najděte váš soubor v prohlížeči, poté v nabídce sdílení vyberte &apos;Otevřít v&apos;, a zvolte Enroute</translation>
+        <source>Locate your file in the app &apos;Files&apos;, open the share menu and choose Enroute.</source>
+        <translation>Vyhledejte svůj soubor v aplikaci &apos;Soubory&apos;, otevřete nabídku sdílení a zvolte Enroute.</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/FlightRouteLibrary.qml" line="102"/>
@@ -8557,8 +8557,8 @@ můžeme získat.&lt;/p&gt;
     </message>
     <message>
         <location filename="../../../src/qml/pages/WaypointLibraryPage.qml" line="121"/>
-        <source>Locate your file in the browser, then select &apos;Open with&apos; from the share menu, and choose Enroute</source>
-        <translation>Vyhledejte soubor ve vašem prohlížeči, následně vyberte &apos;Otevřít v&apos; v menu pro sdílení, a zvolte Enroute</translation>
+        <source>Locate your file in the app &apos;Files&apos;, open the share menu and choose Enroute.</source>
+        <translation>Vyhledejte svůj soubor v aplikaci &apos;Soubory&apos;, otevřete nabídku sdílení a zvolte Enroute.</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/WaypointLibraryPage.qml" line="134"/>
