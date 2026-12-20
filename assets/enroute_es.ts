@@ -4667,7 +4667,7 @@ con los datos de la cuenta bancaria.</translation>
 &lt;li&gt;&lt;strong&gt;German:&lt;/strong&gt; Markus Sachs. Markus flies trikes and is an enthusiastic &apos;Co&apos; on everything else that flies.&lt;/li&gt;
 </source>
         <translation>
-&lt;li&gt;&lt;strong&gt;Alemán:&lt;/strong&gt; Markus Sachs. Markus vuela triciclos y es un &apos;Co&apos; entusiasta en todo lo demás que vuela.&lt;/li&gt;</translation>
+&lt;li&gt;&lt;strong&gt;Alemán:&lt;/strong&gt; Markus Sachs. Markus vuela triciclos motorizados y es un &apos;Co&apos; entusiasta en todo lo demás que vuela.&lt;/li&gt;</translation>
     </message>
     <message>
         <source>
@@ -6481,7 +6481,7 @@ por favor, póngase en contacto con nosotros abriendo una solicitud GitHub.&lt;/
     <message>
         <location filename="../../../src/qml/pages/Positioning.qml" line="135"/>
         <source>Ground Speed</source>
-        <translation>Velocidad al suelo</translation>
+        <translation>Velocidad respecto al suelo</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/Positioning.qml" line="32"/>
@@ -8992,7 +8992,7 @@ por favor, póngase en contacto con nosotros abriendo una solicitud GitHub.&lt;/
     <message>
         <location filename="../../../src/traffic/TrafficDataSource_Abstract_FLARM.cpp" line="697"/>
         <source>Range analyzer</source>
-        <translation>Analizador de rango</translation>
+        <translation>Analizador de alcance</translation>
     </message>
     <message>
         <location filename="../../../src/traffic/TrafficDataSource_Abstract_FLARM.cpp" line="701"/>
@@ -12213,7 +12213,7 @@ por favor, póngase en contacto con nosotros abriendo una solicitud GitHub.&lt;/
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="1366"/>
         <source>light hail showers</source>
-        <translation>chubascos de granizo ligeros</translation>
+        <translation>chubascos ligero de granizo</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="1369"/>
@@ -12223,12 +12223,12 @@ por favor, póngase en contacto con nosotros abriendo una solicitud GitHub.&lt;/
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="1372"/>
         <source>heavy hail showers</source>
-        <translation>chubascos de granizo fuertes</translation>
+        <translation>chubascos fuertes de granizo</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="1375"/>
         <source>recent hail showers</source>
-        <translation>chubascos de granizo recientes</translation>
+        <translation>chubascos recientes de granizo</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="1387"/>
@@ -12443,27 +12443,27 @@ por favor, póngase en contacto con nosotros abriendo una solicitud GitHub.&lt;/
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="1579"/>
         <source>rain showers in the vicinity</source>
-        <translation>aguacero en las proximidades</translation>
+        <translation>chubascos en las proximidades</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="1582"/>
         <source>light rain showers</source>
-        <translation>aguacero ligero</translation>
+        <translation>chubasco ligero</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="1585"/>
         <source>moderate rain showers</source>
-        <translation>aguacero moderado</translation>
+        <translation>chubascos de lluvia moderados</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="1588"/>
         <source>heavy rain showers</source>
-        <translation>aguacero fuerte</translation>
+        <translation>chubascos de lluvia fuertes</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="1591"/>
         <source>recent rain showers</source>
-        <translation>aguacero reciente</translation>
+        <translation>chubascos de lluvia recientes</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="1603"/>
@@ -12758,32 +12758,32 @@ por favor, póngase en contacto con nosotros abriendo una solicitud GitHub.&lt;/
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="1873"/>
         <source>shower with small hail</source>
-        <translation>aguacero con granizo pequeño</translation>
+        <translation>chubasco con granizo pequeño</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="1876"/>
         <source>shower with small hail in the vicinity</source>
-        <translation>aguacero con granizo pequeño en las proximidades</translation>
+        <translation>chubasco con granizo pequeño en las proximidades</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="1879"/>
         <source>light shower with small hail</source>
-        <translation>aguacero con granizo pequeño ligero</translation>
+        <translation>chubasco ligero con granizo pequeño</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="1882"/>
         <source>moderate shower with small hail</source>
-        <translation>aguacero con granizo pequeño moderado</translation>
+        <translation>chubasco moderato con granizo pequeño</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="1885"/>
         <source>heavy shower with small hail</source>
-        <translation>aguacero con granizo pequeño fuerte</translation>
+        <translation>chubasco furte con granizo pequeño</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="1888"/>
         <source>recent shower with small hail</source>
-        <translation>aguacero con granizo pequeño reciente</translation>
+        <translation>chubasco reciente con granizo pequeño</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="1900"/>
