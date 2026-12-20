@@ -5596,12 +5596,12 @@ Wenn Sie lieber mit einem Schreibtisch-PC arbeiten, können sie sich die Bankver
     <message>
         <location filename="../../../src/Librarian.cpp" line="309"/>
         <source>The version number of the app and a random identifier</source>
-        <translation>Die Versionsnummer der App und ein zufälliges identifizierendes Merkmal</translation>
+        <translation>Die Versionsnummer der App und eine zufällige Kennung</translation>
     </message>
     <message>
         <location filename="../../../src/Librarian.cpp" line="313"/>
         <source>The server needs a location in order to send traffic data for the surrounding area.</source>
-        <translation>Der Server benötigt eine Ortsangabe, um Verkehrsdaten für die Umgebung senden zu können.</translation>
+        <translation>Der Server benötigt eine Position, um Verkehrsdaten für die Umgebung senden zu können.</translation>
     </message>
     <message>
         <location filename="../../../src/Librarian.cpp" line="315"/>
@@ -7733,12 +7733,12 @@ haben, melden Sie sich bitte bei uns über einen neuen GitHub-Issue.&lt;/p&gt;
     <message>
         <location filename="../../../src/qml/dialogs/PrivacyWarning.qml" line="61"/>
         <source>&lt;strong&gt;Enroute Flight Navigation&lt;/strong&gt; will ask your system to open an external e-mail app.</source>
-        <translation>&lt;strong&gt;Enroute Flight Navigation&lt;/strong&gt; wird ihr System auffordern, ein externes E-Mail-Programm zu öffnen.</translation>
+        <translation>&lt;strong&gt;Enroute Flight Navigation&lt;/strong&gt; wird Ihr System bitten, eine externe E-Mail-App zu öffnen.</translation>
     </message>
     <message>
         <location filename="../../../src/qml/dialogs/PrivacyWarning.qml" line="62"/>
         <source>The authors of &lt;strong&gt;Enroute Flight Navigation&lt;/strong&gt; do not control that app, and do not know what data it collects or how that data is processed.</source>
-        <translation>Die Autoren von &lt;strong&gt;Enroute Flight Navigation&lt;/strong&gt; haben keinen Einfluss auf jene App, wissen nicht, welche Daten sie sammelt oder wie diese Daten verarbeitet werden.</translation>
+        <translation>Die Autoren von &lt;strong&gt;Enroute Flight Navigation&lt;/strong&gt; haben keinen Einfluss auf diese App und wissen nicht, welche Daten sie sammelt und wie diese Daten verarbeitet werden.</translation>
     </message>
     <message>
         <location filename="../../../src/qml/dialogs/PrivacyWarning.qml" line="65"/>
@@ -7748,7 +7748,7 @@ haben, melden Sie sich bitte bei uns über einen neuen GitHub-Issue.&lt;/p&gt;
     <message>
         <location filename="../../../src/qml/dialogs/PrivacyWarning.qml" line="68"/>
         <source>&lt;strong&gt;Enroute Flight Navigation&lt;/strong&gt; will ask your system to open an external web site at &lt;strong&gt;%1&lt;/strong&gt;.</source>
-        <translation>&lt;strong&gt;Enroute Flight Navigation&lt;/strong&gt; wird Ihr System auffordern, die externe Website &lt;strong&gt;%1&lt;/strong&gt; zu öffnen.</translation>
+        <translation>&lt;strong&gt;Enroute Flight Navigation&lt;/strong&gt; wird Ihr System bitten, eine externe Website unter &lt;strong&gt;%1&lt;/strong&gt; zu öffnen.</translation>
     </message>
     <message>
         <location filename="../../../src/qml/dialogs/PrivacyWarning.qml" line="69"/>
