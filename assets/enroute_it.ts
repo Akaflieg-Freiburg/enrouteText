@@ -11131,12 +11131,12 @@ mettiti in contatto con noi aprendo un problema di GitHub.&lt;/p&gt;
     <message>
         <location filename="../../../src/qml/pages/TrafficReceiver.qml" line="520"/>
         <source>Traffic opponents are classified as &apos;Relevant Traffic&apos; and &apos;Irrelevant Traffic&apos;.</source>
-        <translation>Il traffico opposto è classificato come &apos;Traffico Rilevante&apos; e &apos;Traffico Irrilevante&apos;.</translation>
+        <translation>Il traffico circostante è classificato come &apos;Traffico Rilevante&apos; e &apos;Traffico Irrilevante&apos;.</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/TrafficReceiver.qml" line="521"/>
         <source>Traffic is considered relevant if the vertical distance to the traffic opponent is less than 1,500 m and the horizontal distance is less than 20 NM.</source>
-        <translation>Il traffico è considerato rilevante se la distanza verticale dal traffico opposto è meno di 1500 m e la distanza orizzontale è meno di 20 NM.</translation>
+        <translation>Il traffico è considerato rilevante se la distanza verticale dall&apos;altro traffico è meno di 1500 m e la distanza orizzontale è meno di 20 NM.</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/TrafficReceiver.qml" line="532"/>

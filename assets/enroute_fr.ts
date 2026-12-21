@@ -4339,7 +4339,7 @@ Message: Enroute Flight Navigation
     <message>
         <location filename="../../../src/Librarian.cpp" line="298"/>
         <source>This section applies only if you add a connection to the Open Glider Network. The app never sets up this connection by itself.</source>
-        <translation>Cette section ne s’applique que si vous ajoutez une connexion à l’Open Glider Network. L’application n’établit jamais cette connexion d’elle-même</translation>
+        <translation>Cette section ne s’applique que si vous ajoutez une connexion à l’Open Glider Network. L’application n’établit jamais cette connexion d’elle-même.</translation>
     </message>
     <message>
         <location filename="../../../src/Librarian.cpp" line="299"/>

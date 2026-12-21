@@ -12290,7 +12290,7 @@ por favor, póngase en contacto con nosotros abriendo una solicitud GitHub.&lt;/
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="1366"/>
         <source>light hail showers</source>
-        <translation>chubascos ligero de granizo</translation>
+        <translation>chubascos ligeros de granizo</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="1369"/>
@@ -12515,7 +12515,7 @@ por favor, póngase en contacto con nosotros abriendo una solicitud GitHub.&lt;/
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="1576"/>
         <source>rain showers</source>
-        <translation>aguacero</translation>
+        <translation>chubascos de lluvia</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="1579"/>
@@ -12850,12 +12850,12 @@ por favor, póngase en contacto con nosotros abriendo una solicitud GitHub.&lt;/
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="1882"/>
         <source>moderate shower with small hail</source>
-        <translation>chubasco moderato con granizo pequeño</translation>
+        <translation>chubasco moderado con granizo pequeño</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="1885"/>
         <source>heavy shower with small hail</source>
-        <translation>chubasco furte con granizo pequeño</translation>
+        <translation>chubasco fuerte con granizo pequeño</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="1888"/>
