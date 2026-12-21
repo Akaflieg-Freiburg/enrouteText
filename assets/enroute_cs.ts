@@ -4377,7 +4377,7 @@ Zpráva:  Enroute Flight Navigation
     <message>
         <location filename="../../../src/qml/items/MFM.qml" line="724"/>
         <source>Airspaces up to %1</source>
-        <translation>Letecké prostory do %1</translation>
+        <translation>Vzdušné prostory do %1</translation>
     </message>
     <message>
         <location filename="../../../src/qml/items/MFM.qml" line="727"/>
@@ -4635,7 +4635,7 @@ Zpráva:  Enroute Flight Navigation
     <message>
         <location filename="../../../src/qml/dialogs/NotamListDialog.qml" line="71"/>
         <source>Marked as Read</source>
-        <translation>Označit jako přečtené</translation>
+        <translation>Označeno jako přečtené</translation>
     </message>
     <message>
         <location filename="../../../src/qml/dialogs/NotamListDialog.qml" line="142"/>
@@ -4660,7 +4660,7 @@ Zpráva:  Enroute Flight Navigation
     <message>
         <location filename="../../../src/qml/dialogs/NotamListDialog.qml" line="205"/>
         <source>Expand Abbreviations</source>
-        <translation>Rozšířit zkratky</translation>
+        <translation>Rozepsat zkratky</translation>
     </message>
 </context>
 <context>
@@ -9125,7 +9125,7 @@ můžeme získat.&lt;/p&gt;
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="544"/>
         <source>recent %1</source>
-        <translation>minulý %1</translation>
+        <translation>nedávný %1</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="549"/>
@@ -9629,7 +9629,7 @@ můžeme získat.&lt;/p&gt;
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="1032"/>
         <source>Light clear icing in precipitation</source>
-        <translation>Slabá průsvitná námraza v srážkách</translation>
+        <translation>Slabá průsvitná námraza ve srážkách</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="1035"/>
@@ -9644,7 +9644,7 @@ můžeme získat.&lt;/p&gt;
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="1041"/>
         <source>Moderate clear icing in precipitation</source>
-        <translation>Mírná průsvitná námraza v srážkách</translation>
+        <translation>Mírná průsvitná námraza ve srážkách</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="1044"/>
@@ -9659,7 +9659,7 @@ můžeme získat.&lt;/p&gt;
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="1050"/>
         <source>Severe clear icing in precipitation</source>
-        <translation>Silná průsvitná námraza v srážkách</translation>
+        <translation>Silná průsvitná námraza ve srážkách</translation>
     </message>
     <message>
         <location filename="../../../src/weather/Decoder.cpp" line="1053"/>
@@ -11813,7 +11813,7 @@ můžeme získat.&lt;/p&gt;
     <message>
         <location filename="../../../src/weather/METAR.cpp" line="271"/>
         <source>low IMC</source>
-        <translation>minimální IMC</translation>
+        <translation>nízké IMC</translation>
     </message>
     <message>
         <location filename="../../../src/weather/METAR.cpp" line="280"/>
