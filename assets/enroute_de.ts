@@ -1956,27 +1956,27 @@ anderes dazu sagen können.&lt;/p&gt;
     <message>
         <location filename="../../../src/dataManagement/SSLErrorHandler.cpp" line="56"/>
         <source>Maps, weather data or NOTAMs from these servers cannot be downloaded. Please check the following.</source>
-        <translation type="unfinished"></translation>
+        <translation>Von diesem Server können keine Karten, Wetterdaten oder NOTAMs heruntergeladen werden. Bitte prüfen Sie das Folgende.</translation>
     </message>
     <message>
         <location filename="../../../src/dataManagement/SSLErrorHandler.cpp" line="60"/>
         <source>Are date and time of your device set correctly?</source>
-        <translation type="unfinished"></translation>
+        <translation>Sind Datum und Uhrzeit ihres Geräts richtig eingestellt?</translation>
     </message>
     <message>
         <location filename="../../../src/dataManagement/SSLErrorHandler.cpp" line="63"/>
         <source>Does your Wi-Fi network require you to log in on a web page first?</source>
-        <translation type="unfinished"></translation>
+        <translation>Erfordert ihr WLAN zunächst die Anmeldung auf einer Webseite?</translation>
     </message>
     <message>
         <location filename="../../../src/dataManagement/SSLErrorHandler.cpp" line="66"/>
         <source>Has your device received system updates recently? Outdated systems lack the security certificates that are required for secure connections. &lt;a href=&apos;https://akaflieg-freiburg.github.io/enrouteManual/forward.html#networksecurity&apos;&gt;See the platform notes in the manual&lt;/a&gt; for more details.</source>
-        <translation type="unfinished"></translation>
+        <translation>Hat ihr Gerät kürzlich System-Updates erhalten? Veralteten Systemen fehlen die für sichere Verbindungen benötigten Sicherheitszertifikate. Details dazu finden Sie in den &lt;a href=&apos;https://akaflieg-freiburg.github.io/enrouteManual/forward.html#networksecurity&apos;&gt; Plattform-Hinweisen im Handbuch&lt;/a&gt;.</translation>
     </message>
     <message>
         <location filename="../../../src/dataManagement/SSLErrorHandler.cpp" line="73"/>
         <source>If none of this applies, then your internet connection might be manipulated. Try a different network.</source>
-        <translation type="unfinished"></translation>
+        <translation>Wenn das alles nicht passt, kann Ihre Internetverbindung manipuliert worden sein. Versuchen Sie ein anderes Netzwerk.</translation>
     </message>
     <message>
         <source>You can choose to ignore this warning in the future and to connect anyway. This will however leave the data transfer open to tampering and manipulation.</source>
