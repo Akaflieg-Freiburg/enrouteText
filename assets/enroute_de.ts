@@ -4593,22 +4593,22 @@ Wenn Sie lieber mit einem Schreibtisch-PC arbeiten, können sie sich die Bankver
 <context>
     <name>Global</name>
     <message>
-        <location filename="../../../src/qml/items/Global.qml" line="75"/>
+        <location filename="../../../src/qml/items/Global.qml" line="79"/>
         <source>In order to show the manual, &lt;strong&gt;Enroute Flight Navigation&lt;/strong&gt; will ask your system to open an external web site hosted by GitHub.</source>
         <translation>Zur Anzeige des Handbuchs öffnet &lt;strong&gt;Enroute Flight Navigation&lt;/strong&gt; über Ihr System eine externe Website auf GitHub.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/items/Global.qml" line="121"/>
+        <location filename="../../../src/qml/items/Global.qml" line="125"/>
         <source>Map Mode: North Up</source>
         <translation>Kartenmodus: Norden oben</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/items/Global.qml" line="123"/>
+        <location filename="../../../src/qml/items/Global.qml" line="127"/>
         <source>Map Mode: Track Up</source>
         <translation>Kartenmodus: Flugrichtung oben</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/items/Global.qml" line="125"/>
+        <location filename="../../../src/qml/items/Global.qml" line="129"/>
         <source>Map Mode: User Defined Direction Up</source>
         <translation>Kartenmodus: Benutzerdefinierte Richtung oben</translation>
     </message>
@@ -6608,12 +6608,12 @@ Choose &lt;strong&gt;Library/Maps and Data&lt;/strong&gt; to open the map manage
 <context>
     <name>NOTAM::NOTAMProvider</name>
     <message>
-        <location filename="../../../src/notam/NOTAMProvider.cpp" line="542"/>
+        <location filename="../../../src/notam/NOTAMProvider.cpp" line="564"/>
         <source>NOTAMs not current around own position, requesting update</source>
         <translation>Die NOTAMs um die aktuelle Position sind nicht aktuell, Update wird angefordert</translation>
     </message>
     <message>
-        <location filename="../../../src/notam/NOTAMProvider.cpp" line="549"/>
+        <location filename="../../../src/notam/NOTAMProvider.cpp" line="571"/>
         <source>NOTAMs not current around waypoint, requesting update</source>
         <translation>Die NOTAMs um den Wegpunkt sind nicht aktuell, Update wird angefordert</translation>
     </message>
@@ -6836,22 +6836,22 @@ Choose &lt;strong&gt;Library/Maps and Data&lt;/strong&gt; to open the map manage
 <context>
     <name>Navigation::Navigator</name>
     <message>
-        <location filename="../../../src/navigation/Navigator.cpp" line="358"/>
+        <location filename="../../../src/navigation/Navigator.cpp" line="360"/>
         <source>Cruise speed not specified.</source>
         <translation>Reisegeschwindigkeit nicht angegeben.</translation>
     </message>
     <message>
-        <location filename="../../../src/navigation/Navigator.cpp" line="362"/>
+        <location filename="../../../src/navigation/Navigator.cpp" line="364"/>
         <source>Wind speed not specified.</source>
         <translation>Windgeschwindigkeit nicht angegeben.</translation>
     </message>
     <message>
-        <location filename="../../../src/navigation/Navigator.cpp" line="366"/>
+        <location filename="../../../src/navigation/Navigator.cpp" line="368"/>
         <source>Wind direction not specified.</source>
         <translation>Windrichtung nicht angegeben.</translation>
     </message>
     <message>
-        <location filename="../../../src/navigation/Navigator.cpp" line="370"/>
+        <location filename="../../../src/navigation/Navigator.cpp" line="372"/>
         <source>Computation incomplete. %1</source>
         <translation>Berechnung unvollständig. %1</translation>
     </message>
@@ -7214,22 +7214,22 @@ haben, melden Sie sich bitte bei uns über einen neuen GitHub-Issue.&lt;/p&gt;
 <context>
     <name>Platform::FileExchange</name>
     <message>
-        <location filename="../../../src/platform/FileExchange_Android.cpp" line="107"/>
+        <location filename="../../../src/platform/FileExchange_Android.cpp" line="109"/>
         <source>No suitable file sharing app could be found.</source>
         <translation>Keine geeignete App gefunden, um die Daten zu teilen.</translation>
     </message>
     <message>
-        <location filename="../../../src/platform/FileExchange_Android.cpp" line="119"/>
+        <location filename="../../../src/platform/FileExchange_Android.cpp" line="121"/>
         <source>No suitable app for viewing this data could be found.</source>
         <translation>Keine geeignete App gefunden, um diese Daten anzuzeigen.</translation>
     </message>
     <message>
-        <location filename="../../../src/platform/FileExchange_Android.cpp" line="127"/>
+        <location filename="../../../src/platform/FileExchange_Android.cpp" line="129"/>
         <source>Another file save operation is already in progress.</source>
         <translation>Zzt. läuft gerade ein anderer Speichervorgang.</translation>
     </message>
     <message>
-        <location filename="../../../src/platform/FileExchange_Android.cpp" line="134"/>
+        <location filename="../../../src/platform/FileExchange_Android.cpp" line="136"/>
         <source>Unable to open the system file dialog.</source>
         <translation>Kann den Datei-Systemdialog nicht öffnen.</translation>
     </message>
@@ -7269,12 +7269,11 @@ haben, melden Sie sich bitte bei uns über einen neuen GitHub-Issue.&lt;/p&gt;
         <translation>Daten exportieren</translation>
     </message>
     <message>
-        <location filename="../../../src/platform/FileExchange_Android.cpp" line="199"/>
         <source>Unable to open file &lt;strong&gt;%1&lt;/strong&gt;.</source>
-        <translation>Kann Datei &lt;strong&gt;%1&lt;/strong&gt; nicht öffnen.</translation>
+        <translation type="vanished">Kann Datei &lt;strong&gt;%1&lt;/strong&gt; nicht öffnen.</translation>
     </message>
     <message>
-        <location filename="../../../src/platform/FileExchange_Android.cpp" line="212"/>
+        <location filename="../../../src/platform/FileExchange_Android.cpp" line="205"/>
         <source>Unable to write to file &lt;strong&gt;%1&lt;/strong&gt;.</source>
         <translation>Kann nicht in Datei &lt;strong&gt;%1&lt;/strong&gt; schreiben.</translation>
     </message>
@@ -7834,19 +7833,19 @@ haben, melden Sie sich bitte bei uns über einen neuen GitHub-Issue.&lt;/p&gt;
         <translation type="vanished">Keine NOTAMs</translation>
     </message>
     <message>
-        <location filename="../../../src/notam/NOTAMList.cpp" line="93"/>
+        <location filename="../../../src/notam/NOTAMList.cpp" line="92"/>
         <source>No NOTAMs known</source>
         <comment>NOTAM::NotamList</comment>
         <translation>Keine NOTAMs bekannt</translation>
     </message>
     <message>
-        <location filename="../../../src/notam/NOTAMList.cpp" line="97"/>
+        <location filename="../../../src/notam/NOTAMList.cpp" line="96"/>
         <source>NOTAMs available</source>
         <comment>NOTAM::NotamList</comment>
         <translation>NOTAMs vorhanden</translation>
     </message>
     <message>
-        <location filename="../../../src/notam/NOTAMList.cpp" line="102"/>
+        <location filename="../../../src/notam/NOTAMList.cpp" line="101"/>
         <source>Update requested.</source>
         <comment>NOTAM::NotamList</comment>
         <translation>Update angefordert.</translation>
@@ -8977,17 +8976,17 @@ haben, melden Sie sich bitte bei uns über einen neuen GitHub-Issue.&lt;/p&gt;
 <context>
     <name>RemainingRouteBar</name>
     <message>
-        <location filename="../../../src/qml/items/RemainingRouteBar.qml" line="227"/>
+        <location filename="../../../src/qml/items/RemainingRouteBar.qml" line="241"/>
         <source>Position unknown.</source>
         <translation>Position unbekannt.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/items/RemainingRouteBar.qml" line="229"/>
+        <location filename="../../../src/qml/items/RemainingRouteBar.qml" line="243"/>
         <source>More than %1 off route.</source>
         <translation>Über %1 abseits der Route.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/items/RemainingRouteBar.qml" line="231"/>
+        <location filename="../../../src/qml/items/RemainingRouteBar.qml" line="245"/>
         <source>Near destination.</source>
         <translation>Nahe am Ziel.</translation>
     </message>
@@ -15616,45 +15615,45 @@ haben, melden Sie sich bitte bei uns über einen neuen GitHub-Issue.&lt;/p&gt;
         <translation type="vanished">Sie haben entschieden, Netzwerksicherheits-Fehler zukünftig zu ignorieren. **Dies stellt ein Sicherheitsrisiko dar.** In den Einstellungen können Sie auf Wunsch das ursprüngliche, sichere Verhalten der App wiederherstellen.</translation>
     </message>
     <message>
-        <location filename="../../../src/main.cpp" line="158"/>
+        <location filename="../../../src/main.cpp" line="169"/>
         <source>Enroute Flight Navigation is a free navigation app for VFR pilots,
 developed as a project of Akaflieg Freiburg.</source>
         <translation>Enroute Flight Navigation ist eine kostenlose Navigations-App für VFR-Piloten,
 entwickelt als Projekt der Akaflieg Freiburg.</translation>
     </message>
     <message>
-        <location filename="../../../src/main.cpp" line="163"/>
+        <location filename="../../../src/main.cpp" line="174"/>
         <source>Run simulator and generate screenshots for Google Play</source>
         <translation>Simulator starten und Screenshots für Google Play erzeugen</translation>
     </message>
     <message>
-        <location filename="../../../src/main.cpp" line="168"/>
+        <location filename="../../../src/main.cpp" line="179"/>
         <source>Run simulator and generate screenshots for macOS</source>
         <translation>Starten Sie den Simulator und erzeugen Sie Screenshots für macOS</translation>
     </message>
     <message>
-        <location filename="../../../src/main.cpp" line="173"/>
+        <location filename="../../../src/main.cpp" line="184"/>
         <source>Run simulator and generate screenshots for iOS</source>
         <translation>Simulator starten und Screenshots für iOS erzeugen</translation>
     </message>
     <message>
-        <location filename="../../../src/main.cpp" line="177"/>
+        <location filename="../../../src/main.cpp" line="188"/>
         <source>Run simulator and generate screenshots for the manual</source>
         <translation>Simulator starten und Screenshots fürs Handbuch erzeugen</translation>
     </message>
     <message>
-        <location filename="../../../src/main.cpp" line="182"/>
+        <location filename="../../../src/main.cpp" line="193"/>
         <source>Open every page and dialog once, then quit. The exit code is 1 if the QML engine reported problems. Runs with QStandardPaths test mode, so user data is untouched.</source>
         <translatorcomment>schau mal drauf</translatorcomment>
         <translation>Jede Seite und jeden Dialog einmal öffnen, dann beenden. Der Exit-Code ist 1, wenn die QML-Engine Probleme gemeldet hat. Läuft im Test-Modus von QStandardPaths. Benutzerdaten bleiben unberührt.</translation>
     </message>
     <message>
-        <location filename="../../../src/main.cpp" line="187"/>
+        <location filename="../../../src/main.cpp" line="198"/>
         <source>look up string using Librarian::getStringFromRessource and print it to stdout</source>
         <translation>Textstring mittels Librarian::getStringFromRessource abrufen und nach stdout ausgeben</translation>
     </message>
     <message>
-        <location filename="../../../src/main.cpp" line="189"/>
+        <location filename="../../../src/main.cpp" line="200"/>
         <source>string name</source>
         <translation>Name der Zeichenkette</translation>
     </message>
@@ -15663,7 +15662,7 @@ entwickelt als Projekt der Akaflieg Freiburg.</translation>
         <translation type="vanished">Simulator starten und Screenshots für das Handbuch erzeugen</translation>
     </message>
     <message>
-        <location filename="../../../src/main.cpp" line="191"/>
+        <location filename="../../../src/main.cpp" line="202"/>
         <source>File to import.</source>
         <translation>Datei zum Importieren.</translation>
     </message>

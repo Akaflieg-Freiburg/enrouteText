@@ -1301,27 +1301,27 @@ de rester patients, car le développement d&apos;un logiciel de qualité demande
     <message>
         <location filename="../../../src/dataManagement/SSLErrorHandler.cpp" line="56"/>
         <source>Maps, weather data or NOTAMs from these servers cannot be downloaded. Please check the following.</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Les cartes, les données météo ou les NOTAM ne peuvent pas être téléchargés depuis ces serveurs. Veuillez vérifier les points suivants.</translation>
     </message>
     <message>
         <location filename="../../../src/dataManagement/SSLErrorHandler.cpp" line="60"/>
         <source>Are date and time of your device set correctly?</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">La date et l&apos;heure de votre appareil sont-elles correctement réglées ?</translation>
     </message>
     <message>
         <location filename="../../../src/dataManagement/SSLErrorHandler.cpp" line="63"/>
         <source>Does your Wi-Fi network require you to log in on a web page first?</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Votre réseau Wi-Fi exige-t-il d&apos;abord une connexion sur une page web ?</translation>
     </message>
     <message>
         <location filename="../../../src/dataManagement/SSLErrorHandler.cpp" line="66"/>
         <source>Has your device received system updates recently? Outdated systems lack the security certificates that are required for secure connections. &lt;a href=&apos;https://akaflieg-freiburg.github.io/enrouteManual/forward.html#networksecurity&apos;&gt;See the platform notes in the manual&lt;/a&gt; for more details.</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Votre appareil a-t-il reçu récemment des mises à jour du système ? Les systèmes obsolètes ne disposent pas des certificats de sécurité nécessaires aux connexions sécurisées. Pour plus de détails, &lt;a href=&apos;https://akaflieg-freiburg.github.io/enrouteManual/forward.html#networksecurity&apos;&gt;consultez les notes sur les plateformes dans le manuel&lt;/a&gt;.</translation>
     </message>
     <message>
         <location filename="../../../src/dataManagement/SSLErrorHandler.cpp" line="73"/>
         <source>If none of this applies, then your internet connection might be manipulated. Try a different network.</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Si rien de tout cela ne s&apos;applique, il est possible que votre connexion Internet soit manipulée. Essayez un autre réseau.</translation>
     </message>
     <message>
         <source>You can choose to ignore this warning in the future and to connect anyway. This will however leave the data transfer open to tampering and manipulation.</source>
@@ -3565,22 +3565,22 @@ Message: Enroute Flight Navigation
 <context>
     <name>Global</name>
     <message>
-        <location filename="../../../src/qml/items/Global.qml" line="75"/>
+        <location filename="../../../src/qml/items/Global.qml" line="79"/>
         <source>In order to show the manual, &lt;strong&gt;Enroute Flight Navigation&lt;/strong&gt; will ask your system to open an external web site hosted by GitHub.</source>
         <translation>Afin d&apos;afficher le manuel, &lt;strong&gt;Enroute Flight Navigation&lt;/strong&gt; demandera à votre système d&apos;ouvrir un site Web externe hébergé par GitHub.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/items/Global.qml" line="121"/>
+        <location filename="../../../src/qml/items/Global.qml" line="125"/>
         <source>Map Mode: North Up</source>
         <translation>Mode carte : Nord vers le haut</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/items/Global.qml" line="123"/>
+        <location filename="../../../src/qml/items/Global.qml" line="127"/>
         <source>Map Mode: Track Up</source>
         <translation>Mode carte : Route vers le haut</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/items/Global.qml" line="125"/>
+        <location filename="../../../src/qml/items/Global.qml" line="129"/>
         <source>Map Mode: User Defined Direction Up</source>
         <translation>Mode carte: direction vers le haut définie par l&apos;utilisateur</translation>
     </message>
@@ -4796,12 +4796,12 @@ Message: Enroute Flight Navigation
 <context>
     <name>NOTAM::NOTAMProvider</name>
     <message>
-        <location filename="../../../src/notam/NOTAMProvider.cpp" line="542"/>
+        <location filename="../../../src/notam/NOTAMProvider.cpp" line="564"/>
         <source>NOTAMs not current around own position, requesting update</source>
         <translation>Les NOTAM autour de votre position ne sont pas à jour, demande de mise à jour</translation>
     </message>
     <message>
-        <location filename="../../../src/notam/NOTAMProvider.cpp" line="549"/>
+        <location filename="../../../src/notam/NOTAMProvider.cpp" line="571"/>
         <source>NOTAMs not current around waypoint, requesting update</source>
         <translation>Les NOTAM autour du point de cheminement ne sont pas à jour, demande de mise à jour</translation>
     </message>
@@ -4919,22 +4919,22 @@ Message: Enroute Flight Navigation
 <context>
     <name>Navigation::Navigator</name>
     <message>
-        <location filename="../../../src/navigation/Navigator.cpp" line="358"/>
+        <location filename="../../../src/navigation/Navigator.cpp" line="360"/>
         <source>Cruise speed not specified.</source>
         <translation>Vitesse de croisière non spécifiée.</translation>
     </message>
     <message>
-        <location filename="../../../src/navigation/Navigator.cpp" line="362"/>
+        <location filename="../../../src/navigation/Navigator.cpp" line="364"/>
         <source>Wind speed not specified.</source>
         <translation>Vitesse du vent non spécifiée.</translation>
     </message>
     <message>
-        <location filename="../../../src/navigation/Navigator.cpp" line="366"/>
+        <location filename="../../../src/navigation/Navigator.cpp" line="368"/>
         <source>Wind direction not specified.</source>
         <translation>Direction du vent non spécifiée.</translation>
     </message>
     <message>
-        <location filename="../../../src/navigation/Navigator.cpp" line="370"/>
+        <location filename="../../../src/navigation/Navigator.cpp" line="372"/>
         <source>Computation incomplete. %1</source>
         <translation>Calcul non-terminé. %1</translation>
     </message>
@@ -5257,22 +5257,22 @@ en programmation C++/Qt et avec les sytèmes Apple, contactez-nous via GitHub.&l
 <context>
     <name>Platform::FileExchange</name>
     <message>
-        <location filename="../../../src/platform/FileExchange_Android.cpp" line="107"/>
+        <location filename="../../../src/platform/FileExchange_Android.cpp" line="109"/>
         <source>No suitable file sharing app could be found.</source>
         <translation>Aucune application de partage de fichiers appropriée n&apos;a été trouvée</translation>
     </message>
     <message>
-        <location filename="../../../src/platform/FileExchange_Android.cpp" line="119"/>
+        <location filename="../../../src/platform/FileExchange_Android.cpp" line="121"/>
         <source>No suitable app for viewing this data could be found.</source>
         <translation>Aucune application permettant de visualiser ces données n&apos;a été trouvée.</translation>
     </message>
     <message>
-        <location filename="../../../src/platform/FileExchange_Android.cpp" line="127"/>
+        <location filename="../../../src/platform/FileExchange_Android.cpp" line="129"/>
         <source>Another file save operation is already in progress.</source>
         <translation>Une autre opération de sauvegarde de fichiers est déjà en cours.</translation>
     </message>
     <message>
-        <location filename="../../../src/platform/FileExchange_Android.cpp" line="134"/>
+        <location filename="../../../src/platform/FileExchange_Android.cpp" line="136"/>
         <source>Unable to open the system file dialog.</source>
         <translation>Impossible d’ouvrir la boîte de dialogue de fichiers du système.</translation>
     </message>
@@ -5308,12 +5308,11 @@ en programmation C++/Qt et avec les sytèmes Apple, contactez-nous via GitHub.&l
         <translation>Exporter des données</translation>
     </message>
     <message>
-        <location filename="../../../src/platform/FileExchange_Android.cpp" line="199"/>
         <source>Unable to open file &lt;strong&gt;%1&lt;/strong&gt;.</source>
-        <translation>Impossible d&apos;ouvrir le fichier &lt;strong&gt;%1&lt;/strong&gt;.</translation>
+        <translation type="vanished">Impossible d&apos;ouvrir le fichier &lt;strong&gt;%1&lt;/strong&gt;.</translation>
     </message>
     <message>
-        <location filename="../../../src/platform/FileExchange_Android.cpp" line="212"/>
+        <location filename="../../../src/platform/FileExchange_Android.cpp" line="205"/>
         <source>Unable to write to file &lt;strong&gt;%1&lt;/strong&gt;.</source>
         <translation>Impossible d&apos;écrire dans le fichier &lt;strong&gt;%1&lt;/strong&gt;.</translation>
     </message>
@@ -5739,20 +5738,20 @@ en programmation C++/Qt et avec les sytèmes Apple, contactez-nous via GitHub.&l
         <translation type="vanished">Ecriture du fichier &apos;%1&apos; impossible.</translation>
     </message>
     <message>
-        <location filename="../../../src/notam/NOTAMList.cpp" line="93"/>
+        <location filename="../../../src/notam/NOTAMList.cpp" line="92"/>
         <source>No NOTAMs known</source>
         <comment>NOTAM::NotamList</comment>
         <translation>Aucun NOTAM trouvé</translation>
     </message>
     <message>
-        <location filename="../../../src/notam/NOTAMList.cpp" line="97"/>
+        <location filename="../../../src/notam/NOTAMList.cpp" line="96"/>
         <source>NOTAMs available</source>
         <comment>NOTAM::NotamList</comment>
         <translatorcomment>NOTAM::NotamList</translatorcomment>
         <translation>NOTAM disponibles</translation>
     </message>
     <message>
-        <location filename="../../../src/notam/NOTAMList.cpp" line="102"/>
+        <location filename="../../../src/notam/NOTAMList.cpp" line="101"/>
         <source>Update requested.</source>
         <comment>NOTAM::NotamList</comment>
         <translatorcomment>NOTAM::NotamList</translatorcomment>
@@ -6707,17 +6706,17 @@ en programmation C++/Qt et avec les sytèmes Apple, contactez-nous via GitHub.&l
 <context>
     <name>RemainingRouteBar</name>
     <message>
-        <location filename="../../../src/qml/items/RemainingRouteBar.qml" line="227"/>
+        <location filename="../../../src/qml/items/RemainingRouteBar.qml" line="241"/>
         <source>Position unknown.</source>
         <translation>Position inconnue.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/items/RemainingRouteBar.qml" line="229"/>
+        <location filename="../../../src/qml/items/RemainingRouteBar.qml" line="243"/>
         <source>More than %1 off route.</source>
         <translation>A plus de %1 de la route.</translation>
     </message>
     <message>
-        <location filename="../../../src/qml/items/RemainingRouteBar.qml" line="231"/>
+        <location filename="../../../src/qml/items/RemainingRouteBar.qml" line="245"/>
         <source>Near destination.</source>
         <translation>Près de la destination.</translation>
     </message>
@@ -12793,48 +12792,48 @@ en programmation C++/Qt et avec les sytèmes Apple, contactez-nous via GitHub.&l
         <translation type="vanished">Paramètres de sécurité réseau</translation>
     </message>
     <message>
-        <location filename="../../../src/main.cpp" line="158"/>
+        <location filename="../../../src/main.cpp" line="169"/>
         <source>Enroute Flight Navigation is a free navigation app for VFR pilots,
 developed as a project of Akaflieg Freiburg.</source>
         <translation>Enroute Flight Navigation est une application de navigation VFR gratuite développée en tant que projet de l&apos;aéroclub Akaflieg Freiburg.</translation>
     </message>
     <message>
-        <location filename="../../../src/main.cpp" line="163"/>
+        <location filename="../../../src/main.cpp" line="174"/>
         <source>Run simulator and generate screenshots for Google Play</source>
         <translation>Exécuter le simulateur et générer des captures d’écran pour Google Play</translation>
     </message>
     <message>
-        <location filename="../../../src/main.cpp" line="168"/>
+        <location filename="../../../src/main.cpp" line="179"/>
         <source>Run simulator and generate screenshots for macOS</source>
         <translation>Exécuter le simulateur et générer des captures d’écran pour MacOs</translation>
     </message>
     <message>
-        <location filename="../../../src/main.cpp" line="173"/>
+        <location filename="../../../src/main.cpp" line="184"/>
         <source>Run simulator and generate screenshots for iOS</source>
         <translation>Exécuter le simulateur et générer des captures d’écran pour iOS</translation>
     </message>
     <message>
-        <location filename="../../../src/main.cpp" line="177"/>
+        <location filename="../../../src/main.cpp" line="188"/>
         <source>Run simulator and generate screenshots for the manual</source>
         <translation>Exécuter le simulateur et générer des captures d’écran pour le manuel</translation>
     </message>
     <message>
-        <location filename="../../../src/main.cpp" line="182"/>
+        <location filename="../../../src/main.cpp" line="193"/>
         <source>Open every page and dialog once, then quit. The exit code is 1 if the QML engine reported problems. Runs with QStandardPaths test mode, so user data is untouched.</source>
         <translation>Ouvre chaque page et chaque boîte de dialogue une fois, puis quitte. Le code de sortie est 1 si le moteur QML a signalé des problèmes. S&apos;exécute avec le mode test de QStandardPaths, les données utilisateur restent donc intactes.</translation>
     </message>
     <message>
-        <location filename="../../../src/main.cpp" line="187"/>
+        <location filename="../../../src/main.cpp" line="198"/>
         <source>look up string using Librarian::getStringFromRessource and print it to stdout</source>
         <translation>rechercher une chaîne de code à l&apos;aide de Librarian :: getStringFromRessource et l&apos;imprimer sur stdout</translation>
     </message>
     <message>
-        <location filename="../../../src/main.cpp" line="189"/>
+        <location filename="../../../src/main.cpp" line="200"/>
         <source>string name</source>
         <translation>Nom de la chaîne de code</translation>
     </message>
     <message>
-        <location filename="../../../src/main.cpp" line="191"/>
+        <location filename="../../../src/main.cpp" line="202"/>
         <source>File to import.</source>
         <translation>Fichier à importer</translation>
     </message>
