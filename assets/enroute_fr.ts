@@ -1301,27 +1301,27 @@ de rester patients, car le développement d&apos;un logiciel de qualité demande
     <message>
         <location filename="../../../src/dataManagement/SSLErrorHandler.cpp" line="56"/>
         <source>Maps, weather data or NOTAMs from these servers cannot be downloaded. Please check the following.</source>
-        <translation type="unfinished">Les cartes, les données météo ou les NOTAM ne peuvent pas être téléchargés depuis ces serveurs. Veuillez vérifier les points suivants.</translation>
+        <translation>Les cartes, les données météo ou les NOTAM ne peuvent pas être téléchargés depuis ces serveurs. Veuillez vérifier les points suivants.</translation>
     </message>
     <message>
         <location filename="../../../src/dataManagement/SSLErrorHandler.cpp" line="60"/>
         <source>Are date and time of your device set correctly?</source>
-        <translation type="unfinished">La date et l&apos;heure de votre appareil sont-elles correctement réglées ?</translation>
+        <translation>La date et l&apos;heure de votre appareil sont-elles correctement réglées ?</translation>
     </message>
     <message>
         <location filename="../../../src/dataManagement/SSLErrorHandler.cpp" line="63"/>
         <source>Does your Wi-Fi network require you to log in on a web page first?</source>
-        <translation type="unfinished">Votre réseau Wi-Fi exige-t-il d&apos;abord une connexion sur une page web ?</translation>
+        <translation>Votre réseau Wi-Fi exige-t-il d&apos;abord une connexion sur une page web ?</translation>
     </message>
     <message>
         <location filename="../../../src/dataManagement/SSLErrorHandler.cpp" line="66"/>
         <source>Has your device received system updates recently? Outdated systems lack the security certificates that are required for secure connections. &lt;a href=&apos;https://akaflieg-freiburg.github.io/enrouteManual/forward.html#networksecurity&apos;&gt;See the platform notes in the manual&lt;/a&gt; for more details.</source>
-        <translation type="unfinished">Votre appareil a-t-il reçu récemment des mises à jour du système ? Les systèmes obsolètes ne disposent pas des certificats de sécurité nécessaires aux connexions sécurisées. Pour plus de détails, &lt;a href=&apos;https://akaflieg-freiburg.github.io/enrouteManual/forward.html#networksecurity&apos;&gt;consultez les notes sur les plateformes dans le manuel&lt;/a&gt;.</translation>
+        <translation>Votre appareil a-t-il reçu récemment des mises à jour du système ? Les systèmes obsolètes ne disposent pas des certificats de sécurité nécessaires aux connexions sécurisées. Pour plus de détails, &lt;a href=&apos;https://akaflieg-freiburg.github.io/enrouteManual/forward.html#networksecurity&apos;&gt;consultez les notes sur les plateformes dans le manuel&lt;/a&gt;.</translation>
     </message>
     <message>
         <location filename="../../../src/dataManagement/SSLErrorHandler.cpp" line="73"/>
         <source>If none of this applies, then your internet connection might be manipulated. Try a different network.</source>
-        <translation type="unfinished">Si rien de tout cela ne s&apos;applique, il est possible que votre connexion Internet soit manipulée. Essayez un autre réseau.</translation>
+        <translation>Si rien de tout cela ne s&apos;applique, il est possible que votre connexion Internet soit manipulée. Essayez un autre réseau.</translation>
     </message>
     <message>
         <source>You can choose to ignore this warning in the future and to connect anyway. This will however leave the data transfer open to tampering and manipulation.</source>
