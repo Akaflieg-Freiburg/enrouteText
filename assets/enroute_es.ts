@@ -1211,7 +1211,7 @@ tipo de información que podríamos usar en nuestra aplicación.&lt;/p&gt;
     <message>
         <location filename="../../../src/qml/pages/ConnectionManager.qml" line="336"/>
         <source>If no recent position is available, the app sends the center of the map shown in the app instead.</source>
-        <translation type="unfinished">Si no hay ninguna posición reciente disponible, la aplicación envía en su lugar el centro del mapa que se muestra en la aplicación.</translation>
+        <translation>Si no hay ninguna posición reciente disponible, la aplicación envía en su lugar el centro del mapa que se muestra en la aplicación.</translation>
     </message>
     <message>
         <location filename="../../../src/qml/pages/ConnectionManager.qml" line="337"/>
@@ -1699,27 +1699,27 @@ tipo de información que podríamos usar en nuestra aplicación.&lt;/p&gt;
     <message>
         <location filename="../../../src/dataManagement/SSLErrorHandler.cpp" line="56"/>
         <source>Maps, weather data or NOTAMs from these servers cannot be downloaded. Please check the following.</source>
-        <translation type="unfinished">No se pueden descargar mapas, datos meteorológicos ni NOTAM de estos servidores. Compruebe lo siguiente.</translation>
+        <translation>No se pueden descargar mapas, datos meteorológicos o NOTAM de estos servidores. Compruebe lo siguiente.</translation>
     </message>
     <message>
         <location filename="../../../src/dataManagement/SSLErrorHandler.cpp" line="60"/>
         <source>Are date and time of your device set correctly?</source>
-        <translation type="unfinished">¿Están bien configuradas la fecha y la hora de su dispositivo?</translation>
+        <translation> ¿La fecha y la hora de su dispositivo están configuradas correctamente?</translation>
     </message>
     <message>
         <location filename="../../../src/dataManagement/SSLErrorHandler.cpp" line="63"/>
         <source>Does your Wi-Fi network require you to log in on a web page first?</source>
-        <translation type="unfinished">¿Su red Wi-Fi requiere que primero inicie sesión en una página web?</translation>
+        <translation>¿Su red Wi-Fi requiere que inicie sesión en una página web primero?</translation>
     </message>
     <message>
         <location filename="../../../src/dataManagement/SSLErrorHandler.cpp" line="66"/>
         <source>Has your device received system updates recently? Outdated systems lack the security certificates that are required for secure connections. &lt;a href=&apos;https://akaflieg-freiburg.github.io/enrouteManual/forward.html#networksecurity&apos;&gt;See the platform notes in the manual&lt;/a&gt; for more details.</source>
-        <translation type="unfinished">¿Ha recibido su dispositivo actualizaciones del sistema recientemente? Los sistemas obsoletos carecen de los certificados de seguridad necesarios para las conexiones seguras. Para más detalles, &lt;a href=&apos;https://akaflieg-freiburg.github.io/enrouteManual/forward.html#networksecurity&apos;&gt;consulte las notas sobre plataformas en el manual&lt;/a&gt;.</translation>
+        <translation>Ha recibido su dispositivo actualizaciones de sistema recientemente? Los sistemas obsoletos carecen de los certificados de seguridad que se requieren para conexiones seguras. &lt;a href=&apos;https://akaflieg-freiburg.github.io/enrouteManual/forward.html#networksecurity’&gt;Consulte las notas de la plataforma en el manual&lt;/a&gt; para más detalles.</translation>
     </message>
     <message>
         <location filename="../../../src/dataManagement/SSLErrorHandler.cpp" line="73"/>
         <source>If none of this applies, then your internet connection might be manipulated. Try a different network.</source>
-        <translation type="unfinished">Si nada de esto se aplica, es posible que su conexión a Internet esté siendo manipulada. Pruebe con otra red.</translation>
+        <translation>Si nada de esto se aplica, es posible que su conexión a Internet esté siendo manipulada. Pruebe con otra red.</translation>
     </message>
     <message>
         <source>You can choose to ignore this warning in the future and to connect anyway. This will however leave the data transfer open to tampering and manipulation.</source>
@@ -4185,7 +4185,7 @@ con los datos de la cuenta bancaria.</translation>
     <message>
         <location filename="../../../src/qml/items/Global.qml" line="79"/>
         <source>In order to show the manual, &lt;strong&gt;Enroute Flight Navigation&lt;/strong&gt; will ask your system to open an external web site hosted by GitHub.</source>
-        <translation type="unfinished">Para mostrar el manual, &lt;strong&gt;Enroute Flight Navigation&lt;/strong&gt; le pedirá a su sistema que abra un sitio web externo alojado en GitHub.</translation>
+        <translation>Para mostrar el manual, &lt;strong&gt;Enroute Flight Navigation&lt;/strong&gt; pedirá a su sistema que abra un sitio web externo alojado por GitHub.</translation>
     </message>
     <message>
         <location filename="../../../src/qml/items/Global.qml" line="125"/>
@@ -5013,37 +5013,37 @@ con los datos de la cuenta bancaria.</translation>
     <message>
         <location filename="../../../src/Librarian.cpp" line="294"/>
         <source>2. Open Glider Network</source>
-        <translation type="unfinished">2. Red Open Glider</translation>
+        <translation>2. Red Open Glider</translation>
     </message>
     <message>
         <location filename="../../../src/Librarian.cpp" line="298"/>
         <source>This section applies only if you add a connection to the Open Glider Network. The app never sets up this connection by itself.</source>
-        <translation type="unfinished">Esta sección solo se aplica si agrega una conexión a la red Open Glider. La aplicación nunca configura esta conexión por sí misma.</translation>
+        <translation>Esta sección solo se aplica si agrega una conexión a la red Open Glider. La aplicación nunca configura esta conexión por sí misma.</translation>
     </message>
     <message>
         <location filename="../../../src/Librarian.cpp" line="299"/>
         <source>As long as the connection is configured, the app communicates with the server &lt;strong&gt;aprs.glidernet.org&lt;/strong&gt; to receive traffic data.</source>
-        <translation type="unfinished">Mientras la conexión esté configurada, la aplicación se comunica con el servidor &lt;strong&gt;aprs.glidernet.org&lt;/strong&gt; para recibir datos de tráfico.</translation>
+        <translation>Mientras la conexión esté configurada, la aplicación se comunica con el servidor &lt;strong&gt;aprs.glidernet.org&lt;/strong&gt; para recibir datos de tráfico.</translation>
     </message>
     <message>
         <location filename="../../../src/Librarian.cpp" line="308"/>
         <source>The center of the map shown in the app, if no recent position is available</source>
-        <translation type="unfinished">El centro del mapa que se muestra en la aplicación, si no hay ninguna posición reciente disponible</translation>
+        <translation>El centro del mapa mostrado en la aplicación, si no hay una posición reciente disponible</translation>
     </message>
     <message>
         <location filename="../../../src/Librarian.cpp" line="309"/>
         <source>The version number of the app and a random identifier</source>
-        <translation type="unfinished">El número de versión de la aplicación y un identificador aleatorio</translation>
+        <translation>El número de versión de la aplicación y un identificador aleatorio</translation>
     </message>
     <message>
         <location filename="../../../src/Librarian.cpp" line="313"/>
         <source>The server needs a location in order to send traffic data for the surrounding area.</source>
-        <translation type="unfinished">El servidor necesita una ubicación para poder enviar datos de tráfico de los alrededores.</translation>
+        <translation>El servidor necesita una ubicación para poder enviar datos de tráfico de los alrededores.</translation>
     </message>
     <message>
         <location filename="../../../src/Librarian.cpp" line="315"/>
         <source>Detailed information can be found at &lt;strong&gt;www.glidernet.org&lt;/strong&gt;.</source>
-        <translation type="unfinished">Puede encontrar información detallada en &lt;strong&gt;www.glidernet.org&lt;/strong&gt;.</translation>
+        <translation>Puede encontrar información detallada en &lt;strong&gt;www.glidernet.org&lt;/strong&gt;.</translation>
     </message>
     <message>
         <location filename="../../../src/Librarian.cpp" line="349"/>
@@ -6818,22 +6818,22 @@ por favor, póngase en contacto con nosotros abriendo una solicitud GitHub.&lt;/
     <message>
         <location filename="../../../src/qml/dialogs/PrivacyWarning.qml" line="61"/>
         <source>&lt;strong&gt;Enroute Flight Navigation&lt;/strong&gt; will ask your system to open an external e-mail app.</source>
-        <translation type="unfinished">&lt;strong&gt;Enroute Flight Navigation&lt;/strong&gt; le pedirá a su sistema que abra una aplicación de correo electrónico externa.</translation>
+        <translation>&lt;strong&gt;Enroute Flight Navigation&lt;/strong&gt; pedirá a su sistema que abra una aplicación de correo electrónico externa.</translation>
     </message>
     <message>
         <location filename="../../../src/qml/dialogs/PrivacyWarning.qml" line="62"/>
         <source>The authors of &lt;strong&gt;Enroute Flight Navigation&lt;/strong&gt; do not control that app, and do not know what data it collects or how that data is processed.</source>
-        <translation type="unfinished">Los autores de &lt;strong&gt;Enroute Flight Navigation&lt;/strong&gt; no controlan esa aplicación y desconocen qué datos recopila y cómo se procesan.</translation>
+        <translation>Los autores de &lt;strong&gt;Enroute Flight Navigation&lt;/strong&gt; no controlan esa aplicación y desconocen qué datos recopila y cómo se procesan.</translation>
     </message>
     <message>
         <location filename="../../../src/qml/dialogs/PrivacyWarning.qml" line="65"/>
         <source>With the click on OK, you consent to opening the e-mail app on your device.</source>
-        <translation type="unfinished">Al hacer clic en Aceptar, usted acepta abrir la aplicación de correo electrónico en su dispositivo.</translation>
+        <translation>Al hacer clic en Aceptar, usted acepta abrir la aplicación de correo electrónico en su dispositivo.</translation>
     </message>
     <message>
         <location filename="../../../src/qml/dialogs/PrivacyWarning.qml" line="68"/>
         <source>&lt;strong&gt;Enroute Flight Navigation&lt;/strong&gt; will ask your system to open an external web site at &lt;strong&gt;%1&lt;/strong&gt;.</source>
-        <translation type="unfinished">&lt;strong&gt;Enroute Flight Navigation&lt;/strong&gt; le pedirá a su sistema que abra un sitio web externo en &lt;strong&gt;%1&lt;/strong&gt;.</translation>
+        <translation>&lt;strong&gt;Enroute Flight Navigation&lt;/strong&gt; pedirá a su sistema que abra un sitio web externo en &lt;strong&gt;%1&lt;/strong&gt;.</translation>
     </message>
     <message>
         <location filename="../../../src/qml/dialogs/PrivacyWarning.qml" line="69"/>
@@ -6858,7 +6858,7 @@ por favor, póngase en contacto con nosotros abriendo una solicitud GitHub.&lt;/
     <message>
         <location filename="../../../src/qml/dialogs/PrivacyWarning.qml" line="92"/>
         <source>Always open external web sites and apps, do not ask again</source>
-        <translation type="unfinished">Abrir siempre sitios web y aplicaciones externas y no volver a preguntar</translation>
+        <translation>Abrir siempre sitios web y aplicaciones externas y no volver a preguntar</translation>
     </message>
     <message>
         <source>Always open external web sites, do not ask again</source>
@@ -8588,7 +8588,7 @@ por favor, póngase en contacto con nosotros abriendo una solicitud GitHub.&lt;/
     <message>
         <location filename="../../../src/qml/pages/SettingsPage.qml" line="311"/>
         <source>If you use Enroute Flight Navigation together with a flight simulator, you must choose the traffic receiver as a primary position data source. Flight simulators broadcast position information of simulated aircraft via Wi-Fi, using the same protocol that a traffic data receiver would use in a real plane. As long as the built-in satnav receiver is selected and provides a position, all position information provided by your flight simulator is ignored.</source>
-        <translation type="unfinished">Si utiliza Enroute Flight Navigation junto con un simulador de vuelo, debe elegir el receptor de tráfico como fuente principal de datos de posición. Los simuladores de vuelo transmiten información de posición de aviones simulados a través de Wi-Fi, usando el mismo protocolo que usaría un receptor de datos de tráfico en un avión real. Mientras el receptor de navegación por satélite integrado esté seleccionado y proporcione una posición, se ignorará toda la información de posición proporcionada por el simulador de vuelo.</translation>
+        <translation>Si utiliza Enroute Flight Navigation junto con un simulador de vuelo, debe elegir el receptor de tráfico como fuente principal de datos de posición. Los simuladores de vuelo transmiten información de posición de aviones simulados a través de Wi-Fi, usando el mismo protocolo que usaría un receptor de datos de tráfico en un avión real. Mientras el receptor de navegación por satélite integrado esté seleccionado y proporcione una posición, se ignorará toda la información de posición proporcionada por el simulador de vuelo.</translation>
     </message>
     <message>
         <source>Once the storage is cleared, the passwords can no longer be retrieved.</source>
